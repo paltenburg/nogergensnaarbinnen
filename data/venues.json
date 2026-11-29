@@ -48525,6 +48525,91 @@
       "geo": null,
       "opening_source": "https://www.paviljoenflonk.nl/contact/",
       "opening_checked_on": "2026-11-29"
+    },
+    {
+      "id": "kopje-genieten-sellingen",
+      "name": "Kopje Genieten",
+      "type": "Lunchroom / borrel",
+      "address": "Dennenweg 1a",
+      "city": "Sellingen",
+      "region": "groningen",
+      "country": "Nederland",
+      "access": "Publieke horeca volgens eigen website.",
+      "alcohol": "Eigen homepage biedt wijn en lokaal bier bij de borrel.",
+      "selection": "Voorlopig",
+      "closing": {
+        "ma": "—",
+        "di": "—",
+        "wo": "—",
+        "do": "17:00",
+        "vr": "17:00",
+        "za": "17:00",
+        "zo": "17:00"
+      },
+      "opening": {
+        "ma": "—",
+        "di": "—",
+        "wo": "—",
+        "do": "10:00",
+        "vr": "10:00",
+        "za": "10:00",
+        "zo": "10:00"
+      },
+      "closing_quality": "Officiële website",
+      "closing_source": "https://www.kopjegenieten.nl/contact/",
+      "checked_on": "2026-11-29",
+      "closing_notes": "Winterrooster november t/m maart; april t/m oktober ook woensdag 10:00–17:00. Laatste toegang onbekend.",
+      "website": "https://www.kopjegenieten.nl/",
+      "other_sources": [
+        "https://www.kopjegenieten.nl/"
+      ],
+      "original_status": "Actieve eigen website met publiek aanbod.",
+      "geo": null,
+      "opening_source": "https://www.kopjegenieten.nl/contact/",
+      "opening_checked_on": "2026-11-29"
+    },
+    {
+      "id": "pekelahof-oude-pekela",
+      "name": "Pekelahof",
+      "type": "Restaurant / brasserie",
+      "address": "Raadhuislaan 109",
+      "city": "Oude Pekela",
+      "region": "groningen",
+      "country": "Nederland",
+      "access": "Publieke horeca volgens eigen website.",
+      "alcohol": "Eigen bier- en wijnkaart bevestigt alcohol.",
+      "selection": "Voorlopig",
+      "closing": {
+        "ma": "—",
+        "di": "—",
+        "wo": "21:00",
+        "do": "21:00",
+        "vr": "21:00",
+        "za": "21:00",
+        "zo": "21:00"
+      },
+      "opening": {
+        "ma": "—",
+        "di": "—",
+        "wo": "10:30",
+        "do": "10:30",
+        "vr": "10:30",
+        "za": "11:30",
+        "zo": "11:30"
+      },
+      "closing_quality": "Officiële website",
+      "closing_source": "https://www.pekelahof.nl/openingstijden/",
+      "checked_on": "2026-11-29",
+      "closing_notes": "Restauranturen, keuken sluit 20:00. Tijdelijk gesloten 25 december 2026 t/m 5 januari 2027. Laatste toegang onbekend.",
+      "website": "https://www.pekelahof.nl/",
+      "other_sources": [
+        "https://www.pekelahof.nl/contact-route/",
+        "https://www.pekelahof.nl/de-feestzaal/"
+      ],
+      "original_status": "Actieve eigen website met publiek aanbod.",
+      "geo": null,
+      "opening_source": "https://www.pekelahof.nl/openingstijden/",
+      "opening_checked_on": "2026-11-29"
     }
   ],
   "admission_policies": [
