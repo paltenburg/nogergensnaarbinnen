@@ -48399,6 +48399,90 @@
       "geo": null,
       "opening_source": "https://wokkywokky.nl/contact/",
       "opening_checked_on": "2026-11-28"
+    },
+    {
+      "id": "onder-de-eiken-dwingeloo",
+      "name": "Onder de Eiken",
+      "type": "Café-restaurant",
+      "address": "Drift 20a",
+      "city": "Dwingeloo",
+      "region": "drenthe",
+      "country": "Nederland",
+      "access": "Publiek café-restaurant volgens eigen website.",
+      "alcohol": "Eigen site noemt wijnselectie en publiek restaurant.",
+      "selection": "Voorlopig",
+      "closing": {
+        "ma": "—",
+        "di": "—",
+        "wo": "22:00",
+        "do": "22:00",
+        "vr": "22:00",
+        "za": "22:00",
+        "zo": "22:00"
+      },
+      "opening": {
+        "ma": "—",
+        "di": "—",
+        "wo": "17:00",
+        "do": "17:00",
+        "vr": "17:00",
+        "za": "17:00",
+        "zo": "17:00"
+      },
+      "closing_quality": "Regionale toeristische bron",
+      "closing_source": "https://www.zuidwestdrenthe.nl/en/locations/1972517440/restaurant-under-the-oaks",
+      "checked_on": "2026-11-29",
+      "closing_notes": "Sluituren volgens regionale toeristische bron; eigen site bevestigt openingsdagen en begintijd. Laatste toegang onbekend.",
+      "website": "https://onderdeeiken.nl/",
+      "other_sources": [
+        "https://www.zuidwestdrenthe.nl/en/locations/1972517440/restaurant-under-the-oaks"
+      ],
+      "original_status": "Actieve eigen website met publiek aanbod.",
+      "geo": null,
+      "opening_source": "https://onderdeeiken.nl/",
+      "opening_checked_on": "2026-11-29"
+    },
+    {
+      "id": "hancate-20-hellendoorn",
+      "name": "Hancate 2.0",
+      "type": "Café-restaurant",
+      "address": "Ommerweg 153",
+      "city": "Hellendoorn",
+      "region": "overijssel",
+      "country": "Nederland",
+      "access": "Publiek café-restaurant volgens eigen website.",
+      "alcohol": "Eigen drankenkaart vermeldt rum, gin en wijn; homepage nodigt uit voor borrel.",
+      "selection": "Voorlopig",
+      "closing": {
+        "ma": "21:00",
+        "di": "—",
+        "wo": "22:00",
+        "do": "22:00",
+        "vr": "23:00",
+        "za": "23:00",
+        "zo": "21:00"
+      },
+      "opening": {
+        "ma": "11:00",
+        "di": "—",
+        "wo": "11:00",
+        "do": "11:00",
+        "vr": "11:00",
+        "za": "11:00",
+        "zo": "11:00"
+      },
+      "closing_quality": "Officiële website",
+      "closing_source": "https://hancate20.nl/",
+      "checked_on": "2026-11-29",
+      "closing_notes": "Homepage en contactpagina geven rooster vanaf 1 september; drankenpagina wijkt af op dinsdag, homepage/contact leidend. Laatste toegang onbekend.",
+      "website": "https://hancate20.nl/",
+      "other_sources": [
+        "https://hancate20.nl/dranken/"
+      ],
+      "original_status": "Actieve eigen website met publiek aanbod.",
+      "geo": null,
+      "opening_source": "https://hancate20.nl/",
+      "opening_checked_on": "2026-11-29"
     }
   ],
   "admission_policies": [
