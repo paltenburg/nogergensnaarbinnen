@@ -48610,6 +48610,49 @@
       "geo": null,
       "opening_source": "https://www.pekelahof.nl/openingstijden/",
       "opening_checked_on": "2026-11-29"
+    },
+    {
+      "id": "t-oal-kroegie-bourtange",
+      "name": "’t Oal Kroegie",
+      "type": "Eetcafé",
+      "address": "Marktplein 8",
+      "city": "Bourtange",
+      "region": "groningen",
+      "country": "Nederland",
+      "access": "Eigen website en Visit Groningen bevestigen publieke lunch, borrel en diner.",
+      "alcohol": "Eigen website noemt Bourtanger bier.",
+      "selection": "Voorlopig",
+      "closing": {
+        "ma": "?",
+        "di": "?",
+        "wo": "?",
+        "do": "?",
+        "vr": "?",
+        "za": "?",
+        "zo": "?"
+      },
+      "opening": {
+        "ma": "?",
+        "di": "?",
+        "wo": "?",
+        "do": "?",
+        "vr": "?",
+        "za": "?",
+        "zo": "?"
+      },
+      "closing_quality": "Officiële website; exacte sluituren onbekend",
+      "closing_source": "https://oalkroegie.nl/",
+      "checked_on": "2026-11-29",
+      "closing_notes": "Mei t/m oktober dagelijks vanaf 10:00; november t/m april aangepaste, niet gespecificeerde uren. Keukenstart 12:00 is geen openingstijd. Laatste toegang onbekend.",
+      "website": "https://oalkroegie.nl/",
+      "other_sources": [
+        "https://oalkroegie.nl/menukaart-en-dranken/",
+        "https://www.visitgroningen.nl/nl/locaties/636230051/eetcafe-t-oal-kroegie"
+      ],
+      "original_status": "Eigen website en regionale toeristische gids bevestigen publiek aanbod; dagstatus niet live gecontroleerd.",
+      "geo": null,
+      "opening_source": "https://oalkroegie.nl/",
+      "opening_checked_on": "2026-11-29"
     }
   ],
   "admission_policies": [
