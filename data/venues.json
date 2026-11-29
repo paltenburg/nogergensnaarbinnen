@@ -48483,6 +48483,48 @@
       "geo": null,
       "opening_source": "https://hancate20.nl/",
       "opening_checked_on": "2026-11-29"
+    },
+    {
+      "id": "paviljoen-flonk-finsterwolde",
+      "name": "Paviljoen Flonk",
+      "type": "Café-restaurant",
+      "address": "Funenbrug 1",
+      "city": "Finsterwolde",
+      "region": "groningen",
+      "country": "Nederland",
+      "access": "Publiek restaurant; ook uitsluitend borrelen mogelijk.",
+      "alcohol": "Eigen website vermeldt wijn, bier en mixdranken.",
+      "selection": "Voorlopig",
+      "closing": {
+        "ma": "—",
+        "di": "—",
+        "wo": "22:00",
+        "do": "22:00",
+        "vr": "22:00",
+        "za": "22:00",
+        "zo": "22:00"
+      },
+      "opening": {
+        "ma": "—",
+        "di": "—",
+        "wo": "11:30",
+        "do": "11:30",
+        "vr": "11:30",
+        "za": "11:30",
+        "zo": "11:30"
+      },
+      "closing_quality": "Officiële website",
+      "closing_source": "https://www.paviljoenflonk.nl/contact/",
+      "checked_on": "2026-11-29",
+      "closing_notes": "Keuken sluit eerder (20:30); laatste toegang onbekend.",
+      "website": "https://www.paviljoenflonk.nl/",
+      "other_sources": [
+        "https://www.paviljoenflonk.nl/contact/"
+      ],
+      "original_status": "Actieve eigen website met publiek aanbod.",
+      "geo": null,
+      "opening_source": "https://www.paviljoenflonk.nl/contact/",
+      "opening_checked_on": "2026-11-29"
     }
   ],
   "admission_policies": [
