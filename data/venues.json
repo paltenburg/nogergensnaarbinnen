@@ -48819,6 +48819,88 @@
       "other_sources": [],
       "original_status": "Actieve exploitatie volgens eigen website",
       "features": "Borrel"
+    },
+    {
+      "id": "grandcafe-koning-bedum",
+      "name": "Grandcafé Koning",
+      "address": "Boterdiep ZZ 38",
+      "city": "Bedum",
+      "region": "groningen",
+      "country": "Nederland",
+      "type": "Café",
+      "access": "Eigen site nodigt uit voor borrels en noemt bier en wijn. Café naast restaurant De Caenerij; sluituren niet gepubliceerd.",
+      "alcohol": "Eigen site nodigt uit voor borrels en noemt bier en wijn. Café naast restaurant De Caenerij; sluituren niet gepubliceerd.",
+      "selection": "Voorlopig",
+      "opening": {
+        "ma": "—",
+        "di": "—",
+        "wo": "16:00",
+        "do": "16:00",
+        "vr": "16:00",
+        "za": "16:00",
+        "zo": "16:00"
+      },
+      "closing": {
+        "ma": "—",
+        "di": "—",
+        "wo": "?",
+        "do": "?",
+        "vr": "?",
+        "za": "?",
+        "zo": "?"
+      },
+      "closing_quality": "Officiële website; exacte sluituren onbekend",
+      "closing_source": "https://www.grandcafekoning.nl/contact/",
+      "checked_on": "2026-12-02",
+      "closing_notes": "Eigen site nodigt uit voor borrels en noemt bier en wijn. Café naast restaurant De Caenerij; sluituren niet gepubliceerd. Laatste toegang onbekend.",
+      "opening_source": "https://www.grandcafekoning.nl/contact/",
+      "opening_checked_on": "2026-12-02",
+      "website": "https://www.grandcafekoning.nl/",
+      "other_sources": [],
+      "original_status": "Actieve exploitatie volgens eigen website",
+      "features": "Borrel"
+    },
+    {
+      "id": "cafe-zwaneveld-norg",
+      "name": "Café Zwaneveld",
+      "address": "Oosteind 33",
+      "city": "Norg",
+      "region": "drenthe",
+      "country": "Nederland",
+      "type": "Café",
+      "access": "Eigen site biedt publieke café-inloop en bier- en cocktailkaart; ma-wo uitsluitend op afspraak, do-zo tot sluit.",
+      "alcohol": "Eigen site biedt publieke café-inloop en bier- en cocktailkaart; ma-wo uitsluitend op afspraak, do-zo tot sluit.",
+      "selection": "Voorlopig",
+      "opening": {
+        "ma": "—",
+        "di": "—",
+        "wo": "—",
+        "do": "11:00",
+        "vr": "11:00",
+        "za": "10:00",
+        "zo": "10:00"
+      },
+      "closing": {
+        "ma": "—",
+        "di": "—",
+        "wo": "—",
+        "do": "?",
+        "vr": "?",
+        "za": "?",
+        "zo": "?"
+      },
+      "closing_quality": "Officiële website; exacte sluituren onbekend",
+      "closing_source": "https://cafezwaneveld.nl/contactgegevens/",
+      "checked_on": "2026-12-02",
+      "closing_notes": "Eigen site biedt publieke café-inloop en bier- en cocktailkaart; ma-wo uitsluitend op afspraak, do-zo tot sluit. Laatste toegang onbekend.",
+      "opening_source": "https://cafezwaneveld.nl/contactgegevens/",
+      "opening_checked_on": "2026-12-02",
+      "website": "https://cafezwaneveld.nl/",
+      "other_sources": [
+        "https://cafezwaneveld.nl/menu/"
+      ],
+      "original_status": "Actieve exploitatie volgens eigen website",
+      "features": "Borrel"
     }
   ],
   "admission_policies": [
