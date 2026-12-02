@@ -48901,6 +48901,92 @@
       ],
       "original_status": "Actieve exploitatie volgens eigen website",
       "features": "Borrel"
+    },
+    {
+      "id": "ponybar-gieten",
+      "name": "Ponybar",
+      "address": "Brink 22",
+      "city": "Gieten",
+      "region": "drenthe",
+      "country": "Nederland",
+      "type": "Café",
+      "access": "Eigen site publiceert publieke weekenduren; ma-do alleen besloten partijen. Uitagenda noemt bier. Afwijkingen via Facebook.",
+      "alcohol": "Eigen site publiceert publieke weekenduren; ma-do alleen besloten partijen. Uitagenda noemt bier. Afwijkingen via Facebook.",
+      "selection": "Voorlopig",
+      "opening": {
+        "ma": "—",
+        "di": "—",
+        "wo": "—",
+        "do": "—",
+        "vr": "16:30",
+        "za": "16:30",
+        "zo": "16:30"
+      },
+      "closing": {
+        "ma": "—",
+        "di": "—",
+        "wo": "—",
+        "do": "—",
+        "vr": "02:00",
+        "za": "02:00",
+        "zo": "21:00"
+      },
+      "closing_quality": "Officiële website",
+      "closing_source": "https://ponybargieten.nl/",
+      "checked_on": "2026-12-02",
+      "closing_notes": "Eigen site publiceert publieke weekenduren; ma-do alleen besloten partijen. Uitagenda noemt bier. Afwijkingen via Facebook. Laatste toegang onbekend.",
+      "opening_source": "https://ponybargieten.nl/",
+      "opening_checked_on": "2026-12-02",
+      "website": "https://ponybargieten.nl/",
+      "other_sources": [
+        "https://ponybargieten.nl/locations/ponybar/",
+        "https://www.uitagenda.nl/locaties/ponybar-gieten"
+      ],
+      "original_status": "Actieve exploitatie volgens eigen website",
+      "features": "Borrel"
+    },
+    {
+      "id": "grandcafe-hofsteenge-rolde",
+      "name": "Grandcafé Hofsteenge",
+      "address": "Hoofdstraat 23",
+      "city": "Rolde",
+      "region": "drenthe",
+      "country": "Nederland",
+      "type": "Grandcafé",
+      "access": "Eigen actuele homepage en contactpagina publiceren hetzelfde rooster; ouder bericht uit 2020 wijkt af. Donderdag alleen uitvaart/condoleance. Eigen cafépagina nodigt uit voor speciaalbier aan de bar.",
+      "alcohol": "Eigen actuele homepage en contactpagina publiceren hetzelfde rooster; ouder bericht uit 2020 wijkt af. Donderdag alleen uitvaart/condoleance. Eigen cafépagina nodigt uit voor speciaalbier aan de bar.",
+      "selection": "Voorlopig",
+      "opening": {
+        "ma": "12:00",
+        "di": "11:00",
+        "wo": "—",
+        "do": "—",
+        "vr": "11:00",
+        "za": "11:00",
+        "zo": "11:00"
+      },
+      "closing": {
+        "ma": "23:00",
+        "di": "23:00",
+        "wo": "—",
+        "do": "—",
+        "vr": "23:00",
+        "za": "00:00",
+        "zo": "23:00"
+      },
+      "closing_quality": "Officiële website",
+      "closing_source": "https://horecahofsteenge.nl/",
+      "checked_on": "2026-12-02",
+      "closing_notes": "Eigen actuele homepage en contactpagina publiceren hetzelfde rooster; ouder bericht uit 2020 wijkt af. Donderdag alleen uitvaart/condoleance. Eigen cafépagina nodigt uit voor speciaalbier aan de bar. Laatste toegang onbekend.",
+      "opening_source": "https://horecahofsteenge.nl/",
+      "opening_checked_on": "2026-12-02",
+      "website": "https://horecahofsteenge.nl/",
+      "other_sources": [
+        "https://horecahofsteenge.nl/contact/",
+        "https://horecahofsteenge.nl/cafe-restaurant-hofsteenge-rolde/"
+      ],
+      "original_status": "Actieve exploitatie volgens eigen website",
+      "features": "Borrel"
     }
   ],
   "admission_policies": [
