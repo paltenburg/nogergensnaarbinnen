@@ -1,6 +1,6 @@
 # nogergensnaarbinnen
 
-Gratis, zelfstandige interactieve horecakaart. **Utrecht is de eerste regio**, maar de naam en gegevensstructuur zijn niet aan Utrecht gebonden.
+Gratis, zelfstandige interactieve horecakaart. Het project is begonnen in Utrecht en wordt uitgebreid naar alle Nederlandse provincies.
 
 ## Vermelding van AI-inhoud
 
@@ -22,7 +22,7 @@ De actuele aantallen locaties en vastgelegde officiële websites staan in [`data
 
 Excel- en CSV-bestanden zijn uitsluitend historische momentopnames of eenzijdige exports van de JSON; ze zijn geen tweede beheerdatabank en mogen **nooit** de actuele JSON automatisch overschrijven. Het bronnenregister (`data/source-register.json` en `.md`) wordt automatisch uit de JSON en onderzoeksnotities afgeleid; het is geen onafhankelijke database. Feedbackmeldingen zijn een afzonderlijk logboek en wijzigen horecagegevens niet zonder controle.
 
-De **masterdatabase** is [`data/venues.json`](data/venues.json). Het project begon met een Utrechtse inventarisatie van **195 locaties** op 25 oktober 2026; daarna zijn Utrecht en heel Friesland verder onderzocht en uitgebreid. De actuele aantallen staan uitsluitend in de JSON en het [voortgangslog](TODO.md), niet in een handmatig bijgehouden README-telling. Veel openings-, sluitings- en laatste-toegangstijden blijven onbekend. De app kan **geen gegarandeerde binnenkomst** beloven.
+De **masterdatabase** is [`data/venues.json`](data/venues.json). Het project begon met een Utrechtse inventarisatie van **195 locaties** op 25 oktober 2026; daarna zijn Utrecht en heel Friesland verder onderzocht en uitgebreid. De actuele aantallen volgen uit de JSON. [TODO.md](TODO.md) is uitsluitend de open werkvoorraad. Veel openings-, sluitings- en laatste-toegangstijden blijven onbekend. De app kan **geen gegarandeerde binnenkomst** beloven.
 
 Sluitingstijd onder openingsdag: **vrijdag 02:00 betekent zaterdagochtend 02:00**. Speciale waarden: `?` onbekend, `—` gesloten volgens bron, `Event` eventafhankelijk, `Varieert` geen vaste tijd. Onzekere locaties zijn gemarkeerd. De applicatie sluit expliciet besloten locaties standaard uit.
 
@@ -49,7 +49,13 @@ De provinciale regio `friesland` omvat het **hele vasteland én de vier bewoonde
 
 Per nieuw record is de herkomst van naam/adres vastgelegd in `other_sources`; dit is een **gidsvermelding**, geen individueel bewijs dat de zaak momenteel open is. Voor de meeste Friese zaken staat `closing` op `?`, omdat een verifieerbaar weekrooster ontbreekt. Alleen expliciet gecontroleerde openings-/sluitingsroosters hebben `opening_source` / `closing_source` en een echte controledatum. De applicatie toont deze onbekenden bij een actief aankomsttijdfilter terecht niet als gegarandeerd open. De eerste import bevat tien gecontroleerde weekroosters. Een eventuele `last_entry` wordt pas gevuld wanneer de locatie of officiële bron die grens bevestigt; gemeentelijke normen zijn **geen** bedrijfstijden.
 
-De **enige uurlijkse projectuitvoerder** verzorgt tevens de wekelijkse, geografisch roulerende broncontrole voor **alle actieve regio's uit de masterdatabase**, met aandacht voor kleine plaatsen en eilanden. Er is geen afzonderlijke schrijvende weektaak. Prioriteit: (1) actuele status en duplicaten, (2) tijdroosters uit officiële bronnen, (3) uiterste toegang afzonderlijk van sluiting, (4) officiële website en precieze adressen, (5) ontbrekende plaatsen en locaties. De seedbronnen voor deze ronden staan in `scripts/build_source_registry.py` en verschijnen in het gegenereerde bronnenregister. Een generator verifieert websites niet zelfstandig.
+## Onderhoud en kwaliteit
+
+- **[TODO.md](TODO.md):** enige werkvoorraad, op prioriteit; geen uitvoeringslog.
+- **Uurlijkse taak:** voert de werkvoorraad uit in batches, breidt landelijk uit en verbetert bestaande locaties. Nieuwe locaties krijgen zo mogelijk in dezelfde batch gecontroleerde kaartposities; onopgeloste adressen blijven expliciet ongegeocodeerd.
+- **Wekelijkse audit:** controleert datakwaliteit, dekking per provincie, publicatie, mobiel/desktop en de werkelijke voortgang van de uurlijkse taak; corrigeert zo nodig proces, code of werkvoorraad.
+
+Gebruik bestaande scripts voor bulkwerk, maar verifieer de uitvoer. Een geocodescript of bronnenregister bewijst niet zelfstandig dat een zaak publiek toegankelijk of in bedrijf is. De masterdatabase bewaart bronlinks en echte controledatums; Git bewaart wijzigingshistorie.
 
 ## Filter op aankomsttijd
 
@@ -77,7 +83,7 @@ De markerselectie scrolt op mobiel **alleen horizontaal door de locatiekaartjes*
 1. Maak een **openbare** repository `nogergensnaarbinnen` op https://github.com/new (zonder eigen domein nodig).
 2. Plaats de inhoud van deze map in de root van de `main`-branch. Geen extra build of Node.js nodig.
 3. Ga naar **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-4. De workflow **nogergensnaarbinnen publiceren** draait bij wijzigingen op `main`. Zo nodig start je die handmatig onder **Actions → nogergensnaarbinnen publiceren → Run workflow**. Eerst worden straatadressen via de gratis Nederlandse PDOK Locatieserver opgezocht; alleen matches met juiste stad, straat en huisnummer worden opgeslagen. Daarna wordt de statische site gepubliceerd.
+4. De workflow **nogergensnaarbinnen publiceren** draait bij wijzigingen op `main`. Zo nodig start je die handmatig onder **Actions → nogergensnaarbinnen publiceren → Run workflow**. De workflow is bedoeld om gecontroleerde kaartposities via PDOK aan te vullen en de statische site te publiceren. Controleer de werkelijke workflow-uitkomst en de kaartdekking; het bestaan van de workflow garandeert geen geocodering of publicatie.
 5. De openbare URL wordt `https://<gebruikersnaam>.github.io/nogergensnaarbinnen/` (bijvoorbeeld `https://paltenburg.github.io/nogergensnaarbinnen/`).
 
 **Let op:** GitHub Actions moet `contents: write` mogen gebruiken om gecontroleerde coördinaten naar `data/venues.json` te committen. De workflow vraagt deze permissie aan. Als een repository-instelling dit tegenhoudt, ontbreken nog sommige kaartmarkers totdat de geocodes elders zijn opgeslagen.
@@ -107,8 +113,6 @@ Het oorspronkelijke XLSX-bestand blijft uitsluitend als historische projectbron 
 ## Techniek / gebruik
 
 - Static HTML/CSS/JavaScript + [Leaflet](https://leafletjs.com/) en kaarttegels van [OpenStreetMap](https://www.openstreetmap.org/copyright), met zichtbare attributie.
-- Gratis Nederland-geocodering via [PDOK Locatieserver](https://www.pdok.nl/pdok-locatieserver), uitsluitend bij het publiceren, **niet bij iedere bezoeker**.
+- Gratis Nederlandse geocodering via [PDOK Locatieserver](https://www.pdok.nl/pdok-locatieserver), tijdens databaseonderhoud of publicatie, **niet bij iedere bezoeker**.
 - De site is openbaar en heeft geen login, analytics, serverbackend of betaalde API-sleutels.
 - Gebruik de OpenStreetMap-tegels volgens hun [Tile Usage Policy](https://operations.osmfoundation.org/policies/tiles/).
-
-Dit is een eerste versie; er is nog geen productie-geocodingrun of echte GitHub Pages-publicatie uitgevoerd in de ZIP.
