@@ -76,7 +76,7 @@ def request(query):
         except (HTTPError, URLError, TimeoutError, ValueError) as exc:
             print("PDOK request failed:", str(exc)[:180])
             time.sleep(2 * (attempt + 1))
-    return []
+    return None
 
 
 def geo(place):
@@ -102,6 +102,8 @@ def geo(place):
     if municipality:
         query += f' {municipality}'
     candidates = request(query)
+    if candidates is None:
+        return None, "PDOK-request-failed"
     exact_matches = []
     for candidate in candidates:
         if not isinstance(candidate, dict):
