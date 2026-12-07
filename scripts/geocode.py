@@ -53,8 +53,17 @@ def extract_point(wkt):
     return None
 
 
-def request(query):
-    url = API + "?" + urlencode({"q": query, "rows": 8, "fq": "type:adres"})
+def request(street, number, city, municipality=None):
+    # A free-text query ORs address terms and can match hundreds of thousands
+    # of documents. Bound the candidate set before checking exact BAG fields.
+    def phrase(value):
+        return json.dumps(value, ensure_ascii=False)
+
+    filters = ["type:adres", f"huisnummer:{number}",
+               f"straatnaam:{phrase(street)}", f"woonplaatsnaam:{phrase(city)}"]
+    if municipality:
+        filters.append(f"gemeentenaam:{phrase(municipality)}")
+    url = API + "?" + urlencode({"q": "*", "rows": 100, "fq": filters}, doseq=True)
     for attempt in range(3):
         try:
             req = Request(url, headers={
@@ -71,7 +80,9 @@ def request(query):
                         or total < 0 or total < len(docs)):
                     raise ValueError("Invalid PDOK response shape")
                 if total > len(docs):
-                    raise ValueError("Truncated PDOK result: cannot establish unique address")
+                    # An identical request will not make a truncated result complete.
+                    print("Truncated PDOK result: cannot establish unique address")
+                    return None
                 return docs
         except (HTTPError, URLError, TimeoutError, ValueError) as exc:
             print("PDOK request failed:", str(exc)[:180])
@@ -98,10 +109,7 @@ def geo(place):
     qualified = re.fullmatch(r"(.+?)\s*\(([^()]+)\)", city_label)
     city = qualified.group(1).strip() if qualified else city_label
     municipality = qualified.group(2).strip() if qualified else None
-    query = f'{street} {number}{suffix} {city}'
-    if municipality:
-        query += f' {municipality}'
-    candidates = request(query)
+    candidates = request(street, number, city, municipality)
     if candidates is None:
         return None, "PDOK-request-failed"
     exact_matches = []

@@ -1,5 +1,8 @@
 """Regression tests: PDOK geocodes must match the complete BAG house number."""
+import io
+import json
 import unittest
+from urllib.parse import parse_qs, urlsplit
 from unittest.mock import patch
 
 from scripts import geocode
@@ -16,6 +19,28 @@ def candidate(number, letter="", addition="", street="Kleinzand"):
         "centroide_ll": "POINT(5.662485 53.0325694)",
         "weergavenaam": f"{street} {number}{letter}, 8601BE Sneek",
     }
+
+
+class PdokRequestTests(unittest.TestCase):
+    def test_request_filters_address_before_checking_for_truncation(self):
+        docs = [candidate(1)]
+        with patch.object(geocode, "urlopen", return_value=io.StringIO(json.dumps({
+            "response": {"numFound": 1, "docs": docs}
+        }))) as opened:
+            self.assertEqual(geocode.request("Dorpsstraat", 81, "Hoorn", "Terschelling"), docs)
+        params = parse_qs(urlsplit(opened.call_args.args[0].full_url).query)
+        self.assertEqual(params["q"], ["*"])
+        self.assertCountEqual(params["fq"], [
+            "type:adres", "huisnummer:81", 'straatnaam:"Dorpsstraat"',
+            'woonplaatsnaam:"Hoorn"', 'gemeentenaam:"Terschelling"',
+        ])
+
+    def test_truncated_result_never_claims_unique_address_or_retries(self):
+        with patch.object(geocode, "urlopen", return_value=io.StringIO(json.dumps({
+            "response": {"numFound": 102, "docs": [candidate(1)]}
+        }))) as opened, patch("builtins.print"):
+            self.assertIsNone(geocode.request("Kleinzand", 1, "Sneek"))
+        opened.assert_called_once()
 
 
 class ExactBagAddressTests(unittest.TestCase):
@@ -160,7 +185,7 @@ class ExactBagAddressTests(unittest.TestCase):
             location, reason = geocode.geo(place)
         self.assertEqual(reason, "ok")
         self.assertEqual(location["matched_address"], correct["weergavenaam"])
-        self.assertIn("Terschelling", req.call_args.args[0])
+        self.assertEqual(req.call_args.args, ("Dorpsstraat", 81, "Hoorn", "Terschelling"))
 
     def test_disambiguated_hoorn_does_not_accept_other_municipality(self):
         wrong = {
