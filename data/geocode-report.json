@@ -1,8 +1,8 @@
 {
-  "total": 769,
-  "with_coordinates": 702,
-  "without_coordinates": 67,
-  "added_in_this_run": 0,
+  "total": 1016,
+  "with_coordinates": 923,
+  "without_coordinates": 93,
+  "added_in_this_run": 222,
   "unmatched": [
     {
       "name": "Bar Bet",
@@ -83,12 +83,6 @@
       "reason": "no-number-or-unparseable-address"
     },
     {
-      "name": "Bar Sybs",
-      "address": "Oude Doelesteeg 2",
-      "city": "Leeuwarden",
-      "reason": "no-exact-PDOK-match"
-    },
-    {
       "name": "Café Bar 't Skûtsje",
       "address": "Noordkade 106b",
       "city": "Drachten",
@@ -134,12 +128,6 @@
       "name": "Eetcafé De Pleats",
       "address": "Weachswal 2",
       "city": "Woudsend",
-      "reason": "no-exact-PDOK-match"
-    },
-    {
-      "name": "It Reade Hynder",
-      "address": "’t Noard 6",
-      "city": "Wommels",
       "reason": "no-exact-PDOK-match"
     },
     {
@@ -206,7 +194,7 @@
       "name": "Restaurant De Brekken",
       "address": "Brekkenweg 10",
       "city": "Lemmer",
-      "reason": "no-exact-PDOK-match"
+      "reason": "PDOK-request-failed"
     },
     {
       "name": "Club 24",
@@ -225,12 +213,6 @@
       "address": "Voorstreek 116-117",
       "city": "Sloten",
       "reason": "no-number-or-unparseable-address"
-    },
-    {
-      "name": "Boppe de Golle",
-      "address": "Munkedyk 2",
-      "city": "Gaastmeer",
-      "reason": "no-exact-PDOK-match"
     },
     {
       "name": "Restaurant De Bosberg",
@@ -261,12 +243,6 @@
       "address": "Grote Bredeplaats 5/5A",
       "city": "Harlingen",
       "reason": "address-unverified"
-    },
-    {
-      "name": "Restaurant Mr Sandman",
-      "address": "Strandweg 42",
-      "city": "Nes",
-      "reason": "no-exact-PDOK-match"
     },
     {
       "name": "Gastrobar Onder de Pannen",
@@ -393,6 +369,186 @@
       "address": "Gouverneursplein 37",
       "city": "Leeuwarden",
       "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "Gudzekop Proeflokaal Blokhuispoort",
+      "address": "Blokhuisplein 40",
+      "city": "Leeuwarden",
+      "reason": "address-unverified"
+    },
+    {
+      "name": "De Drie Gezusters",
+      "address": "Grote Markt 36-39",
+      "city": "Groningen",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Het Vliegende Paard",
+      "address": "Voorstraat 17-19",
+      "city": "Zwolle",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Café ’t Ponton",
+      "address": "Tegenover IJsselkade 51",
+      "city": "Kampen",
+      "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "Eetcafé de Kastelein",
+      "address": "Dijkhuizen 8a",
+      "city": "Ruinerwold",
+      "reason": "ambiguous-PDOK-match"
+    },
+    {
+      "name": "Café de Oude Wacht",
+      "address": "Gedempte Zuiderdiep 3-5",
+      "city": "Groningen",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Eetcafé J&A",
+      "address": "Hoofdstraat 2B",
+      "city": "Winsum",
+      "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "De Rode Loper",
+      "address": "Tinnegieter 35 / 35a",
+      "city": "Stadskanaal",
+      "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "De Drie Esschen",
+      "address": "Brink 18-20",
+      "city": "Assen",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Herberg de Gouden Karper",
+      "address": "Hoofdstraat 5W",
+      "city": "Winsum",
+      "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "Eetbar Luke",
+      "address": "Hoogstraatje 9",
+      "city": "Groningen",
+      "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "Stadscafé Roegh",
+      "address": "Venne 74B3",
+      "city": "Winschoten",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Eetcafé Moeke Vaatstra",
+      "address": "Boterdiep Westzijde 45",
+      "city": "Zuidwolde",
+      "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "Baxbier Proeflokaal",
+      "address": "Friesestraatweg 201/2a",
+      "city": "Groningen",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Thijs & Co",
+      "address": "Dalipassage 8 (Raadhuisplein)",
+      "city": "Emmen",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Grand Café Goud",
+      "address": "Ceresplein 118-120",
+      "city": "Assen",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Plein 10",
+      "address": "'t Forum 10",
+      "city": "Assen",
+      "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "Huis de Beurs",
+      "address": "A-Kerkhof Zuid Zijde 4",
+      "city": "Groningen",
+      "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "Wadapartja Zuiderdiep",
+      "address": "Gedempte Zuiderdiep 39-41",
+      "city": "Groningen",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Café Cours",
+      "address": "Nieuwehuizen 15",
+      "city": "Assen",
+      "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "Bar-Bistro De Rode Kater",
+      "address": "Grote Kerkhof 25",
+      "city": "Deventer",
+      "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "Eetcafé De Sjampetter",
+      "address": "Brink 81-83",
+      "city": "Deventer",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Brasserie Dunnik",
+      "address": "Broerenstraat 4-10",
+      "city": "Zwolle",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Café The Corner",
+      "address": "Buiten Nieuwstraat 3–5",
+      "city": "Kampen",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Grand-Eetcafé de Majesteit",
+      "address": "Hofstraat 124/126",
+      "city": "Kampen",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "MIMIK Eten & Drinken",
+      "address": "Achter de Muren Vispoort 8-10",
+      "city": "Deventer",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Café Piet Huisman",
+      "address": "Sint Jacobslaan 30",
+      "city": "Nijmegen",
+      "reason": "no-exact-PDOK-match"
+    },
+    {
+      "name": "Café Faber",
+      "address": "Van Broeckhuysenstraat 12-14",
+      "city": "Nijmegen",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Café Maxim",
+      "address": "Burghardt van den Berghstraat 87-89",
+      "city": "Nijmegen",
+      "reason": "no-number-or-unparseable-address"
+    },
+    {
+      "name": "Grand-Café De Twee Wezen",
+      "address": "Burgemeester Jansenplein 23-24",
+      "city": "Hengelo",
+      "reason": "no-number-or-unparseable-address"
     }
   ]
 }

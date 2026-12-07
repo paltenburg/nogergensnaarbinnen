@@ -1,8 +1,8 @@
 # Bronnenregister nogergensnaarbinnen
 
-Gegenereerd op 2026-11-11 uit de locatiedatabase en onderzoeksverslagen.
+Gegenereerd op 2026-12-07 uit de locatiedatabase en onderzoeksverslagen.
 
-**2537 geregistreerde bron-URL's**, 896 domeinen; gekoppeld aan **769 locaties**.
+**3024 geregistreerde bron-URL's**, 1105 domeinen; gekoppeld aan **1016 locaties**.
 
 Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere controledatum is overgenomen uit de betreffende databasevelden.
 
@@ -43,31 +43,33 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 | Domein | Bron-URL's | Locaties |
 |---|---:|---:|
-| allebiz.nl | 91 | 88 |
-| friesland.nl | 82 | 80 |
+| allebiz.nl | 92 | 89 |
+| friesland.nl | 84 | 82 |
 | centrumutrecht.nl | 51 | 48 |
-| cylex.nl | 46 | 46 |
+| cylex.nl | 51 | 51 |
 | compadex.com | 45 | 46 |
-| visitleeuwarden.com | 37 | 33 |
-| tripadvisor.nl | 27 | 27 |
+| visitleeuwarden.com | 39 | 35 |
+| visitgroningen.nl | 33 | 32 |
+| drenthe.nl | 28 | 27 |
+| tripadvisor.nl | 28 | 28 |
+| companyinfo.nl | 27 | 26 |
+| uitagenda.nl | 27 | 98 |
 | vvvterschelling.nl | 27 | 29 |
-| companyinfo.nl | 26 | 25 |
+| visitwadden.nl | 25 | 24 |
 | waterlandvanfriesland.nl | 24 | 19 |
-| uitagenda.nl | 23 | 94 |
-| uitgaanskaart.nl | 23 | 165 |
-| visitwadden.nl | 23 | 22 |
+| hfsfreelancers.nl | 23 | 23 |
+| uitgaanskaart.nl | 23 | 164 |
 | restaurantguru.com | 21 | 21 |
-| hfsfreelancers.nl | 20 | 20 |
 | ontdek-utrecht.nl | 20 | 37 |
 | oozo.nl | 20 | 17 |
 | allecijfers.nl | 18 | 22 |
-| nl.restaurantguru.com | 17 | 17 |
+| nl.restaurantguru.com | 18 | 18 |
 | findglocal.com | 16 | 16 |
+| het-menu.nl | 15 | 15 |
 | westcordhotels.nl | 15 | 8 |
 | harlingenwelkomaanzee.nl | 14 | 15 |
-| het-menu.nl | 14 | 14 |
+| zoek.officielebekendmakingen.nl | 14 | 12 |
 | bestrestos.nl | 13 | 13 |
-| zoek.officielebekendmakingen.nl | 13 | 11 |
 | fietsnetwerk.nl | 12 | 12 |
 | vvvameland.nl | 11 | 12 |
 | vvvschiermonnikoog.nl | 11 | 10 |
@@ -76,30 +78,39 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | sneek.nl | 10 | 10 |
 | dokkum.nl | 9 | 9 |
 | socialdeal.nl | 9 | 7 |
+| untappd.com | 9 | 8 |
 | de.restaurantguru.com | 8 | 7 |
+| discovergroningen.com | 8 | 8 |
 | grootsneek.nl | 8 | 8 |
 | markt23.nl | 8 | 2 |
+| nl.linkedin.com | 8 | 8 |
 | uitutrecht.com | 8 | 132 |
-| untappd.com | 8 | 7 |
 | vind-open.nl | 8 | 8 |
+| deventer.info | 7 | 7 |
+| fr.restaurantguru.com | 7 | 7 |
+| intonijmegen.com | 7 | 7 |
 | kadastralekaart.com | 7 | 5 |
-| nl.linkedin.com | 7 | 7 |
+| menukaart.menu | 7 | 7 |
 | rtvnof.nl | 7 | 5 |
 | schiermonnikoog-horeca.nl | 7 | 2 |
+| tablova.nl | 7 | 7 |
+| visittwente.nl | 7 | 7 |
+| visitzwolle.com | 7 | 6 |
 | vlieland.net | 7 | 6 |
 | clubbasis.nl | 6 | 1 |
 | dartsgids.nl | 6 | 4 |
-| fr.restaurantguru.com | 6 | 6 |
+| ditisassen.nl | 6 | 5 |
 | grootsa.nl | 6 | 5 |
+| horecagroningen.nl | 6 | 6 |
+| intoarnhem.nl | 6 | 6 |
 | lemsternijs.nl | 6 | 5 |
-| menukaart.menu | 6 | 6 |
 | neushoorn.nl | 6 | 1 |
-| tablova.nl | 6 | 6 |
 | veldzichtmetslawier.nl | 6 | 1 |
 | bars10.com | 5 | 5 |
 | bonifatius754.nl | 5 | 1 |
 | brasseriedejasmijn.nl | 5 | 1 |
 | club24.nl | 5 | 1 |
+| dedriegezusters.nl | 5 | 4 |
 | dewaeghdokkum.nl | 5 | 1 |
 | earnewald.nl | 5 | 3 |
 | firmania.nl | 5 | 5 |
@@ -114,12 +125,16 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | maximusbrouwerij.nl | 5 | 1 |
 | nuactueel.nl | 5 | 5 |
 | oostergoo.nl | 5 | 2 |
+| overuwbuurt.nl | 5 | 5 |
+| post-plaza.nl | 5 | 1 |
 | princenhof.nl | 5 | 1 |
 | stagemarkt.nl | 5 | 5 |
 | verseuitjes.nl | 5 | 4 |
+| zalencentrumwielens.nl | 5 | 1 |
 | app.iselmar.nl | 4 | 1 |
 | beachclublemmer.nl | 4 | 1 |
 | brakzand.nl | 4 | 1 |
+| brasseriedunnik.nl | 4 | 1 |
 | brasseriespiegelaar.nl | 4 | 1 |
 | cafehetwapenvanfriesland.nl | 4 | 1 |
 | debeursutrecht.nl | 4 | 1 |
@@ -136,10 +151,12 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | eetcafedegondel.nl | 4 | 1 |
 | eetcafespinoza.nl | 4 | 2 |
 | gerechtheerenveen.nl | 4 | 1 |
+| grandcafegoud.nl | 4 | 1 |
 | grootheerenveen.nl | 4 | 4 |
 | herbergdewaard.nl | 4 | 1 |
 | herbergvansmallingerland.nl | 4 | 1 |
 | hetpaviljoendokkum.nl | 4 | 1 |
+| hotelonderdelinden.nl | 4 | 1 |
 | hotelsneek.nl | 4 | 1 |
 | hotelvanderwerff.nl | 4 | 1 |
 | itholt.nl | 4 | 1 |
@@ -149,11 +166,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | loodshotel.nl | 4 | 1 |
 | lunia.nl | 4 | 1 |
 | mallemok.nl | 4 | 1 |
-| overuwbuurt.nl | 4 | 4 |
+| mimik.nl | 4 | 1 |
+| pekelahof.nl | 4 | 1 |
 | pieterpoot.nl | 4 | 1 |
 | poolcafebigben.nl | 4 | 1 |
 | poortvanfraneker.nl | 4 | 1 |
-| post-plaza.nl | 4 | 1 |
 | pyramidebuitenpost.nl | 4 | 1 |
 | restauranthetbolwerk.nl | 4 | 1 |
 | roastleeuwarden.nl | 4 | 1 |
@@ -174,6 +191,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | 030utrecht.nl | 3 | 3 |
 | aandefluessen.nl | 3 | 1 |
 | amelanderbier.nl | 3 | 1 |
+| amicaalgrou.nl | 3 | 1 |
 | bababolsward.nl | 3 | 1 |
 | barbascule.nl | 3 | 1 |
 | barbasta.nl | 3 | 1 |
@@ -190,17 +208,25 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | brasseriedestadstuin.nl | 3 | 1 |
 | bravoameland.nl | 3 | 1 |
 | buurvrouwdrachten.nl | 3 | 1 |
+| cafecours.nl | 3 | 1 |
 | cafedebak.frl | 3 | 2 |
+| cafedebankveendam.nl | 3 | 1 |
+| cafedebeestenmarkt.nl | 3 | 1 |
 | cafedebrink.nl | 3 | 1 |
 | cafedebuntebok.nl | 3 | 1 |
 | cafedekaterbaard.nl | 3 | 1 |
 | cafedonkerbroek.com | 3 | 1 |
 | cafemoarkswal.nl | 3 | 1 |
 | cafeoverwijk.nl | 3 | 1 |
+| cafeponton.nl | 3 | 1 |
 | caferestaurantlin.nl | 3 | 1 |
 | cafethert.nl | 3 | 1 |
+| cafewolthoorn.nl | 3 | 1 |
+| cafezwaneveld.nl | 3 | 1 |
+| carambole-winschoten.nl | 3 | 1 |
 | centrumlemmer.nl | 3 | 1 |
 | corestaurant.ch | 3 | 3 |
+| de4dames.nl | 3 | 1 |
 | debosberg.nl | 3 | 1 |
 | debrekken.nl | 3 | 1 |
 | dedwaler.frl | 3 | 1 |
@@ -209,17 +235,22 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | degrillerije.nl | 3 | 1 |
 | degroeneweideterschelling.nl | 3 | 2 |
 | deheerenvanheeres.nl | 3 | 1 |
+| deherenvanderechter.nl | 3 | 1 |
 | dekajuit.com | 3 | 1 |
 | dekerijfbar.nl | 3 | 1 |
+| dekornuiten.com | 3 | 1 |
 | dekroonvanmarijn.nl | 3 | 1 |
 | delichtboei-ameland.nl | 3 | 2 |
 | demarlijn.com | 3 | 1 |
 | demeerpaal.frl | 3 | 1 |
+| denherdenbergher.nl | 3 | 1 |
 | depannekoektrein.nl | 3 | 1 |
 | desmallebrug.nl | 3 | 1 |
 | desmallekant.nl | 3 | 1 |
+| detweewezen.nl | 3 | 2 |
 | dewarejakob.nl | 3 | 1 |
 | dewinkelvansinkel.nl | 3 | 2 |
+| dezwetser.nl | 3 | 1 |
 | ducoleeuwarden.nl | 3 | 1 |
 | eetcafebarhulst.nl | 3 | 1 |
 | eetcafedeboerkes.nl | 3 | 1 |
@@ -233,12 +264,16 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | femaanhetdok.nl | 3 | 1 |
 | ferronheerenveen.nl | 3 | 1 |
 | fietsroutenetwerk.nl | 3 | 3 |
+| fire-cafe.nl | 3 | 1 |
 | franekeractueel.nl | 3 | 2 |
 | gault-millau.nl | 3 | 3 |
 | goerres.nl | 3 | 1 |
+| grandcafecentraal.eu | 3 | 1 |
 | grandcafejan.nl | 3 | 1 |
 | grandcafekade.nl | 3 | 1 |
+| grandcaferaadhuys.com | 3 | 1 |
 | grandcafevlieland.nl | 3 | 1 |
+| grandcafezuidlaren.nl | 3 | 1 |
 | grootfryslan.nl | 3 | 3 |
 | gruttepier.nl | 3 | 1 |
 | harlingenboeit.nl | 3 | 3 |
@@ -248,8 +283,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | hetambachtnoordwolde.nl | 3 | 1 |
 | hetgraauwepaard.nl | 3 | 1 |
 | hetgrauwepaard.nl | 3 | 1 |
+| hetoudeboothuis.nl | 3 | 1 |
 | hettheehuis.nl | 3 | 1 |
 | homebrasserie.nl | 3 | 1 |
+| horecahofsteenge.nl | 3 | 1 |
 | hotelboschlust.nl | 3 | 1 |
 | hoteldeabdijdokkum.nl | 3 | 1 |
 | hotelduinzicht.nl | 3 | 1 |
@@ -267,9 +304,12 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | lantaarndokkum.nl | 3 | 1 |
 | lecoqappelscha.nl | 3 | 1 |
 | lekkernijdokkum.nl | 3 | 1 |
+| lekkerzwols.nl | 3 | 1 |
 | loetje.nl | 3 | 1 |
+| lubeck.nl | 3 | 1 |
 | lyfs.nl | 3 | 1 |
 | makellysmuziekcafe.nl | 3 | 1 |
+| mingelmous.cafe | 3 | 1 |
 | musykfabryk.nl | 3 | 1 |
 | noah-eetcafe.nl | 3 | 1 |
 | omgevingsalert.nl | 3 | 2 |
@@ -281,7 +321,9 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | paradisobar.nl | 3 | 2 |
 | paviljoensalt.nl | 3 | 3 |
 | politiek.app | 3 | 3 |
+| pompstee.nl | 3 | 1 |
 | poolcafe-tijdloos.nl | 3 | 1 |
+| proeflokaalmout.nl | 3 | 1 |
 | proefverlof.frl | 3 | 2 |
 | raedhus.nl | 3 | 1 |
 | restaurant-cafe-bar.nl | 3 | 3 |
@@ -294,7 +336,9 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | sjoerd-ameland.nl | 3 | 1 |
 | snackbarindebuurt.nl | 3 | 3 |
 | sneekerhof.nl | 3 | 1 |
+| stadscafededriepaardjes.com | 3 | 1 |
 | stadsherbergfraneker.nl | 3 | 1 |
+| stanislausbrewskovitch.nl | 3 | 1 |
 | strandbar-thuishaven.nl | 3 | 1 |
 | strandsneek.nl | 3 | 1 |
 | strandtenten.nl | 3 | 3 |
@@ -312,10 +356,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | weidsbolsward.nl | 3 | 1 |
 | wiid.nl | 3 | 1 |
 | wittehuisolterterp.nl | 3 | 1 |
+| witterbrug.nl | 3 | 1 |
+| wokkywokky.nl | 3 | 1 |
 | workum.nl | 3 | 2 |
 | ynehaven.nl | 3 | 1 |
 | 2gemeenten.nl | 2 | 1 |
-| amicaalgrou.nl | 2 | 1 |
 | badhotelbruin.nl | 2 | 1 |
 | badhuys.com | 2 | 1 |
 | badmeesterkeimpe.nl | 2 | 1 |
@@ -325,29 +370,52 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | basuin.nl | 2 | 1 |
 | beerandburgersfactory.nl | 2 | 1 |
 | beersbarrels.nl | 2 | 2 |
+| belgischekeizer.nl | 2 | 1 |
 | bergsmaeasterein.nl | 2 | 1 |
 | bierhalle.nl | 2 | 1 |
+| bijhammingh.nl | 2 | 1 |
+| bistrodeopschepper.nl | 2 | 1 |
 | bistroduinkerken.nl | 2 | 1 |
 | bistrohetruiterskwartiertje.nl | 2 | 1 |
 | blauwekater.nl | 2 | 1 |
 | blauwetent.nl | 2 | 1 |
+| blendbolsward.nl | 2 | 1 |
 | blije.frl | 2 | 1 |
+| bodega-y-tapas.nl | 2 | 1 |
 | boekanier.cafe | 2 | 1 |
 | boelleeuwarden.nl | 2 | 1 |
 | bolsward.nl | 2 | 8 |
 | brasserie-brandaris.nl | 2 | 1 |
 | brasseriedebrink.nl | 2 | 1 |
+| brasseriezusenzo.nl | 2 | 1 |
+| buckshotcafe.nl | 2 | 1 |
 | cafe-weerdzicht.nl | 2 | 1 |
 | cafebardewelp.nl | 2 | 1 |
 | cafecobus.nl | 2 | 1 |
+| cafededependance.nl | 2 | 1 |
+| cafedefuik.nl | 2 | 1 |
+| cafedegezelligheid.nl | 2 | 1 |
+| cafedeharemajesteit.nl | 2 | 1 |
+| cafedehetebrij.nl | 2 | 1 |
+| cafedekleineburgemeester.nl | 2 | 1 |
+| cafedeopera.nl | 2 | 1 |
+| cafedeplak.nl | 2 | 1 |
 | cafedeprinsleeuwarden.nl | 2 | 1 |
 | cafederee.nl | 2 | 1 |
 | cafederus.nl | 2 | 1 |
+| cafedesigaar.nl | 2 | 1 |
+| cafedesleutel.nl | 2 | 1 |
 | cafedestad.nl | 2 | 1 |
 | cafedestam-joure.nl | 2 | 1 |
+| cafefaber.nl | 2 | 1 |
 | cafefokks.nl | 2 | 1 |
+| cafehappinezz.nl | 2 | 1 |
+| cafejena.nl | 2 | 1 |
+| cafejos.nl | 2 | 1 |
 | cafekanaalzicht.nl | 2 | 1 |
+| cafekult.nl | 2 | 1 |
 | cafeodl.nl | 2 | 1 |
+| cafeossenvoort.nl | 2 | 1 |
 | cafeperridon.nl | 2 | 1 |
 | caferomano.nl | 2 | 1 |
 | cafetilt.nl | 2 | 1 |
@@ -359,29 +427,35 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | daxgastrobar.nl | 2 | 1 |
 | de-markies.nl | 2 | 1 |
 | de-potvis.nl | 2 | 1 |
+| de-visserman.nl | 2 | 1 |
 | de-witte-olifant.nl | 2 | 1 |
-| de4dames.nl | 2 | 1 |
 | debabbelaar.com | 2 | 2 |
 | deboazumermjitte.nl | 2 | 1 |
 | dedikkevandale.nl | 2 | 1 |
+| dedining.nl | 2 | 1 |
 | dedoerakterschelling.nl | 2 | 1 |
 | degoudenleeuwterherne.nl | 2 | 1 |
+| deheks.nl | 2 | 1 |
 | dehelling.nl | 2 | 1 |
 | dehofdameleeuwarden.nl | 2 | 1 |
+| dekoffer.nl | 2 | 1 |
 | dekruisweg.nl | 2 | 1 |
 | deleyen.nl | 2 | 1 |
+| deminnaar.nl | 2 | 1 |
 | denijverheid.org | 2 | 1 |
 | depolle-etenendrinken.nl | 2 | 1 |
 | deprinsmakkum.nl | 2 | 1 |
 | deskoffel.nl | 2 | 1 |
 | destee.nl | 2 | 1 |
 | deturf.nl | 2 | 1 |
+| devluchte.nl | 2 | 1 |
 | dewalrus.nl | 2 | 2 |
 | dewatersport.nl | 2 | 1 |
 | dewelvaartameland.nl | 2 | 1 |
 | dewinze.nl | 2 | 1 |
 | dezandzeebar.nl | 2 | 1 |
 | dezwaan-makkum.nl | 2 | 1 |
+| diner-cadeau.nl | 2 | 2 |
 | doelebar.nl | 2 | 2 |
 | dorppingjum.nl | 2 | 1 |
 | doublebleeuwarden.nl | 2 | 1 |
@@ -401,29 +475,34 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | facebook.com | 2 | 2 |
 | fellinileeuwarden.nl | 2 | 1 |
 | fietssport.nl | 2 | 2 |
-| fire-cafe.nl | 2 | 1 |
 | fletcher.nl | 2 | 2 |
 | freonskip.nl | 2 | 1 |
 | gasterijmanjefiek.nl | 2 | 1 |
 | gestrandvlieland.nl | 2 | 1 |
 | gewoanopedyk.frl | 2 | 1 |
+| grandcafejipp.nl | 2 | 1 |
+| grandcafekoning.nl | 2 | 1 |
+| grandcafeneuf.nl | 2 | 1 |
 | grootbolsward-ijsselmeerkust.nl | 2 | 2 |
 | grootdefryskemarren.nl | 2 | 2 |
+| gudzekop.nl | 2 | 1 |
 | gustoheerenveen.nl | 2 | 1 |
 | halvemaandokkum.nl | 2 | 1 |
+| hancate20.nl | 2 | 1 |
 | harbourameland.nl | 2 | 1 |
 | heartbreak-hotel.nl | 2 | 1 |
 | heerenveen.deswetser.nl | 2 | 1 |
 | hekseketel.nl | 2 | 1 |
+| hesz.nl | 2 | 2 |
 | hetbourgondischegevoel.nl | 2 | 1 |
 | hetnoorderke.nl | 2 | 1 |
-| hetoudeboothuis.nl | 2 | 1 |
 | highteawereld.nl | 2 | 2 |
 | hopperdrachten.nl | 2 | 1 |
 | hotel-deposthoorn.nl | 2 | 1 |
 | hoteljans.nl | 2 | 1 |
 | hotelnobel.nl | 2 | 1 |
 | hotelteernstra.nl | 2 | 1 |
+| hulsbeek.nl | 2 | 1 |
 | indo-hierist.nl | 2 | 1 |
 | insolence-restaurant.nl | 2 | 1 |
 | jaarbeurs.nl | 2 | 2 |
@@ -434,22 +513,30 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | kleinvaarwater-ameland.nl | 2 | 2 |
 | knockoutcomedy.nl | 2 | 1 |
 | kolonienvanweldadigheid.nl | 2 | 2 |
+| kopjegenieten.nl | 2 | 1 |
 | kroeg.aldeste.nl | 2 | 1 |
+| kroegvanklaas.nl | 2 | 1 |
 | krommeknilles.nl | 2 | 1 |
 | landhuisindestad.nl | 2 | 1 |
+| lazylemon.nl | 2 | 1 |
 | le.bow.ski | 2 | 1 |
 | leeuwarden058.nl | 2 | 2 |
 | lefebvre.nl | 2 | 1 |
 | lejournal.nl | 2 | 1 |
 | lemmer-leeft.nl | 2 | 3 |
+| lemonade-raalte.nl | 2 | 1 |
+| lils.nl | 2 | 1 |
 | loft88.nl | 2 | 1 |
 | luifelutrecht.nl | 2 | 1 |
 | margiesutrecht.nl | 2 | 1 |
+| menunu.nl | 2 | 2 |
 | missethoreca.nl | 2 | 2 |
 | mooibarradeel.nl | 2 | 2 |
 | moos-utrecht.nl | 2 | 1 |
 | nederlandsebiercultuur.nl | 2 | 2 |
+| nikkisdalfsen.nl | 2 | 1 |
 | njoypoolcentrum.nl | 2 | 1 |
+| oalkroegie.nl | 2 | 1 |
 | oantwettergrou.nl | 2 | 1 |
 | oldeberkoop.nl | 2 | 2 |
 | ondernemendsneek.nl | 2 | 2 |
@@ -463,9 +550,15 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | papiscomfortkitchen.com | 2 | 2 |
 | partyflock.nl | 2 | 2 |
 | paulkruger.frl | 2 | 1 |
+| paviljoenflonk.nl | 2 | 1 |
 | paviljoentmar.nl | 2 | 1 |
+| pelles.nl | 2 | 1 |
+| persee.nl | 2 | 1 |
 | pieterjelles.nl | 2 | 1 |
 | pizzeria-debranding.nl | 2 | 1 |
+| plein10.nl | 2 | 1 |
+| ponkje.nl | 2 | 1 |
+| ponybargieten.nl | 2 | 1 |
 | postcode-adresboek.nl | 2 | 2 |
 | proeflokaalwouters.nl | 2 | 1 |
 | puravidafoodbar.nl | 2 | 1 |
@@ -477,6 +570,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | restaurant273.com | 2 | 1 |
 | restaurant7wouden.nl | 2 | 1 |
 | restaurantdefuke.nl | 2 | 1 |
+| restaurantdeturfsteker.nl | 2 | 1 |
 | restaurantdewildeman.nl | 2 | 1 |
 | restaurantstranders.nl | 2 | 1 |
 | rinsmamodeplein.nl | 2 | 1 |
@@ -495,13 +589,18 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | songkick.com | 2 | 1 |
 | sportstadcafe.nl | 2 | 1 |
 | stadscafe-artisante.nl | 2 | 1 |
+| stadscafeblauw.nl | 2 | 1 |
+| stadscafepronk.nl | 2 | 1 |
 | stadsschouwburg-utrecht.nl | 2 | 2 |
+| stationsplein2.nl | 2 | 1 |
 | steaksandribs.nl | 2 | 1 |
 | stekleeuwarden.nl | 2 | 1 |
 | stellingwerf.nl | 2 | 2 |
 | stichtsetaveerne.nl | 2 | 1 |
 | stockholmcafe.nl | 2 | 1 |
 | stokerkoffiebar.nl | 2 | 1 |
+| storm-terschelling.nl | 2 | 1 |
+| straatfestivalzwolle.nl | 2 | 2 |
 | strandpaviljoendebranding.nl | 2 | 1 |
 | talud9.nl | 2 | 1 |
 | taphuys.nl | 2 | 1 |
@@ -512,6 +611,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | theater.nl | 2 | 2 |
 | thegrandshuffle.nl | 2 | 1 |
 | thelaunchthoekje.nl | 2 | 1 |
+| thijs-co.nl | 2 | 1 |
 | thusdrachten.nl | 2 | 1 |
 | tivolivredenburg.nl | 2 | 1 |
 | tjaarda.nl | 2 | 1 |
@@ -519,20 +619,28 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | tripadvisor.fr | 2 | 2 |
 | tstadhuys.nl | 2 | 1 |
 | twapenvanterschelling.nl | 2 | 1 |
+| uitinoldenzaal.nl | 2 | 2 |
+| uurwerker.nl | 2 | 1 |
 | van-heeckeren.nl | 2 | 1 |
 | vierenbijfier.nl | 2 | 1 |
 | vijfpoort.nl | 2 | 1 |
+| vriendenvanleeuwarden.nl | 2 | 1 |
 | vvbl.nl | 2 | 2 |
 | wadanderz.nl | 2 | 1 |
+| wadapartja.nl | 2 | 1 |
 | waddenweer.nl | 2 | 2 |
 | watervakantie.nl | 2 | 2 |
 | waze.com | 2 | 2 |
 | wijnbarvinvin.nl | 2 | 1 |
+| winschoten.roegh.nl | 2 | 1 |
 | zakkendrager.nl | 2 | 1 |
 | zleeuwarden.nl | 2 | 1 |
 | zonneweeldets.nl | 2 | 1 |
+| zuidwestdrenthe.nl | 2 | 2 |
+| zusbarkitchen.nl | 2 | 1 |
 | 1841.nl | 1 | 3 |
 | 33dokkum.nl | 1 | 1 |
+| 3uiltjes.nl | 1 | 1 |
 | aan-de-gracht.nl | 1 | 1 |
 | aandehoarne.nl | 1 | 1 |
 | actiefonline.nl | 1 | 1 |
@@ -541,6 +649,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | agendaleeuwarden.nl | 1 | 0 |
 | aldeboarn.frl | 1 | 1 |
 | aldestempel.nl | 1 | 1 |
+| allebedrijveninzwolle.nl | 1 | 1 |
 | app.bedrijfsmarkt.nl | 1 | 1 |
 | ardoer.com | 1 | 1 |
 | arthotelharlingen.nl | 1 | 1 |
@@ -548,15 +657,18 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | aw-horecamakelaars.nl | 1 | 1 |
 | bakkeveen.nl | 1 | 1 |
 | bar-bet.nl | 1 | 1 |
+| bar-robuuzt.nl | 1 | 1 |
 | barbarak.nl | 1 | 1 |
 | barcava.nl | 1 | 1 |
 | bardobelo.nl | 1 | 1 |
+| barhop1punt6.nl | 1 | 1 |
 | baristacafe.nl | 1 | 1 |
 | baritkypmantsje.nl | 1 | 1 |
 | barjosefien.nl | 1 | 1 |
 | barpakhuis.nl | 1 | 1 |
 | barpatine.nl | 1 | 1 |
 | barwalden.nl | 1 | 1 |
+| baxbier.com | 1 | 1 |
 | beijkcatering.nl | 1 | 1 |
 | belleetnonna.nl | 1 | 1 |
 | bestellen.cheungkwong.nl | 1 | 1 |
@@ -569,23 +681,32 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | bistrobrulee.nl | 1 | 1 |
 | biton.nl | 1 | 1 |
 | blackhorsecafe.nl | 1 | 1 |
-| blendbolsward.nl | 1 | 1 |
-| bodega-y-tapas.nl | 1 | 1 |
+| blijzwolle.nl | 1 | 1 |
+| blondepater.nl | 1 | 1 |
 | bodytalk-utrecht.metro.bar | 1 | 1 |
 | boerenshot.com | 1 | 3 |
 | boot122.nl | 1 | 1 |
 | boote-magazin.de | 1 | 1 |
 | boulevardutrecht.nl | 1 | 1 |
+| bovenmeestersteenwijk.nl | 1 | 1 |
 | bowlingdekaden.nl | 1 | 1 |
 | brassbandhalleluja.nl | 1 | 1 |
+| brasseriedehuuskamer.nl | 1 | 1 |
+| brinkassen.nl | 1 | 1 |
 | brisa.nl | 1 | 1 |
 | brommerritten.nl | 1 | 1 |
 | broodopameland.nl | 1 | 1 |
 | brothersinlawtaphouse.nl | 1 | 1 |
 | brouwerij84.nl | 1 | 1 |
+| burgersenzo.com | 1 | 1 |
+| cafe-atlanta.nl | 1 | 1 |
+| cafe-eureka.nl | 1 | 1 |
 | cafe-olivier.be | 1 | 1 |
+| cafe-omejan.nl | 1 | 1 |
+| cafe-vanrijn.nl | 1 | 1 |
 | cafebak.nl | 1 | 1 |
 | cafebarde.nl | 1 | 1 |
+| cafebardebuurman.nl | 1 | 1 |
 | cafebardewelp.eatbu.com | 1 | 1 |
 | cafebarskutsje.jouwweb.nl | 1 | 1 |
 | cafebartskutsje.intropagina.nl | 1 | 1 |
@@ -595,21 +716,35 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | cafeboven.nl | 1 | 1 |
 | cafecambuur.jouwweb.nl | 1 | 1 |
 | cafeclaire.nl | 1 | 1 |
+| cafeclassen.nl | 1 | 1 |
+| cafedeamer.nl | 1 | 1 |
 | cafedebeuntjes.nl | 1 | 1 |
+| cafedebres.nl | 1 | 1 |
+| cafededeut.nl | 1 | 1 |
 | cafedefantast.nl | 1 | 1 |
 | cafedekalkman.nl | 1 | 1 |
+| cafedeklikspaan.nl | 1 | 1 |
+| cafedekoppelpaarden.nl | 1 | 1 |
 | cafedekroonsneek.nl | 1 | 1 |
+| cafedekuiperij.nl | 1 | 1 |
 | cafedeoase.nl | 1 | 1 |
+| cafedepimpelaar.nl | 1 | 1 |
 | cafedepostillon.nl | 1 | 1 |
 | cafedepotdeksel.nl | 1 | 1 |
 | cafederat.nl | 1 | 1 |
 | cafedespoek.nl | 1 | 1 |
 | cafedestrohoed.nl | 1 | 1 |
+| cafedetagrijn.com | 1 | 1 |
+| cafedetoeter.nl | 1 | 1 |
+| cafedezolder.com | 1 | 1 |
 | cafedomkop.nl | 1 | 1 |
+| cafeeijckarnhem.nl | 1 | 1 |
 | cafeflater.nl | 1 | 1 |
 | cafefokus.nl | 1 | 1 |
 | cafeheenenweer.eatbu.com | 1 | 1 |
+| cafehetbolwerk.nl | 1 | 1 |
 | cafehetgegevenpaard.nl | 1 | 1 |
+| cafehetglasinlood.nl | 1 | 1 |
 | cafehetraadhuys.nl | 1 | 1 |
 | cafehetzwaantjeterschelling.nl | 1 | 1 |
 | cafehideout.nl | 1 | 1 |
@@ -617,25 +752,39 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | cafekeet.nl | 1 | 2 |
 | cafelijn4.nl | 1 | 1 |
 | cafelombok.nl | 1 | 1 |
+| cafelou.nl | 1 | 1 |
+| cafemaxim.nl | 1 | 1 |
+| caferickys.nl | 1 | 1 |
+| cafesalud.nl | 1 | 1 |
 | cafescooters.com | 1 | 1 |
+| cafesoestdijk.nl | 1 | 1 |
 | cafetantedoor.nl | 1 | 1 |
 | cafetaria-prins.nl | 1 | 1 |
+| cafethecorner.nl | 1 | 1 |
+| cafethecrown.nl | 1 | 1 |
 | cafetsjoch.nl | 1 | 1 |
 | cafetwap.nl | 1 | 1 |
+| cafevanoudsnijmegen.nl | 1 | 1 |
 | cafevanwegen.nl | 1 | 1 |
 | cafevoortuin.nl | 1 | 1 |
 | cafevredenburg.nl | 1 | 1 |
+| cafevrijdag.nl | 1 | 1 |
 | cavesco.nl | 1 | 1 |
 | chaletsmakkum.nl | 1 | 1 |
+| chaplinspub.nl | 1 | 1 |
+| charliespub.nl | 1 | 1 |
 | cheungkwong.nl | 1 | 1 |
 | club1841.nl | 1 | 1 |
 | clubpoema.nl | 1 | 1 |
 | clubzleeuwarden.nl | 1 | 1 |
 | corner.inc | 1 | 1 |
 | danel-utrecht.nl | 1 | 1 |
+| dapperfoodcafe.nl | 1 | 1 |
+| davobieren.nl | 1 | 1 |
 | dbstudio.nl | 1 | 1 |
 | de-brass.nl | 1 | 1 |
 | de-veenhoop.nl | 1 | 1 |
+| deals.indebuurt.nl | 1 | 1 |
 | deamelander.nl | 1 | 1 |
 | debastaard.nl | 1 | 1 |
 | debierkantine.com | 1 | 1 |
@@ -648,10 +797,16 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | deepgrooves.eu | 1 | 1 |
 | degaraazje.nl | 1 | 1 |
 | degekroondeleeuw.nl | 1 | 1 |
+| degrillerije.sitedish.shop | 1 | 1 |
+| deheerenhoogeveen.nl | 1 | 1 |
 | deheerenvanderschelling.nl | 1 | 1 |
 | deherbergameland.nl | 1 | 1 |
+| deherbergommen.nl | 1 | 1 |
+| dehip.nl | 1 | 1 |
 | dejansbar.nl | 1 | 1 |
 | dekantelaar.cafe | 1 | 1 |
+| dekarre.nl | 1 | 1 |
+| dekater.com | 1 | 1 |
 | dekoperenkees.nl | 1 | 1 |
 | dekrommeharing.nl | 1 | 1 |
 | delindebar.nl | 1 | 1 |
@@ -666,10 +821,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | dewadden.nl | 1 | 1 |
 | dewoudzangers.nl | 1 | 1 |
 | dezaak-utrecht.nl | 1 | 1 |
-| dezaak.cafe | 1 | 1 |
 | dezaakharlingen.nl | 1 | 1 |
+| diggels.com | 1 | 1 |
 | dikkedries.nl | 1 | 1 |
-| diner-cadeau.nl | 1 | 1 |
+| dinercafeplein.nl | 1 | 1 |
 | dinestar.nl | 1 | 1 |
 | discover-utrecht.com | 1 | 1 |
 | djfiasco.nl | 1 | 1 |
@@ -682,12 +837,14 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | easterein.nl | 1 | 1 |
 | eatoutmap.com | 1 | 1 |
 | eencafe.nl | 1 | 1 |
+| eetcafe-lambik.nl | 1 | 1 |
 | eetcafe55.nl | 1 | 1 |
 | eetcafebreed.eatbu.com | 1 | 1 |
 | eetcafedebaron.nl | 1 | 1 |
 | eetcafededammesaan.ultimatumapp.com | 1 | 1 |
 | eetcafedefluessen.nl | 1 | 1 |
 | eetcafedekoornbeurs.nl | 1 | 1 |
+| eetcafedeopstal.nl | 1 | 1 |
 | eetcafedepoort.nl | 1 | 1 |
 | eetcafehetwapenvanooststellingwerf.nl | 1 | 1 |
 | eetcafetbreed.restaurants-info.com | 1 | 1 |
@@ -695,6 +852,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | eethuishetbildt.nl | 1 | 1 |
 | eigentijds.com | 1 | 1 |
 | enoteca-harlingen.nl | 1 | 1 |
+| ensemblezwolle.nl | 1 | 1 |
 | es.restaurantguru.com | 1 | 1 |
 | espressobar-smuk.nl | 1 | 1 |
 | evepla.com | 1 | 1 |
@@ -704,15 +862,23 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | fenixsneek.nl | 1 | 1 |
 | flaman-terschelling.nl | 1 | 1 |
 | florinutrecht.nl | 1 | 1 |
+| folkingebrew.nl | 1 | 1 |
+| fredgies.nl | 1 | 1 |
 | funda.nl | 1 | 1 |
 | gastrobarflorijn.nl | 1 | 1 |
+| gastvrijzwolle.nl | 1 | 1 |
 | gaysite.nl | 1 | 1 |
 | geitenbode.nl | 1 | 1 |
 | genieteninterherne.nl | 1 | 1 |
 | glartent.com | 1 | 1 |
 | go-kids.nl | 1 | 1 |
+| goudenkarper.nl | 1 | 1 |
+| grandcafedemajesteit.nl | 1 | 1 |
+| grandcafejavaveendam.nl | 1 | 1 |
 | grandcafekreas.nl | 1 | 1 |
 | grandcafeliving.nl | 1 | 1 |
+| grandcafemarron.nl | 1 | 1 |
+| grandcafevanberesteyn.nl | 1 | 1 |
 | grasvandeburen.nl | 1 | 1 |
 | grootcafemnzusje.wixsite.com | 1 | 1 |
 | guide.michelin.com | 1 | 1 |
@@ -720,12 +886,16 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | harbourhubhotel.nl | 1 | 1 |
 | hartlooper.nl | 1 | 1 |
 | hcrdeharmonie.nl | 1 | 1 |
+| heerenvancoevorden.nl | 1 | 1 |
 | heerenveen.snookerpoolcentrum.nl | 1 | 1 |
 | heerenveenlokaal.nl | 1 | 1 |
 | hemel-aarde.nl | 1 | 1 |
 | herbergdezwaan.nl | 1 | 1 |
+| hesselscafe.nl | 1 | 1 |
 | hetamsterdamschekoffijhuis.nl | 1 | 1 |
 | hetoudetolhuys.nl | 1 | 1 |
+| hetvliegendepaard.nl | 1 | 1 |
+| hetwapen.nl | 1 | 1 |
 | hetwapenvanbarradeel.com | 1 | 1 |
 | historischcentrumfraneker.nl | 1 | 1 |
 | hofman-utrecht.nl | 1 | 1 |
@@ -734,6 +904,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | hoteltjaarda.com | 1 | 1 |
 | hotelvak.eu | 1 | 1 |
 | houtsje.nl | 1 | 1 |
+| huisdebeurs.nl | 1 | 1 |
 | ietstedoen.nl | 1 | 1 |
 | indeomgeving.nl | 1 | 1 |
 | inmakkum.nl | 1 | 1 |
@@ -749,6 +920,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | kafee8.nl | 1 | 1 |
 | karaokebarnachtegaal.nl | 1 | 1 |
 | kargadoor.nl | 1 | 1 |
+| keernpunt.nl | 1 | 1 |
 | keunstwurk.nl | 1 | 1 |
 | kleinberlijn.de | 1 | 1 |
 | knypstermerke.nl | 1 | 1 |
@@ -766,10 +938,12 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | leeuwarden.uitloper.nu | 1 | 1 |
 | leeuwardenstudentcity.com | 1 | 1 |
 | leeuwardenstudentcity.nl | 1 | 1 |
+| leeuwtje-meppel.nl | 1 | 1 |
 | lefrenchcafe.nl | 1 | 1 |
 | lekkerindebuurt.nl | 1 | 1 |
 | leprovence.nl | 1 | 1 |
 | levels-harlingen.nl | 1 | 1 |
+| lokaaldelfzijl.com | 1 | 1 |
 | lokaleregelgeving.overheid.nl | 1 | 0 |
 | loodscafe.nl | 1 | 2 |
 | maats.cc | 1 | 1 |
@@ -783,7 +957,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | mblend.nl | 1 | 1 |
 | menuweb.menu | 1 | 1 |
 | misterjacks.nl | 1 | 1 |
+| moekevaatstra.nl | 1 | 1 |
 | mooidrachten.nl | 1 | 1 |
+| moortgat.nl | 1 | 1 |
+| moriaankampen.nl | 1 | 1 |
 | morrowutrecht.nl | 1 | 1 |
 | mr-finch.nl | 1 | 1 |
 | musicals.nl | 1 | 1 |
@@ -794,15 +971,22 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | nationaledinercadeaukaart.nl | 1 | 1 |
 | nederlandfietsland.nl | 1 | 1 |
 | nes-cafe-ameland.nl | 1 | 1 |
+| neudenieuws.beehiiv.com | 1 | 1 |
 | neutje.nl | 1 | 1 |
+| newcafeimage.nl | 1 | 1 |
+| nielz.nl | 1 | 1 |
 | nieuws030.nl | 1 | 1 |
+| nijmegen-nieuws.nl | 1 | 1 |
 | nomono-utrecht.nl | 1 | 1 |
 | novateur.nl | 1 | 1 |
 | novovibe.com | 1 | 1 |
+| oblomov-by-jk.nl | 1 | 1 |
 | oerrock.nl | 1 | 1 |
 | oka18.nl | 1 | 1 |
+| onderdeeiken.nl | 1 | 1 |
 | onderdepannen.eu | 1 | 1 |
 | ontdek-terschelling.nl | 1 | 1 |
+| ontdekmeppel.nl | 1 | 1 |
 | oostria.nl | 1 | 1 |
 | oproerbrouwerij.nl | 1 | 1 |
 | opzuidutrecht.nl | 1 | 1 |
@@ -811,6 +995,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | organisaties.overheid.nl | 1 | 1 |
 | oudega-swf.nl | 1 | 1 |
 | oudepierement.nl | 1 | 1 |
+| oudewacht.nl | 1 | 1 |
 | ovijlst.nl | 1 | 1 |
 | ovkoudum.nl | 1 | 1 |
 | ovs-skarsterlan.nl | 1 | 1 |
@@ -818,9 +1003,13 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | paesens-moddergat.nl | 1 | 1 |
 | pages.resmio.com | 1 | 1 |
 | paloma-utrecht.nl | 1 | 1 |
+| pand147.nl | 1 | 1 |
 | pandje.com | 1 | 1 |
+| parkzicht.com | 1 | 1 |
 | persbureau-ameland.nl | 1 | 1 |
 | petrusenpaulusparochie.nl | 1 | 1 |
+| piethuisman.nl | 1 | 1 |
+| pintelier.nl | 1 | 1 |
 | pizzeria-jubbega.nl | 1 | 1 |
 | podiuminfo.nl | 1 | 1 |
 | poolcafeleeuwarden.nl | 1 | 1 |
@@ -828,26 +1017,34 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | postcode.site | 1 | 1 |
 | postcodebijadres.nl | 1 | 1 |
 | preview.restaurantconcours.nl | 1 | 1 |
+| proeflokaalbelgie.nl | 1 | 1 |
 | pub84.nl | 1 | 1 |
 | q-info.com | 1 | 1 |
+| rabenhauptgroningen.nl | 1 | 1 |
 | restauplant.com | 1 | 1 |
 | restaurant-broei.com | 1 | 1 |
 | restaurantaandegracht.nl | 1 | 1 |
 | restaurantboppedegolle.nl | 1 | 1 |
 | restaurantconcours.nl | 1 | 1 |
+| restaurantdehemel.nl | 1 | 1 |
 | restaurantdeklokkenstoel.nl | 1 | 1 |
 | restaurantgids.nl | 1 | 1 |
+| restaurantgraansilo.nl | 1 | 1 |
 | restaurantkoffiepot.nl | 1 | 1 |
+| restaurantpuik.nl | 1 | 1 |
 | restaurantwest.nl | 1 | 1 |
 | rijsterbosch.nl | 1 | 1 |
 | rockandroll-terschelling.nl | 1 | 1 |
 | rockcafe-leeuwarden.nl | 1 | 1 |
+| roden.nl | 1 | 1 |
 | rondevangorredijk.nl | 1 | 1 |
 | roodhert.nl | 1 | 1 |
 | routeyou.com | 1 | 1 |
 | rubyrose-utrecht.nl | 1 | 1 |
 | rum-club.nl | 1 | 1 |
+| rustendejager.nl | 1 | 1 |
 | scamele.nl | 1 | 1 |
+| schippershuus.nl | 1 | 1 |
 | secure.bowlingnbf.nl | 1 | 1 |
 | shootersleeuwarden.nl | 1 | 1 |
 | shop.ikbenaanwezig.nl | 1 | 1 |
@@ -866,21 +1063,23 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | spyntje.net | 1 | 1 |
 | staalfabriq.nl | 1 | 1 |
 | stadsbrouwerijroodnoot.nl | 1 | 1 |
+| stadscafebijzon.nl | 1 | 1 |
+| stadtenschede.de | 1 | 1 |
 | stage-entertainment.nl | 1 | 1 |
 | standaard.be | 1 | 1 |
 | stathe.nl | 1 | 1 |
 | static1.squarespace.com | 1 | 1 |
-| stationsplein2.nl | 1 | 1 |
+| stayingroningen.com | 1 | 1 |
 | stekleeuwarden.foodticket.nl | 1 | 1 |
 | stiekmtrots.nl | 1 | 1 |
 | stiens.frl | 1 | 1 |
 | stienser.nl | 1 | 1 |
 | storage.pubble.nl | 1 | 2 |
-| storm-terschelling.nl | 1 | 1 |
 | strandpaviljoenballum.53development.nl | 1 | 1 |
 | streets.openalfa.nl | 1 | 2 |
 | studentenwegwijzer.nl | 1 | 1 |
 | suwald.nl | 1 | 1 |
+| swolschcafe.nl | 1 | 1 |
 | t-diel.nl | 1 | 1 |
 | t-hoekje-ferwert.nl | 1 | 1 |
 | taf.frl | 1 | 1 |
@@ -893,7 +1092,9 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | themick.nl | 1 | 1 |
 | thesunset.nl | 1 | 1 |
 | thuisbezorgd.nl | 1 | 1 |
+| tipsvoordrenthe.nl | 1 | 1 |
 | to-the-beach.com | 1 | 1 |
+| toegankelijkgroningen.nl | 1 | 1 |
 | tolhuisjoure.nl | 1 | 1 |
 | top-rated.online | 1 | 1 |
 | toque.nl | 1 | 1 |
@@ -905,6 +1106,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | uitbalk.com | 1 | 1 |
 | uitdrachten.com | 1 | 1 |
 | uitheerenveen.com | 1 | 0 |
+| uitinenschede.nl | 1 | 1 |
 | uitleeuwarden.com | 1 | 0 |
 | uitsneek.com | 1 | 0 |
 | ulubar.nl | 1 | 2 |
@@ -914,10 +1116,12 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | uu.nl | 1 | 1 |
 | vandestreekbier.nl | 1 | 2 |
 | visitgorredijk.nl | 1 | 1 |
+| visitkampen.nl | 1 | 1 |
 | visitlangweer.wordpress.com | 1 | 1 |
+| visitnijmegen.com | 1 | 1 |
 | visitvlieland.nl | 1 | 1 |
+| visitweerribbenwieden.com | 1 | 1 |
 | voorelkaarplein.nl | 1 | 1 |
-| vriendenvanleeuwarden.nl | 1 | 1 |
 | vvvschiermonnikoog.com | 1 | 1 |
 | vvvterschelling.com | 1 | 2 |
 | vvvterschelling.de | 1 | 1 |
@@ -926,19 +1130,24 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 | waldmantsjedrachten.nl | 1 | 1 |
 | weldadigoord.nl | 1 | 1 |
 | werkenbijutrechtsehorecagroep.nl | 1 | 1 |
+| westerburcht.nl | 1 | 1 |
 | westersail.nl | 1 | 1 |
 | wijnbar-kurk.nl | 1 | 1 |
 | wijnberg-bolsward.nl | 1 | 1 |
+| wijnboerzwolle.nl | 1 | 1 |
+| wijnhuiszwolle.nl | 1 | 1 |
 | willemslok.nl | 1 | 1 |
 | winkelcentrumbilgaard.nl | 1 | 1 |
 | wirdum-swichum.nl | 1 | 1 |
 | wommels.nl | 1 | 1 |
+| woodies-zwolle.nl | 1 | 1 |
 | wrald.frl | 1 | 1 |
 | wyb.nl | 1 | 1 |
 | zaaltien.nl | 1 | 1 |
 | zeezicht-terschelling.nl | 1 | 1 |
 | zekaa.com | 1 | 1 |
 | zusjedrachten.nl | 1 | 1 |
+| zusjesdeboer.nl | 1 | 1 |
 
 ## Alle opgeslagen bron-URL's
 
@@ -961,6 +1170,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### 33dokkum.nl
 
 - [https://www.33dokkum.nl/](https://www.33dokkum.nl/) — achtergrond, sluitingstijden, website; Club33; bronveld gecontroleerd: onbekend
+
+### 3uiltjes.nl
+
+- [https://www.3uiltjes.nl/](https://www.3uiltjes.nl/) — achtergrond, openingstijden, sluitingstijden, website; De Drie Uiltjes; bronveld gecontroleerd: onbekend
 
 ### aan-de-gracht.nl
 
@@ -999,6 +1212,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### aldestempel.nl
 
 - [https://aldestempel.nl/](https://aldestempel.nl/) — achtergrond; Grand café De Alde Stempel; bronveld gecontroleerd: onbekend
+
+### allebedrijveninzwolle.nl
+
+- [https://www.allebedrijveninzwolle.nl/bedrijf/cafe-de-gezelligheid-zwolle/](https://www.allebedrijveninzwolle.nl/bedrijf/cafe-de-gezelligheid-zwolle/) — achtergrond; Café De Gezelligheid; bronveld gecontroleerd: onbekend
 
 ### allebiz.nl
 
@@ -1055,6 +1272,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.allebiz.nl/cafe-de-ree-0515-858-813](https://www.allebiz.nl/cafe-de-ree-0515-858-813) — achtergrond; Café de Ree; bronveld gecontroleerd: onbekend
 - [https://www.allebiz.nl/cafe-den-nostalgie_1k-0514-852-122](https://www.allebiz.nl/cafe-den-nostalgie_1k-0514-852-122) — achtergrond; Restaurant De Nostalgie; bronveld gecontroleerd: onbekend
 - [https://www.allebiz.nl/club_94g-0514-562-121](https://www.allebiz.nl/club_94g-0514-562-121) — achtergrond; Club 24; bronveld gecontroleerd: onbekend
+- [https://www.allebiz.nl/de-bres_3o-050-280-7102](https://www.allebiz.nl/de-bres_3o-050-280-7102) — achtergrond; Café De Bres; bronveld gecontroleerd: onbekend
 - [https://www.allebiz.nl/de-fantast_3K-0566-601-956](https://www.allebiz.nl/de-fantast_3K-0566-601-956) — achtergrond; Café de Fantast; bronveld gecontroleerd: onbekend
 - [https://www.allebiz.nl/de-freonskip-0515-579-370](https://www.allebiz.nl/de-freonskip-0515-579-370) — achtergrond; De Freonskip; bronveld gecontroleerd: onbekend
 - [https://www.allebiz.nl/de-klokkenstoel-0566-689-301](https://www.allebiz.nl/de-klokkenstoel-0566-689-301) — achtergrond; Restaurant De Klokkenstoel; bronveld gecontroleerd: onbekend
@@ -1123,8 +1341,9 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 ### amicaalgrou.nl
 
-- [https://amicaalgrou.nl/](https://amicaalgrou.nl/) — achtergrond, openingstijden, sluitingstijden, website; Wijn-, Tap- & Eethuis Amicaal; bronveld gecontroleerd: 2026-11-05
+- [https://amicaalgrou.nl/](https://amicaalgrou.nl/) — achtergrond, openingstijden, sluitingstijden, website; Wijn-, Tap- & Eethuis Amicaal; bronveld gecontroleerd: 2026-11-13
 - [https://amicaalgrou.nl/contact/](https://amicaalgrou.nl/contact/) — achtergrond; Wijn-, Tap- & Eethuis Amicaal; bronveld gecontroleerd: onbekend
+- [https://amicaalgrou.nl/vacatures/](https://amicaalgrou.nl/vacatures/) — achtergrond; Wijn-, Tap- & Eethuis Amicaal; bronveld gecontroleerd: onbekend
 
 ### app.bedrijfsmarkt.nl
 
@@ -1182,13 +1401,17 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://bar-bet.nl/](https://bar-bet.nl/) — openingstijden, website; Bar Bet; bronveld gecontroleerd: 2026-10-31
 
+### bar-robuuzt.nl
+
+- [https://bar-robuuzt.nl/](https://bar-robuuzt.nl/) — achtergrond, openingstijden, sluitingstijden, website; Bar Robuuzt; bronveld gecontroleerd: onbekend
+
 ### barbarak.nl
 
 - [https://barbarak.nl/](https://barbarak.nl/) — openingstijden, sluitingstijden, website; Bar Barak; bronveld gecontroleerd: 2026-10-26
 
 ### barbascule.nl
 
-- [https://www.barbascule.nl/contact](https://www.barbascule.nl/contact) — achtergrond, openingstijden, website; Bar Bascule; bronveld gecontroleerd: 2026-11-09
+- [https://www.barbascule.nl/contact](https://www.barbascule.nl/contact) — achtergrond, openingstijden, website; Bar Bascule; bronveld gecontroleerd: 2026-11-21
 - [https://www.barbascule.nl/deurbeleid](https://www.barbascule.nl/deurbeleid) — achtergrond, laatste_toegang; Bar Bascule; bronveld gecontroleerd: 2026-11-03
 - [https://www.barbascule.nl/over-ons](https://www.barbascule.nl/over-ons) — achtergrond; Bar Bascule; bronveld gecontroleerd: onbekend
 
@@ -1205,6 +1428,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### bardobelo.nl
 
 - [https://bardobelo.nl/](https://bardobelo.nl/) — openingstijden, website; Do Belo; bronveld gecontroleerd: 2026-10-31
+
+### barhop1punt6.nl
+
+- [https://www.barhop1punt6.nl/](https://www.barhop1punt6.nl/) — openingstijden, sluitingstijden, website; Bar Hop 1.6; bronveld gecontroleerd: 2026-11-22
 
 ### baristacafe.nl
 
@@ -1258,6 +1485,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://basuin.nl/](https://basuin.nl/) — website; Eetcafé De Basuin; bronveld gecontroleerd: 2026-10-31
 - [https://basuin.nl/contact/](https://basuin.nl/contact/) — openingstijden, sluitingstijden; Eetcafé De Basuin; bronveld gecontroleerd: 2026-10-31
 
+### baxbier.com
+
+- [https://www.baxbier.com/pages/contact](https://www.baxbier.com/pages/contact) — sluitingstijden, website; Baxbier Proeflokaal; bronveld gecontroleerd: onbekend
+
 ### beachclublemmer.nl
 
 - [https://www.beachclublemmer.nl/](https://www.beachclublemmer.nl/) — openingstijden, website; Beachclub Lemmer; bronveld gecontroleerd: 2026-10-31
@@ -1269,7 +1500,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.beachclubnoderstraun.com/](https://www.beachclubnoderstraun.com/) — sluitingstijden, website; Beachclub Noderstraun; bronveld gecontroleerd: 2026-10-30
 - [https://www.beachclubnoderstraun.com/cocktails](https://www.beachclubnoderstraun.com/cocktails) — achtergrond; Beachclub Noderstraun; bronveld gecontroleerd: onbekend
-- [https://www.beachclubnoderstraun.com/contact](https://www.beachclubnoderstraun.com/contact) — achtergrond, openingstijden, seizoensrooster; Beachclub Noderstraun; bronveld gecontroleerd: 2026-11-01
+- [https://www.beachclubnoderstraun.com/contact](https://www.beachclubnoderstraun.com/contact) — achtergrond, openingstijden, seizoensrooster; Beachclub Noderstraun; bronveld gecontroleerd: 2026-11-18
 
 ### beachclubsneek.nl
 
@@ -1296,6 +1527,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.beleefkollum.nl/bedrijf/grand-cafe-wald/](https://www.beleefkollum.nl/bedrijf/grand-cafe-wald/) — achtergrond; Grand Café WALD; bronveld gecontroleerd: onbekend
 - [https://www.beleefkollum.nl/bedrijf/paradiso-horeca-bv/](https://www.beleefkollum.nl/bedrijf/paradiso-horeca-bv/) — achtergrond; Eetcafé De Koornbeurs, Paradiso Bar; bronveld gecontroleerd: onbekend
 - [https://www.beleefkollum.nl/leden/](https://www.beleefkollum.nl/leden/) — achtergrond; Paradiso Bar; bronveld gecontroleerd: onbekend
+
+### belgischekeizer.nl
+
+- [https://www.belgischekeizer.nl/](https://www.belgischekeizer.nl/) — website; De Belgische Keizer; bronveld gecontroleerd: onbekend
+- [https://www.belgischekeizer.nl/contact/](https://www.belgischekeizer.nl/contact/) — achtergrond, openingstijden, sluitingstijden; De Belgische Keizer; bronveld gecontroleerd: 2026-11-23
 
 ### belleetnonna.nl
 
@@ -1347,6 +1583,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://bigtruck.nl/nieuws/de-blauwe-tent](https://bigtruck.nl/nieuws/de-blauwe-tent) — achtergrond; De Blauwe Tent; bronveld gecontroleerd: onbekend
 
+### bijhammingh.nl
+
+- [https://www.bijhammingh.nl/](https://www.bijhammingh.nl/) — openingstijden, sluitingstijden, website; Café Bij Hammingh; bronveld gecontroleerd: 2026-11-20
+- [https://www.bijhammingh.nl/menukaart](https://www.bijhammingh.nl/menukaart) — achtergrond; Café Bij Hammingh; bronveld gecontroleerd: onbekend
+
 ### bijonsindebrouwerij.nl
 
 - [https://bijonsindebrouwerij.nl/](https://bijonsindebrouwerij.nl/) — website; In de Brouwerij; bronveld gecontroleerd: 2026-10-30
@@ -1371,6 +1612,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://bistrobrulee.nl/](https://bistrobrulee.nl/) — openingstijden, website; Bistro BRÛLÉE; bronveld gecontroleerd: 2026-11-02
 
+### bistrodeopschepper.nl
+
+- [https://www.bistrodeopschepper.nl/](https://www.bistrodeopschepper.nl/) — website; Bistro de Opschepper; bronveld gecontroleerd: onbekend
+- [https://www.bistrodeopschepper.nl/contact/](https://www.bistrodeopschepper.nl/contact/) — achtergrond; Bistro de Opschepper; bronveld gecontroleerd: onbekend
+
 ### bistroduinkerken.nl
 
 - [https://bistroduinkerken.nl/](https://bistroduinkerken.nl/) — achtergrond, website; Bistro Duinkerken; bronveld gecontroleerd: 2026-11-01
@@ -1383,7 +1629,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 ### bistroworkum.nl
 
-- [https://www.bistroworkum.nl/](https://www.bistroworkum.nl/) — openingstijden, sluitingstijden, website; Bistro Workum; bronveld gecontroleerd: 2026-10-30
+- [https://www.bistroworkum.nl/](https://www.bistroworkum.nl/) — openingstijden, sluitingstijden, website; Bistro Workum; bronveld gecontroleerd: 2026-12-01
 - [https://www.bistroworkum.nl/menukaarten](https://www.bistroworkum.nl/menukaarten) — achtergrond; Bistro Workum; bronveld gecontroleerd: onbekend
 - [https://www.bistroworkum.nl/reserveren](https://www.bistroworkum.nl/reserveren) — achtergrond; Bistro Workum; bronveld gecontroleerd: onbekend
 
@@ -1408,14 +1654,24 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### blendbolsward.nl
 
 - [https://blendbolsward.nl/](https://blendbolsward.nl/) — achtergrond, sluitingstijden, website; Blend Bolsward; bronveld gecontroleerd: 2026-11-01
+- [https://blendbolsward.nl/menu/](https://blendbolsward.nl/menu/) — achtergrond; Blend Bolsward; bronveld gecontroleerd: onbekend
 
 ### blije.frl
 
 - [https://blije.frl/agenda/2026-06-04/](https://blije.frl/agenda/2026-06-04/) — achtergrond; Spoarke Blije; bronveld gecontroleerd: onbekend
 - [https://blije.frl/strjittekeatsen/](https://blije.frl/strjittekeatsen/) — achtergrond; Spoarke Blije; bronveld gecontroleerd: onbekend
 
+### blijzwolle.nl
+
+- [https://www.blijzwolle.nl/contact/](https://www.blijzwolle.nl/contact/) — sluitingstijden, website; Stadscafé Blij; bronveld gecontroleerd: onbekend
+
+### blondepater.nl
+
+- [https://blondepater.nl/](https://blondepater.nl/) — openingstijden, sluitingstijden, website; Café de Blonde Pater; bronveld gecontroleerd: 2026-11-24
+
 ### bodega-y-tapas.nl
 
+- [https://www.bodega-y-tapas.nl/menukaart/](https://www.bodega-y-tapas.nl/menukaart/) — achtergrond; Bodega y Tapas Sneek; bronveld gecontroleerd: onbekend
 - [https://www.bodega-y-tapas.nl/vestigingen/sneek/](https://www.bodega-y-tapas.nl/vestigingen/sneek/) — openingstijden, website; Bodega y Tapas Sneek; bronveld gecontroleerd: 2026-11-01
 
 ### bodytalk-utrecht.metro.bar
@@ -1467,6 +1723,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.boulevardutrecht.nl/](https://www.boulevardutrecht.nl/) — website; Cerveceria Boulevard; bronveld gecontroleerd: 2026-10-26
 
+### bovenmeestersteenwijk.nl
+
+- [https://www.bovenmeestersteenwijk.nl/](https://www.bovenmeestersteenwijk.nl/) — openingstijden, sluitingstijden, website; Bovenmeester Diner & Lounge; bronveld gecontroleerd: 2026-11-20
+
 ### bowlingdekaden.nl
 
 - [https://www.bowlingdekaden.nl/](https://www.bowlingdekaden.nl/) — achtergrond, openingstijden, sluitingstijden, website; Grand Café Bowling de Kaden; bronveld gecontroleerd: 2026-10-29
@@ -1508,7 +1768,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://brasseriedehildenberg.nl/index.php/kerst](https://brasseriedehildenberg.nl/index.php/kerst) — achtergrond; Brasserie de Hildenberg; bronveld gecontroleerd: onbekend
 - [https://brasseriedehildenberg.nl/index.php/reserveren](https://brasseriedehildenberg.nl/index.php/reserveren) — achtergrond; Brasserie de Hildenberg; bronveld gecontroleerd: onbekend
-- [https://www.brasseriedehildenberg.nl/](https://www.brasseriedehildenberg.nl/) — openingstijden, website; Brasserie de Hildenberg; bronveld gecontroleerd: 2026-10-31
+- [https://www.brasseriedehildenberg.nl/](https://www.brasseriedehildenberg.nl/) — openingstijden, sluitingstijden, website; Brasserie de Hildenberg; bronveld gecontroleerd: 2026-10-31
+
+### brasseriedehuuskamer.nl
+
+- [https://brasseriedehuuskamer.nl/](https://brasseriedehuuskamer.nl/) — openingstijden, sluitingstijden, website; Brasserie de Huuskamer; bronveld gecontroleerd: 2026-11-21
 
 ### brasseriedejasmijn.nl
 
@@ -1524,6 +1788,13 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.brasseriedestadstuin.nl/_files/ugd/4a9c26_e1347b3d2c4548bb921f6c086d8aa3b6.pdf](https://www.brasseriedestadstuin.nl/_files/ugd/4a9c26_e1347b3d2c4548bb921f6c086d8aa3b6.pdf) — achtergrond; Brasserie De Stadstuin; bronveld gecontroleerd: onbekend
 - [https://www.brasseriedestadstuin.nl/menukaart](https://www.brasseriedestadstuin.nl/menukaart) — achtergrond; Brasserie De Stadstuin; bronveld gecontroleerd: onbekend
 
+### brasseriedunnik.nl
+
+- [https://www.brasseriedunnik.nl/](https://www.brasseriedunnik.nl/) — website; Brasserie Dunnik; bronveld gecontroleerd: onbekend
+- [https://www.brasseriedunnik.nl/all-you-can-drink-zwolle/](https://www.brasseriedunnik.nl/all-you-can-drink-zwolle/) — achtergrond; Brasserie Dunnik; bronveld gecontroleerd: onbekend
+- [https://www.brasseriedunnik.nl/borrelen-zwolle/](https://www.brasseriedunnik.nl/borrelen-zwolle/) — achtergrond; Brasserie Dunnik; bronveld gecontroleerd: onbekend
+- [https://www.brasseriedunnik.nl/contact/](https://www.brasseriedunnik.nl/contact/) — openingstijden, sluitingstijden; Brasserie Dunnik; bronveld gecontroleerd: onbekend
+
 ### brasseriespiegelaar.nl
 
 - [https://brasseriespiegelaar.nl/](https://brasseriespiegelaar.nl/) — website; Brasserie Spiegelaar; bronveld gecontroleerd: 2026-11-02
@@ -1531,11 +1802,20 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://brasseriespiegelaar.nl/menukaart/](https://brasseriespiegelaar.nl/menukaart/) — achtergrond; Brasserie Spiegelaar; bronveld gecontroleerd: onbekend
 - [https://brasseriespiegelaar.nl/onze-eigen-bieren/](https://brasseriespiegelaar.nl/onze-eigen-bieren/) — achtergrond; Brasserie Spiegelaar; bronveld gecontroleerd: onbekend
 
+### brasseriezusenzo.nl
+
+- [https://brasseriezusenzo.nl/](https://brasseriezusenzo.nl/) — website; Zus en Zo; bronveld gecontroleerd: onbekend
+- [https://brasseriezusenzo.nl/borrel/](https://brasseriezusenzo.nl/borrel/) — achtergrond; Zus en Zo; bronveld gecontroleerd: onbekend
+
 ### bravoameland.nl
 
 - [https://www.bravoameland.nl/](https://www.bravoameland.nl/) — website; Bravo Ameland; bronveld gecontroleerd: 2026-11-01
 - [https://www.bravoameland.nl/eten-drinken](https://www.bravoameland.nl/eten-drinken) — achtergrond, openingstijden, sluitingstijden; Bravo Ameland; bronveld gecontroleerd: 2026-11-01
 - [https://www.bravoameland.nl/eten-drinken/dranken](https://www.bravoameland.nl/eten-drinken/dranken) — achtergrond; Bravo Ameland; bronveld gecontroleerd: onbekend
+
+### brinkassen.nl
+
+- [https://brinkassen.nl/](https://brinkassen.nl/) — achtergrond, openingstijden, website; BRINK. Assen; bronveld gecontroleerd: 2026-11-21
 
 ### brisa.nl
 
@@ -1557,15 +1837,40 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.brouwerij84.nl/](https://www.brouwerij84.nl/) — achtergrond; Pub '84; bronveld gecontroleerd: onbekend
 
+### buckshotcafe.nl
+
+- [https://buckshotcafe.nl/](https://buckshotcafe.nl/) — openingstijden; Buckshot Café; bronveld gecontroleerd: onbekend
+- [https://www.buckshotcafe.nl/](https://www.buckshotcafe.nl/) — website; Buckshot Café; bronveld gecontroleerd: onbekend
+
+### burgersenzo.com
+
+- [https://www.burgersenzo.com/](https://www.burgersenzo.com/) — website; Foodcafé Burgers En Zo; bronveld gecontroleerd: onbekend
+
 ### buurvrouwdrachten.nl
 
 - [https://buurvrouwdrachten.nl/](https://buurvrouwdrachten.nl/) — website; Eetcafé de Buurvrouw; bronveld gecontroleerd: 2026-10-30
 - [https://buurvrouwdrachten.nl/menukaarten/](https://buurvrouwdrachten.nl/menukaarten/) — openingstijden; Eetcafé de Buurvrouw; bronveld gecontroleerd: 2026-10-30
 - [https://buurvrouwdrachten.nl/vacatures/](https://buurvrouwdrachten.nl/vacatures/) — achtergrond; Eetcafé de Buurvrouw; bronveld gecontroleerd: onbekend
 
+### cafe-atlanta.nl
+
+- [https://www.cafe-atlanta.nl/](https://www.cafe-atlanta.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café Atlanta; bronveld gecontroleerd: 2026-11-24
+
+### cafe-eureka.nl
+
+- [https://cafe-eureka.nl/](https://cafe-eureka.nl/) — website; Café Eureka; bronveld gecontroleerd: onbekend
+
 ### cafe-olivier.be
 
 - [https://www.cafe-olivier.be/nl/locaties/utrecht/](https://www.cafe-olivier.be/nl/locaties/utrecht/) — sluitingstijden, website; Olivier; bronveld gecontroleerd: 2026-10-25
+
+### cafe-omejan.nl
+
+- [https://cafe-omejan.nl/](https://cafe-omejan.nl/) — openingstijden, sluitingstijden, website; Café Ome Jan; bronveld gecontroleerd: 2026-11-20
+
+### cafe-vanrijn.nl
+
+- [https://cafe-vanrijn.nl/](https://cafe-vanrijn.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café van Rijn; bronveld gecontroleerd: 2026-11-24
 
 ### cafe-weerdzicht.nl
 
@@ -1579,6 +1884,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### cafebarde.nl
 
 - [https://www.cafebarde.nl/](https://www.cafebarde.nl/) — website; Café Bar-Dé; bronveld gecontroleerd: 2026-10-31
+
+### cafebardebuurman.nl
+
+- [https://www.cafebardebuurman.nl/](https://www.cafebardebuurman.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café-Bar De Buurman; bronveld gecontroleerd: 2026-11-23
 
 ### cafebardewelp.eatbu.com
 
@@ -1621,10 +1930,24 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://cafeclaire.nl/](https://cafeclaire.nl/) — website; Café Claire; bronveld gecontroleerd: 2026-10-26
 
+### cafeclassen.nl
+
+- [https://www.cafeclassen.nl/](https://www.cafeclassen.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café Classen; bronveld gecontroleerd: 2026-11-24
+
 ### cafecobus.nl
 
 - [https://cafecobus.nl/](https://cafecobus.nl/) — website; Café Biljart Cobus; bronveld gecontroleerd: 2026-10-26
 - [https://cafecobus.nl/wie-zijn-wij/](https://cafecobus.nl/wie-zijn-wij/) — laatste_toegang, onderzoeksnotitie, openingstijden, sluitingstijden; Café Biljart Cobus; bronveld gecontroleerd: 2026-10-26
+
+### cafecours.nl
+
+- [https://www.cafecours.nl/](https://www.cafecours.nl/) — achtergrond, website; Café Cours; bronveld gecontroleerd: onbekend
+- [https://www.cafecours.nl/menu](https://www.cafecours.nl/menu) — openingstijden; Café Cours; bronveld gecontroleerd: 2026-11-23
+- [https://www.cafecours.nl/menu/drankenkaart/bieren/gulpener-ipa](https://www.cafecours.nl/menu/drankenkaart/bieren/gulpener-ipa) — sluitingstijden; Café Cours; bronveld gecontroleerd: onbekend
+
+### cafedeamer.nl
+
+- [https://www.cafedeamer.nl/](https://www.cafedeamer.nl/) — website; Café De Amer; bronveld gecontroleerd: onbekend
 
 ### cafedebak.frl
 
@@ -1632,9 +1955,25 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.cafedebak.frl/contact](https://www.cafedebak.frl/contact) — achtergrond, openingstijden, sluitingstijden; Café de Bak; bronveld gecontroleerd: 2026-11-02
 - [https://www.cafedebak.frl/menu/drankenkaart](https://www.cafedebak.frl/menu/drankenkaart) — achtergrond; Café de Bak; bronveld gecontroleerd: onbekend
 
+### cafedebankveendam.nl
+
+- [https://cafedebankveendam.nl/](https://cafedebankveendam.nl/) — openingstijden, sluitingstijden, website; Café De Bank; bronveld gecontroleerd: 2026-11-24
+- [https://cafedebankveendam.nl/index.php/diner/](https://cafedebankveendam.nl/index.php/diner/) — achtergrond; Café De Bank; bronveld gecontroleerd: onbekend
+- [https://cafedebankveendam.nl/index.php/feestenenpartijen/](https://cafedebankveendam.nl/index.php/feestenenpartijen/) — achtergrond; Café De Bank; bronveld gecontroleerd: onbekend
+
+### cafedebeestenmarkt.nl
+
+- [https://cafedebeestenmarkt.nl/](https://cafedebeestenmarkt.nl/) — website; Café De Beestenmarkt; bronveld gecontroleerd: onbekend
+- [https://cafedebeestenmarkt.nl/openingstijden/](https://cafedebeestenmarkt.nl/openingstijden/) — openingstijden, sluitingstijden; Café De Beestenmarkt; bronveld gecontroleerd: onbekend
+- [https://cafedebeestenmarkt.nl/zaalverhuur/](https://cafedebeestenmarkt.nl/zaalverhuur/) — achtergrond; Café De Beestenmarkt; bronveld gecontroleerd: onbekend
+
 ### cafedebeuntjes.nl
 
 - [https://www.cafedebeuntjes.nl/](https://www.cafedebeuntjes.nl/) — openingstijden, sluitingstijden, website; Grand Café de Beuntjes; bronveld gecontroleerd: 2026-10-26
+
+### cafedebres.nl
+
+- [https://cafedebres.nl/](https://cafedebres.nl/) — website; Café De Bres; bronveld gecontroleerd: onbekend
 
 ### cafedebrink.nl
 
@@ -1648,9 +1987,38 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.cafedebuntebok.nl/Menukaart/](https://www.cafedebuntebok.nl/Menukaart/) — achtergrond; Café De Bûnte Bok; bronveld gecontroleerd: onbekend
 - [https://www.cafedebuntebok.nl/Us-Cafe/](https://www.cafedebuntebok.nl/Us-Cafe/) — achtergrond; Café De Bûnte Bok; bronveld gecontroleerd: onbekend
 
+### cafededependance.nl
+
+- [https://cafededependance.nl/](https://cafededependance.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café de Dependance; bronveld gecontroleerd: 2026-11-19
+- [https://cafededependance.nl/contacteer-ons/](https://cafededependance.nl/contacteer-ons/) — achtergrond; Café de Dependance; bronveld gecontroleerd: onbekend
+
+### cafededeut.nl
+
+- [https://www.cafededeut.nl/](https://www.cafededeut.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café De Deut; bronveld gecontroleerd: 2026-11-24
+
 ### cafedefantast.nl
 
 - [https://www.cafedefantast.nl/](https://www.cafedefantast.nl/) — sluitingstijden, website; Café de Fantast; bronveld gecontroleerd: 2026-10-30
+
+### cafedefuik.nl
+
+- [https://www.cafedefuik.nl/](https://www.cafedefuik.nl/) — achtergrond, website; Café De Fuik; bronveld gecontroleerd: onbekend
+- [https://www.cafedefuik.nl/contact/](https://www.cafedefuik.nl/contact/) — openingstijden, sluitingstijden; Café De Fuik; bronveld gecontroleerd: 2026-11-24
+
+### cafedegezelligheid.nl
+
+- [https://www.cafedegezelligheid.nl/](https://www.cafedegezelligheid.nl/) — achtergrond, openingstijden, website; Café De Gezelligheid; bronveld gecontroleerd: 2026-11-19
+- [https://www.cafedegezelligheid.nl/contact](https://www.cafedegezelligheid.nl/contact) — achtergrond; Café De Gezelligheid; bronveld gecontroleerd: onbekend
+
+### cafedeharemajesteit.nl
+
+- [https://www.cafedeharemajesteit.nl/](https://www.cafedeharemajesteit.nl/) — website; Café de Hare Majesteit; bronveld gecontroleerd: onbekend
+- [https://www.cafedeharemajesteit.nl/openingstijden](https://www.cafedeharemajesteit.nl/openingstijden) — achtergrond, openingstijden, sluitingstijden; Café de Hare Majesteit; bronveld gecontroleerd: 2026-11-20
+
+### cafedehetebrij.nl
+
+- [https://cafedehetebrij.nl/](https://cafedehetebrij.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café De Hete Brij; bronveld gecontroleerd: 2026-11-19
+- [https://cafedehetebrij.nl/contactmetdehetebrij/](https://cafedehetebrij.nl/contactmetdehetebrij/) — achtergrond; Café De Hete Brij; bronveld gecontroleerd: onbekend
 
 ### cafedekalkman.nl
 
@@ -1662,13 +2030,44 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://cafedekaterbaard.nl/berichten-uit-de-kater/](https://cafedekaterbaard.nl/berichten-uit-de-kater/) — achtergrond; Café Restaurant de Kater; bronveld gecontroleerd: onbekend
 - [https://cafedekaterbaard.nl/contactgegevens/](https://cafedekaterbaard.nl/contactgegevens/) — achtergrond; Café Restaurant de Kater; bronveld gecontroleerd: onbekend
 
+### cafedekleineburgemeester.nl
+
+- [https://cafedekleineburgemeester.nl/](https://cafedekleineburgemeester.nl/) — website; Café De Kleine Burgemeester; bronveld gecontroleerd: onbekend
+- [https://cafedekleineburgemeester.nl/contact/](https://cafedekleineburgemeester.nl/contact/) — openingstijden, sluitingstijden; Café De Kleine Burgemeester; bronveld gecontroleerd: 2026-12-01
+
+### cafedeklikspaan.nl
+
+- [https://www.cafedeklikspaan.nl/](https://www.cafedeklikspaan.nl/) — openingstijden, website; Café de Klikspaan; bronveld gecontroleerd: 2026-11-20
+
+### cafedekoppelpaarden.nl
+
+- [https://www.cafedekoppelpaarden.nl/](https://www.cafedekoppelpaarden.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café de Koppelpaarden; bronveld gecontroleerd: 2026-11-19
+
 ### cafedekroonsneek.nl
 
 - [https://cafedekroonsneek.nl/](https://cafedekroonsneek.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café De Kroon; bronveld gecontroleerd: 2026-10-29
 
+### cafedekuiperij.nl
+
+- [https://cafedekuiperij.nl/contact/](https://cafedekuiperij.nl/contact/) — openingstijden, sluitingstijden, website; Café de Kuiperij; bronveld gecontroleerd: 2026-11-20
+
 ### cafedeoase.nl
 
 - [https://www.cafedeoase.nl/](https://www.cafedeoase.nl/) — achtergrond; Café Perridon; bronveld gecontroleerd: onbekend
+
+### cafedeopera.nl
+
+- [https://cafedeopera.nl/](https://cafedeopera.nl/) — website; Café de Opera; bronveld gecontroleerd: onbekend
+- [https://cafedeopera.nl/contact/](https://cafedeopera.nl/contact/) — openingstijden, sluitingstijden; Café de Opera; bronveld gecontroleerd: 2026-11-24
+
+### cafedepimpelaar.nl
+
+- [https://www.cafedepimpelaar.nl/](https://www.cafedepimpelaar.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café De Pimpelaar; bronveld gecontroleerd: 2026-11-21
+
+### cafedeplak.nl
+
+- [https://www.cafedeplak.nl/](https://www.cafedeplak.nl/) — achtergrond; Café de Plak; bronveld gecontroleerd: onbekend
+- [https://www.cafedeplak.nl/contact](https://www.cafedeplak.nl/contact) — openingstijden, sluitingstijden, website; Café de Plak; bronveld gecontroleerd: 2026-11-24
 
 ### cafedepostillon.nl
 
@@ -1680,7 +2079,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 ### cafedeprinsleeuwarden.nl
 
-- [https://cafedeprinsleeuwarden.nl/](https://cafedeprinsleeuwarden.nl/) — website; De Prins 'H.'; bronveld gecontroleerd: onbekend
+- [https://cafedeprinsleeuwarden.nl/](https://cafedeprinsleeuwarden.nl/) — website; De Prins 'H.'; bronveld gecontroleerd: 2026-11-20
 - [https://cafedeprinsleeuwarden.nl/contact/](https://cafedeprinsleeuwarden.nl/contact/) — achtergrond, sluitingstijden; De Prins 'H.'; bronveld gecontroleerd: onbekend
 
 ### cafederat.nl
@@ -1694,8 +2093,18 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 ### cafederus.nl
 
-- [https://cafederus.nl/](https://cafederus.nl/) — website; Café De Rus; bronveld gecontroleerd: 2026-11-01
+- [https://cafederus.nl/](https://cafederus.nl/) — achtergrond, website; Café De Rus; bronveld gecontroleerd: 2026-11-01
 - [https://cafederus.nl/contact/](https://cafederus.nl/contact/) — achtergrond; Café De Rus; bronveld gecontroleerd: onbekend
+
+### cafedesigaar.nl
+
+- [https://cafedesigaar.nl/contact/](https://cafedesigaar.nl/contact/) — openingstijden, sluitingstijden, website; Café De Sigaar; bronveld gecontroleerd: 2026-11-22
+- [https://cafedesigaar.nl/over-ons/](https://cafedesigaar.nl/over-ons/) — achtergrond; Café De Sigaar; bronveld gecontroleerd: onbekend
+
+### cafedesleutel.nl
+
+- [https://www.cafedesleutel.nl/](https://www.cafedesleutel.nl/) — achtergrond, website; Café De Sleutel; bronveld gecontroleerd: onbekend
+- [https://www.cafedesleutel.nl/en/](https://www.cafedesleutel.nl/en/) — achtergrond, openingstijden, sluitingstijden; Café De Sleutel; bronveld gecontroleerd: onbekend
 
 ### cafedespoek.nl
 
@@ -1715,6 +2124,18 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.cafedestrohoed.nl/](https://www.cafedestrohoed.nl/) — openingstijden, sluitingstijden, website; Café de Strohoed; bronveld gecontroleerd: 2026-10-30
 
+### cafedetagrijn.com
+
+- [https://cafedetagrijn.com/](https://cafedetagrijn.com/) — openingstijden, sluitingstijden, website; Café de Tagrijn; bronveld gecontroleerd: onbekend
+
+### cafedetoeter.nl
+
+- [https://www.cafedetoeter.nl/contact/](https://www.cafedetoeter.nl/contact/) — openingstijden, sluitingstijden, website; Café de Toeter; bronveld gecontroleerd: 2026-11-23
+
+### cafedezolder.com
+
+- [https://www.cafedezolder.com/contact](https://www.cafedezolder.com/contact) — achtergrond, openingstijden, sluitingstijden, website; Café de Zolder; bronveld gecontroleerd: onbekend
+
 ### cafedomkop.nl
 
 - [https://cafedomkop.nl/](https://cafedomkop.nl/) — openingstijden, sluitingstijden, website; Café Domkop; bronveld gecontroleerd: 2026-10-26
@@ -1724,6 +2145,15 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.cafedonkerbroek.com/](https://www.cafedonkerbroek.com/) — website; Café Donkerbroek; bronveld gecontroleerd: 2026-10-30
 - [https://www.cafedonkerbroek.com/menu/](https://www.cafedonkerbroek.com/menu/) — achtergrond; Café Donkerbroek; bronveld gecontroleerd: onbekend
 - [https://www.cafedonkerbroek.com/openingstijden/](https://www.cafedonkerbroek.com/openingstijden/) — achtergrond, openingstijden; Café Donkerbroek; bronveld gecontroleerd: 2026-10-30
+
+### cafeeijckarnhem.nl
+
+- [https://www.cafeeijckarnhem.nl/](https://www.cafeeijckarnhem.nl/) — openingstijden, sluitingstijden, website; Café Eijck; bronveld gecontroleerd: onbekend
+
+### cafefaber.nl
+
+- [https://cafefaber.nl/](https://cafefaber.nl/) — website; Café Faber; bronveld gecontroleerd: onbekend
+- [https://cafefaber.nl/contact/](https://cafefaber.nl/contact/) — achtergrond, openingstijden; Café Faber; bronveld gecontroleerd: 2026-11-24
 
 ### cafeflater.nl
 
@@ -1738,13 +2168,26 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://cafefokus.nl/](https://cafefokus.nl/) — openingstijden, sluitingstijden, website; Café Fokus; bronveld gecontroleerd: 2026-10-26
 
+### cafehappinezz.nl
+
+- [https://www.cafehappinezz.nl/](https://www.cafehappinezz.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café Happinezz; bronveld gecontroleerd: onbekend
+- [https://www.cafehappinezz.nl/nl/uitgaan](https://www.cafehappinezz.nl/nl/uitgaan) — achtergrond; Café Happinezz; bronveld gecontroleerd: onbekend
+
 ### cafeheenenweer.eatbu.com
 
 - [https://cafeheenenweer.eatbu.com/?lang=nl](https://cafeheenenweer.eatbu.com/?lang=nl) — website; Café Heen en Weer; bronveld gecontroleerd: 2026-10-26
 
+### cafehetbolwerk.nl
+
+- [http://www.cafehetbolwerk.nl](http://www.cafehetbolwerk.nl) — website; Café Het Bolwerk; bronveld gecontroleerd: onbekend
+
 ### cafehetgegevenpaard.nl
 
 - [https://www.cafehetgegevenpaard.nl/](https://www.cafehetgegevenpaard.nl/) — website; Het Gegeven Paard; bronveld gecontroleerd: 2026-10-26
+
+### cafehetglasinlood.nl
+
+- [https://cafehetglasinlood.nl/](https://cafehetglasinlood.nl/) — website; Café Het Glas in Lood; bronveld gecontroleerd: onbekend
 
 ### cafehetraadhuys.nl
 
@@ -1765,6 +2208,16 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://cafehideout.nl/](https://cafehideout.nl/) — openingstijden, sluitingstijden, website; Science Café HideOut; bronveld gecontroleerd: 2026-10-26
 
+### cafejena.nl
+
+- [https://www.cafejena.nl/contact/](https://www.cafejena.nl/contact/) — openingstijden, sluitingstijden, website; Eetcafé J&A; bronveld gecontroleerd: 2026-11-23
+- [https://www.cafejena.nl/eetcafe/](https://www.cafejena.nl/eetcafe/) — achtergrond; Eetcafé J&A; bronveld gecontroleerd: onbekend
+
+### cafejos.nl
+
+- [https://www.cafejos.nl/](https://www.cafejos.nl/) — website; Café Jos Meesterschenkerij; bronveld gecontroleerd: onbekend
+- [https://www.cafejos.nl/contact](https://www.cafejos.nl/contact) — openingstijden, sluitingstijden; Café Jos Meesterschenkerij; bronveld gecontroleerd: 2026-11-24
+
 ### cafekalff.nl
 
 - [https://www.cafekalff.nl/](https://www.cafekalff.nl/) — website; Café Kalff; bronveld gecontroleerd: onbekend
@@ -1778,6 +2231,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.cafekeet.nl/](https://www.cafekeet.nl/) — achtergrond, openingstijden, sluitingstijden, website; Bar Pleur, Café Keet; bronveld gecontroleerd: 2026-10-31
 
+### cafekult.nl
+
+- [https://cafekult.nl/](https://cafekult.nl/) — website; Café bistro Kult; bronveld gecontroleerd: onbekend
+- [https://cafekult.nl/info](https://cafekult.nl/info) — openingstijden, sluitingstijden; Café bistro Kult; bronveld gecontroleerd: onbekend
+
 ### cafelijn4.nl
 
 - [https://cafelijn4.nl/](https://cafelijn4.nl/) — openingstijden, sluitingstijden, website; Café Lijn 4; bronveld gecontroleerd: 2026-11-03
@@ -1785,6 +2243,14 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### cafelombok.nl
 
 - [https://cafelombok.nl/](https://cafelombok.nl/) — website; Café Lombok; bronveld gecontroleerd: 2026-10-26
+
+### cafelou.nl
+
+- [https://www.cafelou.nl/](https://www.cafelou.nl/) — website; Café LOU; bronveld gecontroleerd: onbekend
+
+### cafemaxim.nl
+
+- [https://cafemaxim.nl/](https://cafemaxim.nl/) — website; Café Maxim; bronveld gecontroleerd: onbekend
 
 ### cafemoarkswal.nl
 
@@ -1797,6 +2263,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://cafeodl.nl/](https://cafeodl.nl/) — openingstijden, website; Cafetaria en Eetcafé O.D.L.; bronveld gecontroleerd: 2026-11-02
 - [https://cafeodl.nl/contact/](https://cafeodl.nl/contact/) — achtergrond; Cafetaria en Eetcafé O.D.L.; bronveld gecontroleerd: onbekend
 
+### cafeossenvoort.nl
+
+- [https://www.cafeossenvoort.nl/](https://www.cafeossenvoort.nl/) — website; Café Ossenvoort; bronveld gecontroleerd: onbekend
+- [https://www.cafeossenvoort.nl/contact/](https://www.cafeossenvoort.nl/contact/) — openingstijden, sluitingstijden; Café Ossenvoort; bronveld gecontroleerd: 2026-11-23
+
 ### cafeoverwijk.nl
 
 - [https://www.cafeoverwijk.nl/](https://www.cafeoverwijk.nl/) — sluitingstijden, website; Café Restaurant Overwijk; bronveld gecontroleerd: 2026-10-30
@@ -1808,20 +2279,38 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.cafeperridon.nl/](https://www.cafeperridon.nl/) — openingstijden, sluitingstijden, website; Café Perridon; bronveld gecontroleerd: 2026-10-30
 - [https://www.cafeperridon.nl/geschiedenis-caf%C3%A9-perridon](https://www.cafeperridon.nl/geschiedenis-caf%C3%A9-perridon) — achtergrond; Café Perridon; bronveld gecontroleerd: onbekend
 
+### cafeponton.nl
+
+- [https://www.cafeponton.nl/](https://www.cafeponton.nl/) — achtergrond, openingstijden, website; Café ’t Ponton; bronveld gecontroleerd: onbekend
+- [https://www.cafeponton.nl/contact/](https://www.cafeponton.nl/contact/) — sluitingstijden; Café ’t Ponton; bronveld gecontroleerd: onbekend
+- [https://www.cafeponton.nl/menukaart/](https://www.cafeponton.nl/menukaart/) — achtergrond; Café ’t Ponton; bronveld gecontroleerd: onbekend
+
 ### caferestaurantlin.nl
 
 - [https://www.caferestaurantlin.nl/](https://www.caferestaurantlin.nl/) — openingstijden, sluitingstijden, website; Café Restaurant Lin; bronveld gecontroleerd: 2026-10-31
 - [https://www.caferestaurantlin.nl/ons-team](https://www.caferestaurantlin.nl/ons-team) — achtergrond; Café Restaurant Lin; bronveld gecontroleerd: onbekend
 - [https://www.caferestaurantlin.nl/restaurantmenu](https://www.caferestaurantlin.nl/restaurantmenu) — achtergrond; Café Restaurant Lin; bronveld gecontroleerd: onbekend
 
+### caferickys.nl
+
+- [https://www.caferickys.nl/](https://www.caferickys.nl/) — openingstijden, sluitingstijden, website; Restaurant Café Ricky’s; bronveld gecontroleerd: 2026-11-26
+
 ### caferomano.nl
 
 - [https://www.caferomano.nl/](https://www.caferomano.nl/) — website; Café Romano; bronveld gecontroleerd: 2026-10-30
 - [https://www.caferomano.nl/contact](https://www.caferomano.nl/contact) — achtergrond, openingstijden, sluitingstijden; Café Romano; bronveld gecontroleerd: 2026-10-30
 
+### cafesalud.nl
+
+- [https://cafesalud.nl/](https://cafesalud.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café Salud; bronveld gecontroleerd: onbekend
+
 ### cafescooters.com
 
 - [https://www.cafescooters.com/](https://www.cafescooters.com/) — achtergrond, openingstijden, sluitingstijden, website; Muziekcafé Scooter's; bronveld gecontroleerd: 2026-11-01
+
+### cafesoestdijk.nl
+
+- [https://www.cafesoestdijk.nl/](https://www.cafesoestdijk.nl/) — website; Dinercafé Soestdijk; bronveld gecontroleerd: onbekend
 
 ### cafetantedoor.nl
 
@@ -1830,6 +2319,14 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### cafetaria-prins.nl
 
 - [https://cafetaria-prins.nl/](https://cafetaria-prins.nl/) — achtergrond; Café Prins; bronveld gecontroleerd: onbekend
+
+### cafethecorner.nl
+
+- [https://www.cafethecorner.nl/](https://www.cafethecorner.nl/) — sluitingstijden, website; Café The Corner; bronveld gecontroleerd: onbekend
+
+### cafethecrown.nl
+
+- [https://www.cafethecrown.nl/en/contact/](https://www.cafethecrown.nl/en/contact/) — openingstijden, sluitingstijden, website; Café The Crown; bronveld gecontroleerd: 2026-11-20
 
 ### cafethert.nl
 
@@ -1855,6 +2352,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.cafetwap.nl/](https://www.cafetwap.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café 't WAP; bronveld gecontroleerd: 2026-11-02
 
+### cafevanoudsnijmegen.nl
+
+- [https://cafevanoudsnijmegen.nl/](https://cafevanoudsnijmegen.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café Van Ouds; bronveld gecontroleerd: 2026-11-24
+
 ### cafevanwegen.nl
 
 - [https://www.cafevanwegen.nl/](https://www.cafevanwegen.nl/) — openingstijden, sluitingstijden, website; Café van Wegen; bronveld gecontroleerd: 2026-10-31
@@ -1867,10 +2368,32 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://cafevredenburg.nl/](https://cafevredenburg.nl/) — website; Café Vredenburg; bronveld gecontroleerd: 2026-10-26
 
+### cafevrijdag.nl
+
+- [https://cafevrijdag.nl/](https://cafevrijdag.nl/) — openingstijden, sluitingstijden, website; Café Vrijdag; bronveld gecontroleerd: onbekend
+
+### cafewolthoorn.nl
+
+- [https://cafewolthoorn.nl/](https://cafewolthoorn.nl/) — achtergrond, openingstijden, website; Café Wolthoorn & Co; bronveld gecontroleerd: 2026-11-19
+- [https://cafewolthoorn.nl/contact/](https://cafewolthoorn.nl/contact/) — achtergrond; Café Wolthoorn & Co; bronveld gecontroleerd: onbekend
+- [https://cafewolthoorn.nl/drinkeet/](https://cafewolthoorn.nl/drinkeet/) — achtergrond; Café Wolthoorn & Co; bronveld gecontroleerd: onbekend
+
+### cafezwaneveld.nl
+
+- [https://cafezwaneveld.nl/](https://cafezwaneveld.nl/) — website; Café Zwaneveld; bronveld gecontroleerd: onbekend
+- [https://cafezwaneveld.nl/contactgegevens/](https://cafezwaneveld.nl/contactgegevens/) — openingstijden, sluitingstijden; Café Zwaneveld; bronveld gecontroleerd: 2026-12-02
+- [https://cafezwaneveld.nl/menu/](https://cafezwaneveld.nl/menu/) — achtergrond; Café Zwaneveld; bronveld gecontroleerd: onbekend
+
 ### campingganspoort.nl
 
 - [https://www.campingganspoort.nl/en/murdergame-at-the-camping/](https://www.campingganspoort.nl/en/murdergame-at-the-camping/) — achtergrond; Camping Ganspoort; bronveld gecontroleerd: onbekend
 - [https://www.campingganspoort.nl/nl/](https://www.campingganspoort.nl/nl/) — openingstijden, website; Camping Ganspoort; bronveld gecontroleerd: 2026-10-31
+
+### carambole-winschoten.nl
+
+- [https://www.carambole-winschoten.nl/](https://www.carambole-winschoten.nl/) — website; Grand Café Carambole; bronveld gecontroleerd: onbekend
+- [https://www.carambole-winschoten.nl/contact/](https://www.carambole-winschoten.nl/contact/) — openingstijden, sluitingstijden; Grand Café Carambole; bronveld gecontroleerd: 2026-11-25
+- [https://www.carambole-winschoten.nl/meer-dan-honderd-soorten-speciale-bieren/](https://www.carambole-winschoten.nl/meer-dan-honderd-soorten-speciale-bieren/) — achtergrond; Grand Café Carambole; bronveld gecontroleerd: onbekend
 
 ### cartogiraffe.com
 
@@ -1944,6 +2467,14 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### chaletsmakkum.nl
 
 - [https://chaletsmakkum.nl/cafe-restaurant-beaufort/](https://chaletsmakkum.nl/cafe-restaurant-beaufort/) — achtergrond; Café Restaurant Beaufort; bronveld gecontroleerd: onbekend
+
+### chaplinspub.nl
+
+- [https://www.chaplinspub.nl/](https://www.chaplinspub.nl/) — achtergrond, sluitingstijden, website; Chaplin's Pub; bronveld gecontroleerd: onbekend
+
+### charliespub.nl
+
+- [https://charliespub.nl/](https://charliespub.nl/) — openingstijden, sluitingstijden, website; Charlie's Pub; bronveld gecontroleerd: 2026-11-27
 
 ### cheungkwong.nl
 
@@ -2043,6 +2574,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/bruin-cafe-licorne-bakhuizen-51926547-000041298233](https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/bruin-cafe-licorne-bakhuizen-51926547-000041298233) — achtergrond; Bruin Café Licorne; bronveld gecontroleerd: onbekend
 - [https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-bar-moarkswal-aldtsjerk-01049513-000010224297](https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-bar-moarkswal-aldtsjerk-01049513-000010224297) — achtergrond; Café Moarkswâl; bronveld gecontroleerd: onbekend
 - [https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-blauwhuis-leeuwarden-73785792-000041790022](https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-blauwhuis-leeuwarden-73785792-000041790022) — achtergrond; Café Blauwhuis; bronveld gecontroleerd: onbekend
+- [https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-de-bestemming-b-v-oldenzaal-42024206-000025790269](https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-de-bestemming-b-v-oldenzaal-42024206-000025790269) — achtergrond; Café De Bestemming; bronveld gecontroleerd: onbekend
 - [https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-de-brege-nij-beets-72171022-000004460995](https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-de-brege-nij-beets-72171022-000004460995) — achtergrond; Café de Brêge; bronveld gecontroleerd: onbekend
 - [https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-de-kalkman-wierum-64127109-000002013509](https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-de-kalkman-wierum-64127109-000002013509) — achtergrond; Eetcafé De Kalkman; bronveld gecontroleerd: onbekend
 - [https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-de-kantelaar-leeuwarden-64131572-000032984863](https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-de-kantelaar-leeuwarden-64131572-000032984863) — achtergrond; Café de Kantelaar; bronveld gecontroleerd: onbekend
@@ -2098,11 +2630,13 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.cylex.nl/bedrijf/caf%C3%A9-cafetaria-prins-11794468.html](https://www.cylex.nl/bedrijf/caf%C3%A9-cafetaria-prins-11794468.html) — achtergrond; Café Prins; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/caf%C3%A9-cafetaria-zaal-stynsgea-11786740.html](https://www.cylex.nl/bedrijf/caf%C3%A9-cafetaria-zaal-stynsgea-11786740.html) — achtergrond; Café Stynsgea; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/caf%C3%A9-de-blauwe-kater-10871934.html](https://www.cylex.nl/bedrijf/caf%C3%A9-de-blauwe-kater-10871934.html) — achtergrond; Café De Blauwe Kater; bronveld gecontroleerd: onbekend
+- [https://www.cylex.nl/bedrijf/caf%C3%A9-de-kale-jonker-12152935.html](https://www.cylex.nl/bedrijf/caf%C3%A9-de-kale-jonker-12152935.html) — achtergrond; Café De Kale Jonker; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/caf%C3%A9-de-tapperij-11160448.html](https://www.cylex.nl/bedrijf/caf%C3%A9-de-tapperij-11160448.html) — achtergrond, openingstijden; Café De Tapperij; bronveld gecontroleerd: 2026-10-31
 - [https://www.cylex.nl/bedrijf/caf%C3%A9-de-toeter-10855183.html](https://www.cylex.nl/bedrijf/caf%C3%A9-de-toeter-10855183.html) — achtergrond; De Toeter; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/caf%C3%A9-de-twin-11786745.html](https://www.cylex.nl/bedrijf/caf%C3%A9-de-twin-11786745.html) — achtergrond; Café De Twin; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/caf%C3%A9-freezone-11786746.html](https://www.cylex.nl/bedrijf/caf%C3%A9-freezone-11786746.html) — achtergrond; Poolcafé Freezone; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/caf%C3%A9-le-duc-11876905.html](https://www.cylex.nl/bedrijf/caf%C3%A9-le-duc-11876905.html) — achtergrond; Café Le Duc; bronveld gecontroleerd: onbekend
+- [https://www.cylex.nl/bedrijf/caf%C3%A9-singelier-10733842.html](https://www.cylex.nl/bedrijf/caf%C3%A9-singelier-10733842.html) — achtergrond; Café de Singelier; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/caf%C3%A9-zalen-hossebos-11786763.html](https://www.cylex.nl/bedrijf/caf%C3%A9-zalen-hossebos-11786763.html) — achtergrond; Café De Hossebos; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/club-24-lemmer-13232767.html](https://www.cylex.nl/bedrijf/club-24-lemmer-13232767.html) — achtergrond; Club 24; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/dax-gastrobar-13488736.html](https://www.cylex.nl/bedrijf/dax-gastrobar-13488736.html) — achtergrond; Dax Gastrobar; bronveld gecontroleerd: onbekend
@@ -2114,6 +2648,8 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.cylex.nl/bedrijf/gay-bar-bubbels---leeuwarden-13055132.html](https://www.cylex.nl/bedrijf/gay-bar-bubbels---leeuwarden-13055132.html) — achtergrond, sluitingstijden; Bar Bubbels; bronveld gecontroleerd: 2026-11-01
 - [https://www.cylex.nl/bedrijf/grand-caf%C3%A9-wald-13802012.html](https://www.cylex.nl/bedrijf/grand-caf%C3%A9-wald-13802012.html) — achtergrond; Grand Café WALD; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/kafee-8-12715565.html](https://www.cylex.nl/bedrijf/kafee-8-12715565.html) — achtergrond; Kafee 8; bronveld gecontroleerd: onbekend
+- [https://www.cylex.nl/bedrijf/mug-caf%C3%A9-de-10859202.html](https://www.cylex.nl/bedrijf/mug-caf%C3%A9-de-10859202.html) — achtergrond; Café De Mug; bronveld gecontroleerd: onbekend
+- [https://www.cylex.nl/bedrijf/restaurant---grand-caf%C3%A9-java-13802033.html](https://www.cylex.nl/bedrijf/restaurant---grand-caf%C3%A9-java-13802033.html) — achtergrond; Grand Café Java; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/shooters-leeuwarden-13067668.html](https://www.cylex.nl/bedrijf/shooters-leeuwarden-13067668.html) — achtergrond; Feestcafé Shooters (Shooters XL); bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/snackbar-de-witte-kat---bar-%E2%80%98t-kypmantsje-11800532.html](https://www.cylex.nl/bedrijf/snackbar-de-witte-kat---bar-%E2%80%98t-kypmantsje-11800532.html) — achtergrond; Bar 't Kypmantsje; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/speciaalbier-caf%C3%A9-de-markies-11171717.html](https://www.cylex.nl/bedrijf/speciaalbier-caf%C3%A9-de-markies-11171717.html) — achtergrond; De Markies; bronveld gecontroleerd: onbekend
@@ -2122,11 +2658,16 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.cylex.nl/bedrijf/tigh-barra-12059778.html](https://www.cylex.nl/bedrijf/tigh-barra-12059778.html) — achtergrond, openingstijden, sluitingstijden; Tigh Barra; bronveld gecontroleerd: 2026-10-31
 - [https://www.cylex.nl/bedrijf/tijdloos-poolcaf%C3%A9-13938335.html](https://www.cylex.nl/bedrijf/tijdloos-poolcaf%C3%A9-13938335.html) — achtergrond; Tijdloos Poolcafé; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/v-o-f--the-point-10685089.html](https://www.cylex.nl/bedrijf/v-o-f--the-point-10685089.html) — achtergrond; The Point (Horecacentrum); bronveld gecontroleerd: onbekend
+- [https://www.cylex.nl/bedrijf/wolthoorn---co-caf%C3%A9-10782791.html](https://www.cylex.nl/bedrijf/wolthoorn---co-caf%C3%A9-10782791.html) — achtergrond; Café Wolthoorn & Co; bronveld gecontroleerd: onbekend
 - [https://www.cylex.nl/bedrijf/zeven-wouden-caf%C3%A9-11006594.html](https://www.cylex.nl/bedrijf/zeven-wouden-caf%C3%A9-11006594.html) — achtergrond; Café Zevenwouden; bronveld gecontroleerd: onbekend
 
 ### danel-utrecht.nl
 
 - [https://danel-utrecht.nl/contact/](https://danel-utrecht.nl/contact/) — datumsluiting, sluitingstijden, website; Kitchen Bar Danel; bronveld gecontroleerd: 2026-11-02
+
+### dapperfoodcafe.nl
+
+- [https://dapperfoodcafe.nl/](https://dapperfoodcafe.nl/) — sluitingstijden, website; Dapper Foodcafé; bronveld gecontroleerd: onbekend
 
 ### dartsgids.nl
 
@@ -2136,6 +2677,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://dartsgids.nl/locaties/cafe-t-singeltje/](https://dartsgids.nl/locaties/cafe-t-singeltje/) — achtergrond; Café 't Singeltje; bronveld gecontroleerd: onbekend
 - [https://dartsgids.nl/locaties/tigh-barra/](https://dartsgids.nl/locaties/tigh-barra/) — achtergrond; Tigh Barra; bronveld gecontroleerd: onbekend
 - [https://dartsgids.nl/nederland/friesland/](https://dartsgids.nl/nederland/friesland/) — achtergrond; Café 't Singeltje; bronveld gecontroleerd: onbekend
+
+### davobieren.nl
+
+- [https://davobieren.nl/proeflokalen/deventer](https://davobieren.nl/proeflokalen/deventer) — openingstijden, sluitingstijden, website; DAVO Bieren Proeflokaal; bronveld gecontroleerd: 2026-11-23
 
 ### daxgastrobar.nl
 
@@ -2164,6 +2709,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://de-veenhoop.nl/contact/](https://de-veenhoop.nl/contact/) — achtergrond; De Pôlle eten en drinken; bronveld gecontroleerd: onbekend
 
+### de-visserman.nl
+
+- [https://de-visserman.nl/](https://de-visserman.nl/) — achtergrond, website; Eetcafé De Visserman; bronveld gecontroleerd: 2026-11-14
+- [https://de-visserman.nl/contact-route/](https://de-visserman.nl/contact-route/) — achtergrond, openingstijden, sluitingstijden; Eetcafé De Visserman; bronveld gecontroleerd: 2026-11-14
+
 ### de-witte-olifant.nl
 
 - [https://de-witte-olifant.nl/](https://de-witte-olifant.nl/) — website; Café Cafetaria De Witte Olifant; bronveld gecontroleerd: 2026-10-31
@@ -2182,8 +2732,13 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 ### de4dames.nl
 
-- [https://www.de4dames.nl/](https://www.de4dames.nl/) — openingstijden, sluitingstijden, website; De4dames – wijnbar & bistro; bronveld gecontroleerd: 2026-10-30
+- [https://www.de4dames.nl/](https://www.de4dames.nl/) — openingstijden, sluitingstijden, website; De4dames – wijnbar & bistro; bronveld gecontroleerd: 2026-11-13
 - [https://www.de4dames.nl/contact/](https://www.de4dames.nl/contact/) — achtergrond; De4dames – wijnbar & bistro; bronveld gecontroleerd: onbekend
+- [https://www.de4dames.nl/wijnbar-bistro/](https://www.de4dames.nl/wijnbar-bistro/) — achtergrond; De4dames – wijnbar & bistro; bronveld gecontroleerd: onbekend
+
+### deals.indebuurt.nl
+
+- [https://deals.indebuurt.nl/restaurants/bart-en-bites/heerlijke-high-wine-beer-of-cocktail-bij-barts-en-bites-geniet-van-twee-glazen-wijn-speciaalbier-of-cocktails-naar-keuze-met-een-goedgevulde-borrelplank-jun-2023-drenthe/](https://deals.indebuurt.nl/restaurants/bart-en-bites/heerlijke-high-wine-beer-of-cocktail-bij-barts-en-bites-geniet-van-twee-glazen-wijn-speciaalbier-of-cocktails-naar-keuze-met-een-goedgevulde-borrelplank-jun-2023-drenthe/) — achtergrond; Bart & Bites; bronveld gecontroleerd: onbekend
 
 ### deamelander.nl
 
@@ -2274,6 +2829,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.dedikkevandale.nl/](https://www.dedikkevandale.nl/) — achtergrond, openingstijden, sluitingstijden, website; De Dikke van Dale; bronveld gecontroleerd: 2026-10-30
 - [https://www.dedikkevandale.nl/contact](https://www.dedikkevandale.nl/contact) — achtergrond; De Dikke van Dale; bronveld gecontroleerd: onbekend
 
+### dedining.nl
+
+- [https://www.dedining.nl/](https://www.dedining.nl/) — openingstijden, sluitingstijden, website; Havenpaviljoen De Dining; bronveld gecontroleerd: 2026-11-14
+- [https://www.dedining.nl/contact](https://www.dedining.nl/contact) — achtergrond; Havenpaviljoen De Dining; bronveld gecontroleerd: onbekend
+
 ### dedoelen-franeker.nl
 
 - [https://dedoelen-franeker.nl/](https://dedoelen-franeker.nl/) — achtergrond, openingstijden, sluitingstijden, website; Grand Café De Doelen; bronveld gecontroleerd: 2026-10-30
@@ -2286,6 +2846,14 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### dedriegemeenten.metro.rest
 
 - [https://dedriegemeenten.metro.rest/](https://dedriegemeenten.metro.rest/) — sluitingstijden, website; Café & Eeterij De Drie Gemeenten; bronveld gecontroleerd: 2026-10-30
+
+### dedriegezusters.nl
+
+- [https://www.dedriegezusters.nl/nl](https://www.dedriegezusters.nl/nl) — achtergrond, openingstijden, sluitingstijden, website; De Drie Gezusters; bronveld gecontroleerd: 2026-11-19
+- [https://www.dedriegezusters.nl/nl/bij-de-drie-gezusters/cafe-hoppe](https://www.dedriegezusters.nl/nl/bij-de-drie-gezusters/cafe-hoppe) — openingstijden, sluitingstijden, website; Café Hoppe; bronveld gecontroleerd: 2026-11-22
+- [https://www.dedriegezusters.nl/nl/bij-de-drie-gezusters/sports-bar-de-groote-griet](https://www.dedriegezusters.nl/nl/bij-de-drie-gezusters/sports-bar-de-groote-griet) — openingstijden, sluitingstijden, website; Sports Bar De Groote Griet; bronveld gecontroleerd: 2026-11-22
+- [https://www.dedriegezusters.nl/nl/over-ons](https://www.dedriegezusters.nl/nl/over-ons) — openingstijden, website; De Draaibar; bronveld gecontroleerd: 2026-11-22
+- [https://www.dedriegezusters.nl/nl/over-ons/de-stiefzusjes](https://www.dedriegezusters.nl/nl/over-ons/de-stiefzusjes) — achtergrond; Café Hoppe, De Draaibar, Sports Bar De Groote Griet; bronveld gecontroleerd: onbekend
 
 ### dedwaler.frl
 
@@ -2328,11 +2896,19 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://degrillerije.nl/contact/](https://degrillerije.nl/contact/) — achtergrond; De Grillerije; bronveld gecontroleerd: onbekend
 - [https://degrillerije.nl/drinken-bij-de-grillerije/](https://degrillerije.nl/drinken-bij-de-grillerije/) — achtergrond; De Grillerije; bronveld gecontroleerd: onbekend
 
+### degrillerije.sitedish.shop
+
+- [https://degrillerije.sitedish.shop/contact](https://degrillerije.sitedish.shop/contact) — achtergrond, openingstijden; De Grillerije; bronveld gecontroleerd: 2026-11-12
+
 ### degroeneweideterschelling.nl
 
 - [https://degroeneweideterschelling.nl/](https://degroeneweideterschelling.nl/) — website; De Groene Weide, Restaurant Café De Groene Weide; bronveld gecontroleerd: 2026-11-01
 - [https://degroeneweideterschelling.nl/contact/](https://degroeneweideterschelling.nl/contact/) — achtergrond; De Groene Weide, Restaurant Café De Groene Weide; bronveld gecontroleerd: onbekend
 - [https://degroeneweideterschelling.nl/openingstijden/](https://degroeneweideterschelling.nl/openingstijden/) — openingstijden, sluitingstijden; De Groene Weide, Restaurant Café De Groene Weide; bronveld gecontroleerd: 2026-11-05
+
+### deheerenhoogeveen.nl
+
+- [https://deheerenhoogeveen.nl/contact/](https://deheerenhoogeveen.nl/contact/) — achtergrond, openingstijden, sluitingstijden, website; Café De Heeren; bronveld gecontroleerd: onbekend
 
 ### deheerenvanderschelling.nl
 
@@ -2344,6 +2920,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://deheerenvanheeres.nl/cafe/](https://deheerenvanheeres.nl/cafe/) — achtergrond; De Heeren van Heeres; bronveld gecontroleerd: onbekend
 - [https://deheerenvanheeres.nl/over-ons/](https://deheerenvanheeres.nl/over-ons/) — achtergrond; De Heeren van Heeres; bronveld gecontroleerd: onbekend
 
+### deheks.nl
+
+- [https://www.deheks.nl/](https://www.deheks.nl/) — website; Bierencafé de Heks; bronveld gecontroleerd: onbekend
+- [https://www.deheks.nl/contact/](https://www.deheks.nl/contact/) — openingstijden, sluitingstijden; Bierencafé de Heks; bronveld gecontroleerd: 2026-11-22
+
 ### dehelling.nl
 
 - [https://dehelling.nl/](https://dehelling.nl/) — website; De Helling; bronveld gecontroleerd: onbekend
@@ -2352,6 +2933,20 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### deherbergameland.nl
 
 - [https://deherbergameland.nl/](https://deherbergameland.nl/) — openingstijden, website; Eet- & Drinkcafé De Herberg; bronveld gecontroleerd: 2026-11-01
+
+### deherbergommen.nl
+
+- [https://deherbergommen.nl/](https://deherbergommen.nl/) — openingstijden, sluitingstijden, website; Café De Herberg; bronveld gecontroleerd: 2026-11-24
+
+### deherenvanderechter.nl
+
+- [https://www.deherenvanderechter.nl/](https://www.deherenvanderechter.nl/) — website; De Heren van de Rechter; bronveld gecontroleerd: onbekend
+- [https://www.deherenvanderechter.nl/contact/](https://www.deherenvanderechter.nl/contact/) — openingstijden, sluitingstijden; De Heren van de Rechter; bronveld gecontroleerd: onbekend
+- [https://www.deherenvanderechter.nl/portfolio_category/drink-cocktail/](https://www.deherenvanderechter.nl/portfolio_category/drink-cocktail/) — achtergrond; De Heren van de Rechter; bronveld gecontroleerd: onbekend
+
+### dehip.nl
+
+- [https://www.dehip.nl/](https://www.dehip.nl/) — achtergrond, openingstijden, sluitingstijden, website; De Hip; bronveld gecontroleerd: 2026-11-21
 
 ### dehofdameleeuwarden.nl
 
@@ -2377,7 +2972,15 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 ### dekantelaar.cafe
 
-- [https://dekantelaar.cafe/](https://dekantelaar.cafe/) — openingstijden, sluitingstijden, website; Café de Kantelaar; bronveld gecontroleerd: 2026-10-30
+- [https://dekantelaar.cafe/](https://dekantelaar.cafe/) — openingstijden, sluitingstijden, website; Café de Kantelaar; bronveld gecontroleerd: 2026-11-21
+
+### dekarre.nl
+
+- [https://dekarre.nl/](https://dekarre.nl/) — openingstijden, sluitingstijden, website; Café De Karre; bronveld gecontroleerd: onbekend
+
+### dekater.com
+
+- [https://www.dekater.com/](https://www.dekater.com/) — achtergrond, openingstijden, sluitingstijden, website; Café Brasserie de Kater; bronveld gecontroleerd: onbekend
 
 ### dekerijfbar.nl
 
@@ -2385,9 +2988,20 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://dekerijfbar.nl/contact/](https://dekerijfbar.nl/contact/) — achtergrond, openingstijden, sluitingstijden; De Kerijfbar; bronveld gecontroleerd: 2026-10-30
 - [https://dekerijfbar.nl/nieuws/](https://dekerijfbar.nl/nieuws/) — achtergrond; De Kerijfbar; bronveld gecontroleerd: onbekend
 
+### dekoffer.nl
+
+- [https://dekoffer.nl/](https://dekoffer.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café de Koffer; bronveld gecontroleerd: 2026-11-19
+- [https://dekoffer.nl/contact](https://dekoffer.nl/contact) — achtergrond; Café de Koffer; bronveld gecontroleerd: onbekend
+
 ### dekoperenkees.nl
 
 - [https://dekoperenkees.nl/](https://dekoperenkees.nl/) — achtergrond, openingstijden, sluitingstijden, website; Brasserie De Koperen Kees; bronveld gecontroleerd: 2026-11-01
+
+### dekornuiten.com
+
+- [https://www.dekornuiten.com/](https://www.dekornuiten.com/) — achtergrond, website; De Kornuiten; bronveld gecontroleerd: onbekend
+- [https://www.dekornuiten.com/arrangementen/](https://www.dekornuiten.com/arrangementen/) — achtergrond; De Kornuiten; bronveld gecontroleerd: onbekend
+- [https://www.dekornuiten.com/contact/](https://www.dekornuiten.com/contact/) — openingstijden, sluitingstijden; De Kornuiten; bronveld gecontroleerd: 2026-11-21
 
 ### dekrommeharing.nl
 
@@ -2438,9 +3052,20 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.demeerpaal.frl/eten-drinken/](https://www.demeerpaal.frl/eten-drinken/) — achtergrond; Eetcafé De Meerpaal; bronveld gecontroleerd: onbekend
 - [https://www.demeerpaal.frl/openingstijden-eetcafe/](https://www.demeerpaal.frl/openingstijden-eetcafe/) — datumsluiting, openingstijden, sluitingstijden; Eetcafé De Meerpaal; bronveld gecontroleerd: 2026-11-03
 
+### deminnaar.nl
+
+- [https://www.deminnaar.nl/](https://www.deminnaar.nl/) — openingstijden, sluitingstijden, website; Café de Minnaar; bronveld gecontroleerd: 2026-11-21
+- [https://www.deminnaar.nl/over-ons/](https://www.deminnaar.nl/over-ons/) — achtergrond; Café de Minnaar; bronveld gecontroleerd: onbekend
+
 ### demorgensterutrecht.nl
 
 - [https://www.demorgensterutrecht.nl/](https://www.demorgensterutrecht.nl/) — website; Café de Morgenster; bronveld gecontroleerd: 2026-10-26
+
+### denherdenbergher.nl
+
+- [https://denherdenbergher.nl/](https://denherdenbergher.nl/) — openingstijden; Grand Café Den Herdenbergher; bronveld gecontroleerd: 2026-11-23
+- [https://denherdenbergher.nl/contact/](https://denherdenbergher.nl/contact/) — sluitingstijden, website; Grand Café Den Herdenbergher; bronveld gecontroleerd: onbekend
+- [https://denherdenbergher.nl/high-arrangementen/](https://denherdenbergher.nl/high-arrangementen/) — achtergrond; Grand Café Den Herdenbergher; bronveld gecontroleerd: onbekend
 
 ### denijverheid.org
 
@@ -2517,7 +3142,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### destee.nl
 
 - [https://www.destee.nl/](https://www.destee.nl/) — achtergrond; Café De Stee; bronveld gecontroleerd: onbekend
-- [https://www.destee.nl/nieuwe-site/](https://www.destee.nl/nieuwe-site/) — achtergrond, openingstijden, sluitingstijden, website; Café De Stee; bronveld gecontroleerd: 2026-11-01
+- [https://www.destee.nl/nieuwe-site/](https://www.destee.nl/nieuwe-site/) — achtergrond, openingstijden, sluitingstijden, website; Café De Stee; bronveld gecontroleerd: 2026-11-21
 
 ### destripe.nl
 
@@ -2535,9 +3160,30 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://deturf.nl/](https://deturf.nl/) — sluitingstijden, website; Grand Café De Turf; bronveld gecontroleerd: 2026-10-30
 - [https://deturf.nl/gordykstermerke](https://deturf.nl/gordykstermerke) — achtergrond; Grand Café De Turf; bronveld gecontroleerd: onbekend
 
+### detweewezen.nl
+
+- [https://www.detweewezen.nl/](https://www.detweewezen.nl/) — website; Grand-Café De Twee Wezen; bronveld gecontroleerd: onbekend
+- [https://www.detweewezen.nl/bierkaart-t-pleintje](https://www.detweewezen.nl/bierkaart-t-pleintje) — website; Bier- en Eetcafé 't Pleintje; bronveld gecontroleerd: onbekend
+- [https://www.detweewezen.nl/contact](https://www.detweewezen.nl/contact) — openingstijden, sluitingstijden; Bier- en Eetcafé 't Pleintje, Grand-Café De Twee Wezen; bronveld gecontroleerd: 2026-12-01
+
 ### deutrechter.nl
 
 - [https://deutrechter.nl/](https://deutrechter.nl/) — openingstijden, sluitingstijden, website; De Utrechter; bronveld gecontroleerd: 2026-10-26
+
+### deventer.info
+
+- [https://www.deventer.info/binnenstadskwartieren/brinkdeventer/37229-cafe-de-bisschop/](https://www.deventer.info/binnenstadskwartieren/brinkdeventer/37229-cafe-de-bisschop/) — openingstijden, sluitingstijden, website; Café De Bisschop; bronveld gecontroleerd: 2026-11-22
+- [https://www.deventer.info/binnenstadskwartieren/lebu%C3%AFnuskwartierdeventer/37228-cafe-het-glas-in-lood/](https://www.deventer.info/binnenstadskwartieren/lebu%C3%AFnuskwartierdeventer/37228-cafe-het-glas-in-lood/) — achtergrond, openingstijden, sluitingstijden; Café Het Glas in Lood; bronveld gecontroleerd: 2026-11-23
+- [https://www.deventer.info/horeca/37154-eetcafe-de-sjampetter/](https://www.deventer.info/horeca/37154-eetcafe-de-sjampetter/) — openingstijden, sluitingstijden, website; Eetcafé De Sjampetter; bronveld gecontroleerd: 2026-11-22
+- [https://www.deventer.info/horeca/borrelen-uitgaan/37226-cafe-vrienden-van-vroeger/](https://www.deventer.info/horeca/borrelen-uitgaan/37226-cafe-vrienden-van-vroeger/) — openingstijden, sluitingstijden, website; Café Vrienden van Vroeger; bronveld gecontroleerd: 2026-11-22
+- [https://www.deventer.info/horeca/borrelen-uitgaan/37250-bar-bistro-de-rode-kater/](https://www.deventer.info/horeca/borrelen-uitgaan/37250-bar-bistro-de-rode-kater/) — openingstijden, sluitingstijden, website; Bar-Bistro De Rode Kater; bronveld gecontroleerd: 2026-11-22
+- [https://www.deventer.info/horeca/grandcaf%C3%A9s/37267-cafe-bar-de-alm/](https://www.deventer.info/horeca/grandcaf%C3%A9s/37267-cafe-bar-de-alm/) — openingstijden, sluitingstijden, website; Café Bar De Alm; bronveld gecontroleerd: 2026-11-22
+- [https://www.deventer.info/horeca/lunchen/38437-cafe-lou/](https://www.deventer.info/horeca/lunchen/38437-cafe-lou/) — achtergrond, openingstijden, sluitingstijden; Café LOU; bronveld gecontroleerd: onbekend
+
+### devluchte.nl
+
+- [https://devluchte.nl/](https://devluchte.nl/) — website; Speciaalbiercafé De Vluchte; bronveld gecontroleerd: onbekend
+- [https://devluchte.nl/contact/](https://devluchte.nl/contact/) — openingstijden, sluitingstijden; Speciaalbiercafé De Vluchte; bronveld gecontroleerd: 2026-11-23
 
 ### dewadden.nl
 
@@ -2598,10 +3244,6 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.dezaak-utrecht.nl/](https://www.dezaak-utrecht.nl/) — openingstijden, sluitingstijden, website; Café De Zaak; bronveld gecontroleerd: 2026-10-31
 
-### dezaak.cafe
-
-- [https://dezaak.cafe/](https://dezaak.cafe/) — sluitingstijden, website; Café De Zaak; bronveld gecontroleerd: 2026-10-30
-
 ### dezaakharlingen.nl
 
 - [https://dezaakharlingen.nl/](https://dezaakharlingen.nl/) — openingstijden, sluitingstijden, website; Grandcafé De Zaak; bronveld gecontroleerd: 2026-11-01
@@ -2616,6 +3258,16 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.dezwaan-makkum.nl/](https://www.dezwaan-makkum.nl/) — openingstijden, sluitingstijden, website; Café Restaurant De Zwaan; bronveld gecontroleerd: 2026-10-30
 - [https://www.dezwaan-makkum.nl/MENU-KAART/](https://www.dezwaan-makkum.nl/MENU-KAART/) — achtergrond; Café Restaurant De Zwaan; bronveld gecontroleerd: onbekend
 
+### dezwetser.nl
+
+- [https://dezwetser.nl/](https://dezwetser.nl/) — openingstijden, website; De Zwetser Eten & Drinken; bronveld gecontroleerd: onbekend
+- [https://dezwetser.nl/contact/](https://dezwetser.nl/contact/) — achtergrond, sluitingstijden; De Zwetser Eten & Drinken; bronveld gecontroleerd: onbekend
+- [https://dezwetser.nl/over-ons/](https://dezwetser.nl/over-ons/) — achtergrond; De Zwetser Eten & Drinken; bronveld gecontroleerd: onbekend
+
+### diggels.com
+
+- [https://www.diggels.com/](https://www.diggels.com/) — website; Brasserie Diggels; bronveld gecontroleerd: onbekend
+
 ### dikkedries.nl
 
 - [https://dikkedries.nl/](https://dikkedries.nl/) — openingstijden, sluitingstijden, website; Nieuwe Dikke Dries; bronveld gecontroleerd: 2026-11-09
@@ -2623,6 +3275,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### diner-cadeau.nl
 
 - [https://www.diner-cadeau.nl/dinerbon-restaurants/gewoan-op-e-dyk-bbq-en-grill/](https://www.diner-cadeau.nl/dinerbon-restaurants/gewoan-op-e-dyk-bbq-en-grill/) — achtergrond; Gewoan op 'e Dyk; bronveld gecontroleerd: onbekend
+- [https://www.diner-cadeau.nl/dinerbon-restaurants/grand-cafe-t-raadhuys/](https://www.diner-cadeau.nl/dinerbon-restaurants/grand-cafe-t-raadhuys/) — achtergrond; Grand Café ’t Raadhuys; bronveld gecontroleerd: onbekend
+
+### dinercafeplein.nl
+
+- [https://www.dinercafeplein.nl/](https://www.dinercafeplein.nl/) — achtergrond, openingstijden, sluitingstijden, website; Diner-Café Plein; bronveld gecontroleerd: onbekend
 
 ### dinestar.nl
 
@@ -2631,6 +3288,26 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### discover-utrecht.com
 
 - [https://www.discover-utrecht.com/location/ping-pong-club/](https://www.discover-utrecht.com/location/ping-pong-club/) — openingstijden, sluitingstijden; De Ping Pong Club; bronveld gecontroleerd: 2026-10-26
+
+### discovergroningen.com
+
+- [https://discovergroningen.com/en/location/cafe-de-singelier/](https://discovergroningen.com/en/location/cafe-de-singelier/) — achtergrond, openingstijden, sluitingstijden; Café de Singelier; bronveld gecontroleerd: 2026-11-22
+- [https://discovergroningen.com/locatie/cafe-de-klikspaan/](https://discovergroningen.com/locatie/cafe-de-klikspaan/) — achtergrond; Café de Klikspaan; bronveld gecontroleerd: onbekend
+- [https://discovergroningen.com/locatie/cafe-de-minnaar/](https://discovergroningen.com/locatie/cafe-de-minnaar/) — achtergrond; Café de Minnaar; bronveld gecontroleerd: onbekend
+- [https://discovergroningen.com/locatie/cafe-der-witz/](https://discovergroningen.com/locatie/cafe-der-witz/) — achtergrond, openingstijden, sluitingstijden; Café Der Witz; bronveld gecontroleerd: 2026-11-22
+- [https://discovergroningen.com/locatie/cafe-hooghoudt/](https://discovergroningen.com/locatie/cafe-hooghoudt/) — openingstijden, sluitingstijden, website; Café Hooghoudt; bronveld gecontroleerd: 2026-11-20
+- [https://discovergroningen.com/locatie/cafe-wolthoorn-co/](https://discovergroningen.com/locatie/cafe-wolthoorn-co/) — achtergrond, sluitingstijden; Café Wolthoorn & Co; bronveld gecontroleerd: onbekend
+- [https://discovergroningen.com/locatie/de-uurwerker/](https://discovergroningen.com/locatie/de-uurwerker/) — achtergrond; De Uurwerker; bronveld gecontroleerd: onbekend
+- [https://discovergroningen.com/locatie/smaaq/](https://discovergroningen.com/locatie/smaaq/) — achtergrond, openingstijden, sluitingstijden; Smaaq; bronveld gecontroleerd: onbekend
+
+### ditisassen.nl
+
+- [https://www.ditisassen.nl/en/locations/715485188/restaurant-grandcafe-liff](https://www.ditisassen.nl/en/locations/715485188/restaurant-grandcafe-liff) — achtergrond, sluitingstijden; Restaurant & Grand Café Liff; bronveld gecontroleerd: onbekend
+- [https://www.ditisassen.nl/nl/locaties/1292844536/rock-cafe-metropolis](https://www.ditisassen.nl/nl/locaties/1292844536/rock-cafe-metropolis) — achtergrond, openingstijden, sluitingstijden; Rock Café Metropolis; bronveld gecontroleerd: 2026-11-22
+- [https://www.ditisassen.nl/nl/locaties/1356541085/de-witte-bal](https://www.ditisassen.nl/nl/locaties/1356541085/de-witte-bal) — achtergrond, openingstijden, sluitingstijden; De Witte Bal; bronveld gecontroleerd: 2026-11-23
+- [https://www.ditisassen.nl/nl/locaties/715485188/restaurant-grandcafe-liff](https://www.ditisassen.nl/nl/locaties/715485188/restaurant-grandcafe-liff) — openingstijden; Restaurant & Grand Café Liff; bronveld gecontroleerd: 2026-11-22
+- [https://www.ditisassen.nl/nl/locaties/81855761/ons-cafe](https://www.ditisassen.nl/nl/locaties/81855761/ons-cafe) — achtergrond, openingstijden, sluitingstijden; Ons Café; bronveld gecontroleerd: 2026-11-22
+- [https://www.ditisassen.nl/nl/locaties/940371873/new-image-cafe](https://www.ditisassen.nl/nl/locaties/940371873/new-image-cafe) — achtergrond; New Café Image; bronveld gecontroleerd: onbekend
 
 ### djfiasco.nl
 
@@ -2683,6 +3360,37 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://drachtstercompagnie.frl/](https://drachtstercompagnie.frl/) — achtergrond; Café Kompenije; bronveld gecontroleerd: onbekend
 - [https://drachtstercompagnie.frl/wp-content/uploads/2025/01/Barte-178.pdf](https://drachtstercompagnie.frl/wp-content/uploads/2025/01/Barte-178.pdf) — achtergrond; Café Kompenije; bronveld gecontroleerd: onbekend
+
+### drenthe.nl
+
+- [https://www.drenthe.nl/blogs/5x-lekker-loeren](https://www.drenthe.nl/blogs/5x-lekker-loeren) — achtergrond; Grandcafé Marron; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/blogs/coevorden](https://www.drenthe.nl/blogs/coevorden) — achtergrond; Brasserie de Huuskamer; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/1303441620/melody](https://www.drenthe.nl/locaties/1303441620/melody) — achtergrond, openingstijden, sluitingstijden; Melody; bronveld gecontroleerd: 2026-11-20
+- [https://www.drenthe.nl/locaties/1803319721/grandcafe-marron](https://www.drenthe.nl/locaties/1803319721/grandcafe-marron) — achtergrond; Grandcafé Marron; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/181327644/grand-cafe-museum-de-proefkolonie](https://www.drenthe.nl/locaties/181327644/grand-cafe-museum-de-proefkolonie) — achtergrond, openingstijden, sluitingstijden; Grand Café Museum de Proefkolonie; bronveld gecontroleerd: 2026-11-20
+- [https://www.drenthe.nl/locaties/1914536473/t-olde-schippershuus](https://www.drenthe.nl/locaties/1914536473/t-olde-schippershuus) — achtergrond, openingstijden, sluitingstijden; 't Schippershuus; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/2160186484/cafe-de-brasserie](https://www.drenthe.nl/locaties/2160186484/cafe-de-brasserie) — achtergrond; Café de Brasserie; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/2448203711/restaurant-meursinge](https://www.drenthe.nl/locaties/2448203711/restaurant-meursinge) — achtergrond, openingstijden, sluitingstijden; Iers Restaurant & Pub De Turfsteker; bronveld gecontroleerd: 2026-11-20
+- [https://www.drenthe.nl/locaties/2755092919/het-wapen-van-schotland](https://www.drenthe.nl/locaties/2755092919/het-wapen-van-schotland) — achtergrond, openingstijden, sluitingstijden; Het Wapen van Schotland; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/2849844298/cafe-de-kansel](https://www.drenthe.nl/locaties/2849844298/cafe-de-kansel) — achtergrond, openingstijden, sluitingstijden, website; Café de Kansel; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/3005654432/grand-cafe-salud](https://www.drenthe.nl/locaties/3005654432/grand-cafe-salud) — achtergrond, openingstijden, sluitingstijden, website; Grand Café Salud; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/3089220406/restaurant-abdij-de-westerburcht](https://www.drenthe.nl/locaties/3089220406/restaurant-abdij-de-westerburcht) — achtergrond, openingstijden, sluitingstijden; Restaurant de Westerburcht; bronveld gecontroleerd: 2026-11-22
+- [https://www.drenthe.nl/locaties/3095177867/brink-assen-bar-restaurant](https://www.drenthe.nl/locaties/3095177867/brink-assen-bar-restaurant) — achtergrond, sluitingstijden; BRINK. Assen; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/3456255060/bart-and-bites](https://www.drenthe.nl/locaties/3456255060/bart-and-bites) — openingstijden, sluitingstijden, website; Bart & Bites; bronveld gecontroleerd: 2026-11-20
+- [https://www.drenthe.nl/locaties/3571599996/cafe-groothuis](https://www.drenthe.nl/locaties/3571599996/cafe-groothuis) — achtergrond, openingstijden, sluitingstijden; Eetcafé Groothuis; bronveld gecontroleerd: 2026-11-20
+- [https://www.drenthe.nl/locaties/3654530048/koffieplein-zuidlaren](https://www.drenthe.nl/locaties/3654530048/koffieplein-zuidlaren) — openingstijden, sluitingstijden, website; Koffieplein Zuidlaren; bronveld gecontroleerd: 2026-11-20
+- [https://www.drenthe.nl/locaties/370369486/brasserie-diggels](https://www.drenthe.nl/locaties/370369486/brasserie-diggels) — achtergrond, openingstijden, sluitingstijden; Brasserie Diggels; bronveld gecontroleerd: 2026-11-20
+- [https://www.drenthe.nl/locaties/3788675520/amer-cultureel](https://www.drenthe.nl/locaties/3788675520/amer-cultureel) — achtergrond, sluitingstijden; Café De Amer; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/3845211986/de-drie-esschen](https://www.drenthe.nl/locaties/3845211986/de-drie-esschen) — openingstijden, sluitingstijden, website; De Drie Esschen; bronveld gecontroleerd: 2026-11-20
+- [https://www.drenthe.nl/locaties/4075945505/fredgies](https://www.drenthe.nl/locaties/4075945505/fredgies) — achtergrond, openingstijden, sluitingstijden; Fredgie’s Craftbeer & Plantbased; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/4157007074/bij-cosineros](https://www.drenthe.nl/locaties/4157007074/bij-cosineros) — openingstijden, sluitingstijden, website; Bij Cosineros; bronveld gecontroleerd: 2026-11-20
+- [https://www.drenthe.nl/locaties/4186538135/cafe-brinkzicht](https://www.drenthe.nl/locaties/4186538135/cafe-brinkzicht) — achtergrond, openingstijden, sluitingstijden, website; Café Brinkzicht; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/4195999789/eetcafe-de-kastelein](https://www.drenthe.nl/locaties/4195999789/eetcafe-de-kastelein) — achtergrond, openingstijden, sluitingstijden, website; Eetcafé de Kastelein; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/47128155/cafe-t-keerpunt-1](https://www.drenthe.nl/locaties/47128155/cafe-t-keerpunt-1) — achtergrond; Café 't Keerpunt; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/710468030/eetcafe-de-beurs](https://www.drenthe.nl/locaties/710468030/eetcafe-de-beurs) — achtergrond, openingstijden, sluitingstijden, website; Eetcafé De Beurs; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/778992058/herberg-van-es](https://www.drenthe.nl/locaties/778992058/herberg-van-es) — achtergrond, openingstijden, sluitingstijden; Herberg van Es; bronveld gecontroleerd: 2026-11-20
+- [https://www.drenthe.nl/locaties/819232240/cafe-de-casteleyn](https://www.drenthe.nl/locaties/819232240/cafe-de-casteleyn) — achtergrond, openingstijden, sluitingstijden, website; Café de Casteleyn; bronveld gecontroleerd: onbekend
+- [https://www.drenthe.nl/locaties/99496033/herberg-t-plein](https://www.drenthe.nl/locaties/99496033/herberg-t-plein) — achtergrond, openingstijden, sluitingstijden, website; Herberg ’t Plein; bronveld gecontroleerd: onbekend
 
 ### driewegsluis.nl
 
@@ -2757,6 +3465,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.eetcafe-cafe-cafetaria-de-viersprong.nl/](https://www.eetcafe-cafe-cafetaria-de-viersprong.nl/) — website; Café-Cafetaria De Viersprong; bronveld gecontroleerd: 2026-10-31
 - [https://www.eetcafe-cafe-cafetaria-de-viersprong.nl/contact](https://www.eetcafe-cafe-cafetaria-de-viersprong.nl/contact) — achtergrond; Café-Cafetaria De Viersprong; bronveld gecontroleerd: onbekend
 
+### eetcafe-lambik.nl
+
+- [https://www.eetcafe-lambik.nl/](https://www.eetcafe-lambik.nl/) — openingstijden, website; Eetcafé Lambik; bronveld gecontroleerd: 2026-11-23
+
 ### eetcafe55.nl
 
 - [https://www.eetcafe55.nl/](https://www.eetcafe55.nl/) — achtergrond, sluitingstijden, website; Eetcafé 55; bronveld gecontroleerd: 2026-11-01
@@ -2820,6 +3532,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.eetcafedekoornbeurs.nl/](https://www.eetcafedekoornbeurs.nl/) — openingstijden, sluitingstijden, website; Eetcafé De Koornbeurs; bronveld gecontroleerd: 2026-10-31
 
+### eetcafedeopstal.nl
+
+- [https://www.eetcafedeopstal.nl/](https://www.eetcafedeopstal.nl/) — openingstijden, sluitingstijden, website; De Opstal; bronveld gecontroleerd: 2026-11-27
+
 ### eetcafedepleats.nl
 
 - [https://eetcafedepleats.nl/](https://eetcafedepleats.nl/) — achtergrond; Eetcafé De Pleats; bronveld gecontroleerd: onbekend
@@ -2836,8 +3552,8 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 ### eetcafehetwapen.nl
 
-- [https://www.eetcafehetwapen.nl/](https://www.eetcafehetwapen.nl/) — openingstijden, website; Het Wapen van Ooststellingwerf; bronveld gecontroleerd: 2026-10-30
-- [https://www.eetcafehetwapen.nl/contact/](https://www.eetcafehetwapen.nl/contact/) — achtergrond; Het Wapen van Ooststellingwerf; bronveld gecontroleerd: onbekend
+- [https://www.eetcafehetwapen.nl/](https://www.eetcafehetwapen.nl/) — website; Het Wapen van Ooststellingwerf; bronveld gecontroleerd: 2026-10-30
+- [https://www.eetcafehetwapen.nl/contact/](https://www.eetcafehetwapen.nl/contact/) — achtergrond, openingstijden; Het Wapen van Ooststellingwerf; bronveld gecontroleerd: 2026-11-25
 - [https://www.eetcafehetwapen.nl/menukaart/](https://www.eetcafehetwapen.nl/menukaart/) — achtergrond; Het Wapen van Ooststellingwerf; bronveld gecontroleerd: onbekend
 
 ### eetcafehetwapenvanooststellingwerf.nl
@@ -2912,6 +3628,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://enotecaharlingen.nl/](https://enotecaharlingen.nl/) — openingstijden, sluitingstijden, website; Enoteca Wine & Bites; bronveld gecontroleerd: 2026-11-01
 - [https://enotecaharlingen.nl/menukaart/](https://enotecaharlingen.nl/menukaart/) — achtergrond; Enoteca Wine & Bites; bronveld gecontroleerd: onbekend
 - [https://enotecaharlingen.nl/over-ons/](https://enotecaharlingen.nl/over-ons/) — achtergrond; Enoteca Wine & Bites; bronveld gecontroleerd: onbekend
+
+### ensemblezwolle.nl
+
+- [https://ensemblezwolle.nl/contact/](https://ensemblezwolle.nl/contact/) — achtergrond, openingstijden, sluitingstijden, website; Ensemble Gastro & Bar; bronveld gecontroleerd: 2026-11-21
 
 ### erics-cafe.nl
 
@@ -3022,7 +3742,8 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 ### fire-cafe.nl
 
-- [https://www.fire-cafe.nl/](https://www.fire-cafe.nl/) — openingstijden, website; Fire Café-Restaurant; bronveld gecontroleerd: 2026-10-30
+- [https://www.fire-cafe.nl/](https://www.fire-cafe.nl/) — openingstijden, website; Fire Café-Restaurant; bronveld gecontroleerd: 2026-11-22
+- [https://www.fire-cafe.nl/menukaarten/](https://www.fire-cafe.nl/menukaarten/) — achtergrond; Fire Café-Restaurant; bronveld gecontroleerd: onbekend
 - [https://www.fire-cafe.nl/wp-content/uploads/2025/01/menukaart-Fire-Cafe-Restaurant.pdf](https://www.fire-cafe.nl/wp-content/uploads/2025/01/menukaart-Fire-Cafe-Restaurant.pdf) — achtergrond; Fire Café-Restaurant; bronveld gecontroleerd: onbekend
 
 ### firmania.nl
@@ -3046,6 +3767,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.florinutrecht.nl/](https://www.florinutrecht.nl/) — openingstijden, sluitingstijden, website; Florin Utrecht; bronveld gecontroleerd: 2026-10-26
 
+### folkingebrew.nl
+
+- [https://www.folkingebrew.nl/the-pub/](https://www.folkingebrew.nl/the-pub/) — sluitingstijden, website; Folkingebrew The Pub; bronveld gecontroleerd: onbekend
+
 ### fr.restaurantguru.com
 
 - [https://fr.restaurantguru.com/Bubbels-Leeuwarden](https://fr.restaurantguru.com/Bubbels-Leeuwarden) — achtergrond; Bar Bubbels; bronveld gecontroleerd: onbekend
@@ -3053,6 +3778,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://fr.restaurantguru.com/Cafe-De-Babbel-Wolvega](https://fr.restaurantguru.com/Cafe-De-Babbel-Wolvega) — achtergrond; Café De Babbel; bronveld gecontroleerd: onbekend
 - [https://fr.restaurantguru.com/Cafe-Gewoan-Sven-Harlingen-Friesland](https://fr.restaurantguru.com/Cafe-Gewoan-Sven-Harlingen-Friesland) — achtergrond; Café Gewoán Sven; bronveld gecontroleerd: onbekend
 - [https://fr.restaurantguru.com/De-steeg-Holwerd](https://fr.restaurantguru.com/De-steeg-Holwerd) — achtergrond, sluitingstijden; Pub De Steeg; bronveld gecontroleerd: onbekend
+- [https://fr.restaurantguru.com/New-Cafe-Image-Assen](https://fr.restaurantguru.com/New-Cafe-Image-Assen) — achtergrond; New Café Image; bronveld gecontroleerd: onbekend
 - [https://fr.restaurantguru.com/Sportbar-De-Middelzee-Bolsward](https://fr.restaurantguru.com/Sportbar-De-Middelzee-Bolsward) — achtergrond; Sportbar de Middelzee; bronveld gecontroleerd: onbekend
 
 ### franeker.frl
@@ -3077,6 +3803,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://franekeractueel.nl/nieuw-bij-mister-jacks-franeker-nog-meer-om-van-te-genieten/](https://franekeractueel.nl/nieuw-bij-mister-jacks-franeker-nog-meer-om-van-te-genieten/) — achtergrond; Mister Jacks; bronveld gecontroleerd: onbekend
 - [https://franekeractueel.nl/nieuw-lunch-bij-mister-jacks/](https://franekeractueel.nl/nieuw-lunch-bij-mister-jacks/) — achtergrond, openingstijden; Mister Jacks; bronveld gecontroleerd: 2026-10-31
 
+### fredgies.nl
+
+- [https://fredgies.nl/](https://fredgies.nl/) — website; Fredgie’s Craftbeer & Plantbased; bronveld gecontroleerd: onbekend
+
 ### freonskip.nl
 
 - [https://www.freonskip.nl/](https://www.freonskip.nl/) — achtergrond, openingstijden, sluitingstijden, website; De Freonskip; bronveld gecontroleerd: 2026-11-01
@@ -3090,13 +3820,14 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.friesland.nl/en/locations/2136249784/de-skeve-toren](https://www.friesland.nl/en/locations/2136249784/de-skeve-toren) — achtergrond; Restaurant De Skeve Toren; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/en/locations/307192602/restaurant-partycentre-bergsma-easterein](https://www.friesland.nl/en/locations/307192602/restaurant-partycentre-bergsma-easterein) — achtergrond; Bergsma Easterein; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/en/locations/4214015535/proeflokaal-de-stadswaagh](https://www.friesland.nl/en/locations/4214015535/proeflokaal-de-stadswaagh) — achtergrond; Proeflokaal De Stadswaagh; bronveld gecontroleerd: onbekend
+- [https://www.friesland.nl/en/locations/548524461/stadscafe-artisante-city-cafe](https://www.friesland.nl/en/locations/548524461/stadscafe-artisante-city-cafe) — achtergrond; Stadscafé Artisante; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/en/plan/evenementen/events/250780202/1-hour-water-ski-slope-sneek](https://www.friesland.nl/en/plan/evenementen/events/250780202/1-hour-water-ski-slope-sneek) — achtergrond; Strand Sneek; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/1196406642/bliede-eten-drinken](https://www.friesland.nl/nl/locaties/1196406642/bliede-eten-drinken) — sluitingstijden; Bliede eten&drinken; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/1234744536/paviljoen-driewegsluis](https://www.friesland.nl/nl/locaties/1234744536/paviljoen-driewegsluis) — achtergrond; Paviljoen Driewegsluis; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/1251041096/grand-cafe-abdij](https://www.friesland.nl/nl/locaties/1251041096/grand-cafe-abdij) — achtergrond; Grand Café Abdij; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/1251386334/strandhotel-vigilante-strandhuys-makkum](https://www.friesland.nl/nl/locaties/1251386334/strandhotel-vigilante-strandhuys-makkum) — achtergrond; Strandhuys Makkum; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/1365486278/brasserie-rijsterbosch](https://www.friesland.nl/nl/locaties/1365486278/brasserie-rijsterbosch) — achtergrond, sluitingstijden; Brasserie Rijsterbosch; bronveld gecontroleerd: onbekend
-- [https://www.friesland.nl/nl/locaties/143017345/post-plaza-grand-cafe](https://www.friesland.nl/nl/locaties/143017345/post-plaza-grand-cafe) — achtergrond, openingstijden, sluitingstijden; Grand Café Post-Plaza; bronveld gecontroleerd: 2026-10-29
+- [https://www.friesland.nl/nl/locaties/143017345/post-plaza-grand-cafe](https://www.friesland.nl/nl/locaties/143017345/post-plaza-grand-cafe) — achtergrond, sluitingstijden; Grand Café Post-Plaza; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/1504515669/brasserie-de-koperen-kees](https://www.friesland.nl/nl/locaties/1504515669/brasserie-de-koperen-kees) — achtergrond; Brasserie De Koperen Kees; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/1593629152/restaurant-de-zwarte-haan](https://www.friesland.nl/nl/locaties/1593629152/restaurant-de-zwarte-haan) — achtergrond; Restaurant De Zwarte Haan; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/1677769895/de-taperij-burgum](https://www.friesland.nl/nl/locaties/1677769895/de-taperij-burgum) — achtergrond; Café De Taperij; bronveld gecontroleerd: onbekend
@@ -3147,6 +3878,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.friesland.nl/nl/locaties/3864248882/grand-cafe-levels](https://www.friesland.nl/nl/locaties/3864248882/grand-cafe-levels) — achtergrond; Grand Café Levels; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/3877223270/cafe-de-boekanier](https://www.friesland.nl/nl/locaties/3877223270/cafe-de-boekanier) — achtergrond; Café De Boekanier; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/3908876937/de-polle-eten-en-drinken](https://www.friesland.nl/nl/locaties/3908876937/de-polle-eten-en-drinken) — achtergrond; De Pôlle eten en drinken; bronveld gecontroleerd: onbekend
+- [https://www.friesland.nl/nl/locaties/4030614729/koffiebar-knus](https://www.friesland.nl/nl/locaties/4030614729/koffiebar-knus) — achtergrond, openingstijden, sluitingstijden; Koffiebar Knus; bronveld gecontroleerd: 2026-11-20
 - [https://www.friesland.nl/nl/locaties/4056358571/hanenburg-stadscafe](https://www.friesland.nl/nl/locaties/4056358571/hanenburg-stadscafe) — achtergrond; Hanenburg Stadscafé; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/4111695519/restaurant-brasserie-de-brink](https://www.friesland.nl/nl/locaties/4111695519/restaurant-brasserie-de-brink) — achtergrond; Brasserie De Brink; bronveld gecontroleerd: onbekend
 - [https://www.friesland.nl/nl/locaties/4177371018/vrienden-van-leeuwarden-1](https://www.friesland.nl/nl/locaties/4177371018/vrienden-van-leeuwarden-1) — achtergrond; Vrienden van Leeuwarden; bronveld gecontroleerd: onbekend
@@ -3179,6 +3911,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### gastrobarflorijn.nl
 
 - [https://gastrobarflorijn.nl/](https://gastrobarflorijn.nl/) — openingstijden, sluitingstijden, website; Gastrobar Florijn; bronveld gecontroleerd: 2026-10-26
+
+### gastvrijzwolle.nl
+
+- [https://gastvrijzwolle.nl/deelnemers/hessels-cafe](https://gastvrijzwolle.nl/deelnemers/hessels-cafe) — achtergrond; Hessel's Café; bronveld gecontroleerd: onbekend
 
 ### gault-millau.nl
 
@@ -3229,17 +3965,52 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.goerres.nl/restaurant-goerres](https://www.goerres.nl/restaurant-goerres) — achtergrond; Grandcafé & Hotel Goerres; bronveld gecontroleerd: onbekend
 - [https://www.goerres.nl/uploads/menukaart-mei-2026-goerres-v2.pdf](https://www.goerres.nl/uploads/menukaart-mei-2026-goerres-v2.pdf) — achtergrond; Grandcafé & Hotel Goerres; bronveld gecontroleerd: onbekend
 
+### goudenkarper.nl
+
+- [https://goudenkarper.nl/](https://goudenkarper.nl/) — openingstijden, sluitingstijden, website; Herberg de Gouden Karper; bronveld gecontroleerd: 2026-11-23
+
+### grandcafecentraal.eu
+
+- [https://www.grandcafecentraal.eu/](https://www.grandcafecentraal.eu/) — openingstijden, sluitingstijden, website; Grand Café Centraal; bronveld gecontroleerd: 2026-11-21
+- [https://www.grandcafecentraal.eu/bierkaart](https://www.grandcafecentraal.eu/bierkaart) — achtergrond; Grand Café Centraal; bronveld gecontroleerd: onbekend
+- [https://www.grandcafecentraal.eu/drankenkaart](https://www.grandcafecentraal.eu/drankenkaart) — achtergrond; Grand Café Centraal; bronveld gecontroleerd: onbekend
+
+### grandcafedemajesteit.nl
+
+- [https://grandcafedemajesteit.nl/](https://grandcafedemajesteit.nl/) — sluitingstijden, website; Grand-Eetcafé de Majesteit; bronveld gecontroleerd: onbekend
+
+### grandcafegoud.nl
+
+- [https://grandcafegoud.nl/](https://grandcafegoud.nl/) — website; Grand Café Goud; bronveld gecontroleerd: onbekend
+- [https://grandcafegoud.nl/arrangementen/](https://grandcafegoud.nl/arrangementen/) — achtergrond; Grand Café Goud; bronveld gecontroleerd: onbekend
+- [https://grandcafegoud.nl/contact/](https://grandcafegoud.nl/contact/) — openingstijden, sluitingstijden; Grand Café Goud; bronveld gecontroleerd: onbekend
+- [https://grandcafegoud.nl/wp-content/uploads/2024/11/Drankenkaart-november-2024.pdf](https://grandcafegoud.nl/wp-content/uploads/2024/11/Drankenkaart-november-2024.pdf) — achtergrond; Grand Café Goud; bronveld gecontroleerd: onbekend
+
 ### grandcafejan.nl
 
 - [https://www.grandcafejan.nl/](https://www.grandcafejan.nl/) — achtergrond, website; Grand Café JAN!; bronveld gecontroleerd: 2026-10-30
 - [https://www.grandcafejan.nl/contact](https://www.grandcafejan.nl/contact) — achtergrond, openingstijden, sluitingstijden; Grand Café JAN!; bronveld gecontroleerd: 2026-10-30
 - [https://www.grandcafejan.nl/over-jan](https://www.grandcafejan.nl/over-jan) — achtergrond; Grand Café JAN!; bronveld gecontroleerd: onbekend
 
+### grandcafejavaveendam.nl
+
+- [https://www.grandcafejavaveendam.nl/](https://www.grandcafejavaveendam.nl/) — openingstijden, sluitingstijden, website; Grand Café Java; bronveld gecontroleerd: 2026-11-24
+
+### grandcafejipp.nl
+
+- [https://grandcafejipp.nl/](https://grandcafejipp.nl/) — openingstijden, sluitingstijden, website; Grand Café Jipp; bronveld gecontroleerd: 2026-11-26
+- [https://grandcafejipp.nl/contact/](https://grandcafejipp.nl/contact/) — achtergrond; Grand Café Jipp; bronveld gecontroleerd: onbekend
+
 ### grandcafekade.nl
 
 - [https://grandcafekade.nl/](https://grandcafekade.nl/) — datumsluiting, website; Grand Café Kade; bronveld gecontroleerd: 2026-11-01
 - [https://grandcafekade.nl/contact](https://grandcafekade.nl/contact) — achtergrond, sluitingstijden; Grand Café Kade; bronveld gecontroleerd: onbekend
 - [https://grandcafekade.nl/menu/specials/eten](https://grandcafekade.nl/menu/specials/eten) — achtergrond; Grand Café Kade; bronveld gecontroleerd: onbekend
+
+### grandcafekoning.nl
+
+- [https://www.grandcafekoning.nl/](https://www.grandcafekoning.nl/) — website; Grandcafé Koning; bronveld gecontroleerd: onbekend
+- [https://www.grandcafekoning.nl/contact/](https://www.grandcafekoning.nl/contact/) — openingstijden, sluitingstijden; Grandcafé Koning; bronveld gecontroleerd: 2026-12-02
 
 ### grandcafekreas.nl
 
@@ -3249,11 +4020,36 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://grandcafeliving.nl/utrecht/](https://grandcafeliving.nl/utrecht/) — openingstijden, sluitingstijden, website; Grand Café LIVING Utrecht; bronveld gecontroleerd: 2026-10-26
 
+### grandcafemarron.nl
+
+- [https://grandcafemarron.nl/reserveren/](https://grandcafemarron.nl/reserveren/) — achtergrond, openingstijden, sluitingstijden, website; Grandcafé Marron; bronveld gecontroleerd: onbekend
+
+### grandcafeneuf.nl
+
+- [https://grandcafeneuf.nl/](https://grandcafeneuf.nl/) — website; Grand Café Neuf; bronveld gecontroleerd: onbekend
+- [https://grandcafeneuf.nl/contact/](https://grandcafeneuf.nl/contact/) — achtergrond, openingstijden, sluitingstijden; Grand Café Neuf; bronveld gecontroleerd: onbekend
+
+### grandcaferaadhuys.com
+
+- [https://grandcaferaadhuys.com/](https://grandcaferaadhuys.com/) — openingstijden, sluitingstijden, website; Grand Café ’t Raadhuys; bronveld gecontroleerd: 2026-11-25
+- [https://grandcaferaadhuys.com/drankenkaart/](https://grandcaferaadhuys.com/drankenkaart/) — achtergrond; Grand Café ’t Raadhuys; bronveld gecontroleerd: onbekend
+- [https://grandcaferaadhuys.com/raadhuys/](https://grandcaferaadhuys.com/raadhuys/) — achtergrond; Grand Café ’t Raadhuys; bronveld gecontroleerd: onbekend
+
+### grandcafevanberesteyn.nl
+
+- [https://www.grandcafevanberesteyn.nl/](https://www.grandcafevanberesteyn.nl/) — openingstijden, sluitingstijden, website; Grand Café vanBeresteyn; bronveld gecontroleerd: 2026-11-21
+
 ### grandcafevlieland.nl
 
 - [https://grandcafevlieland.nl/](https://grandcafevlieland.nl/) — website; Grand Café De Oude Stoep; bronveld gecontroleerd: 2026-10-30
 - [https://grandcafevlieland.nl/contact/](https://grandcafevlieland.nl/contact/) — achtergrond, sluitingstijden; Grand Café De Oude Stoep; bronveld gecontroleerd: onbekend
 - [https://www.grandcafevlieland.nl/reserveren/](https://www.grandcafevlieland.nl/reserveren/) — achtergrond, openingstijden; Grand Café De Oude Stoep; bronveld gecontroleerd: 2026-11-01
+
+### grandcafezuidlaren.nl
+
+- [https://grandcafezuidlaren.nl/](https://grandcafezuidlaren.nl/) — openingstijden, sluitingstijden, website; Grand Café Zuidlaren; bronveld gecontroleerd: 2026-11-26
+- [https://grandcafezuidlaren.nl/contact-grand-cafe-zuidlaren/](https://grandcafezuidlaren.nl/contact-grand-cafe-zuidlaren/) — achtergrond; Grand Café Zuidlaren; bronveld gecontroleerd: onbekend
+- [https://grandcafezuidlaren.nl/grand-cafe/menukaart/](https://grandcafezuidlaren.nl/grand-cafe/menukaart/) — achtergrond; Grand Café Zuidlaren; bronveld gecontroleerd: onbekend
 
 ### grasvandeburen.nl
 
@@ -3312,6 +4108,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://gruttepier.nl/pages/contact](https://gruttepier.nl/pages/contact) — achtergrond; Grutte Pier Proeflokaal Bartlehiem; bronveld gecontroleerd: onbekend
 - [https://gruttepier.nl/pages/proeflokaal](https://gruttepier.nl/pages/proeflokaal) — openingstijden, sluitingstijden; Grutte Pier Proeflokaal Bartlehiem; bronveld gecontroleerd: 2026-10-30
 
+### gudzekop.nl
+
+- [https://www.gudzekop.nl/](https://www.gudzekop.nl/) — achtergrond, openingstijden, sluitingstijden; Gudzekop Proeflokaal Blokhuispoort; bronveld gecontroleerd: 2026-11-14
+- [https://www.gudzekop.nl/proeflokaal/](https://www.gudzekop.nl/proeflokaal/) — website; Gudzekop Proeflokaal Blokhuispoort; bronveld gecontroleerd: 2026-11-14
+
 ### guide.michelin.com
 
 - [https://guide.michelin.com/nl/nl/fryslan/rottevalle/restaurant/de-herberg-van-smallingerland](https://guide.michelin.com/nl/nl/fryslan/rottevalle/restaurant/de-herberg-van-smallingerland) — achtergrond; De Herberg van Smallingerland; bronveld gecontroleerd: onbekend
@@ -3325,6 +4126,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.halvemaandokkum.nl/](https://www.halvemaandokkum.nl/) — achtergrond, openingstijden, sluitingstijden, website; De Halve Maan; bronveld gecontroleerd: 2026-10-30
 - [https://www.halvemaandokkum.nl/contactformulier/](https://www.halvemaandokkum.nl/contactformulier/) — achtergrond; De Halve Maan; bronveld gecontroleerd: onbekend
+
+### hancate20.nl
+
+- [https://hancate20.nl/](https://hancate20.nl/) — openingstijden, sluitingstijden, website; Hancate 2.0; bronveld gecontroleerd: 2026-11-29
+- [https://hancate20.nl/dranken/](https://hancate20.nl/dranken/) — achtergrond; Hancate 2.0; bronveld gecontroleerd: onbekend
 
 ### hanenburgstadscafe.nl
 
@@ -3374,6 +4180,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://heartbreak-hotel.nl/](https://heartbreak-hotel.nl/) — openingstijden, sluitingstijden, website; Strandpaviljoen Heartbreak Hotel; bronveld gecontroleerd: 2026-11-01
 - [https://heartbreak-hotel.nl/over-heartbreak/](https://heartbreak-hotel.nl/over-heartbreak/) — achtergrond; Strandpaviljoen Heartbreak Hotel; bronveld gecontroleerd: onbekend
+
+### heerenvancoevorden.nl
+
+- [https://www.heerenvancoevorden.nl/](https://www.heerenvancoevorden.nl/) — achtergrond, website; Heeren van Coevorden; bronveld gecontroleerd: onbekend
 
 ### heerenveen.deswetser.nl
 
@@ -3433,12 +4243,22 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.herbergvansmallingerland.nl/contact/](https://www.herbergvansmallingerland.nl/contact/) — openingstijden; De Herberg van Smallingerland; bronveld gecontroleerd: 2026-10-31
 - [https://www.herbergvansmallingerland.nl/over-de-herberg/](https://www.herbergvansmallingerland.nl/over-de-herberg/) — achtergrond; De Herberg van Smallingerland; bronveld gecontroleerd: onbekend
 
+### hesselscafe.nl
+
+- [https://hesselscafe.nl/](https://hesselscafe.nl/) — openingstijden, sluitingstijden, website; Hessel's Café; bronveld gecontroleerd: onbekend
+
+### hesz.nl
+
+- [https://hesz.nl/deelnemers/cafe-t-beugeltje](https://hesz.nl/deelnemers/cafe-t-beugeltje) — achtergrond, openingstijden, sluitingstijden; Café 't Beugeltje; bronveld gecontroleerd: onbekend
+- [https://hesz.nl/deelnemers/de-belgische-keizer](https://hesz.nl/deelnemers/de-belgische-keizer) — achtergrond; De Belgische Keizer; bronveld gecontroleerd: onbekend
+
 ### het-menu.nl
 
 - [https://www.het-menu.nl/aldeboarn/restaurant/cafe_moeke_de_bruin](https://www.het-menu.nl/aldeboarn/restaurant/cafe_moeke_de_bruin) — achtergrond; Café Moeke de Bruin; bronveld gecontroleerd: onbekend
 - [https://www.het-menu.nl/augustinusga/restaurant/cafe_cafetaria_stynsgea](https://www.het-menu.nl/augustinusga/restaurant/cafe_cafetaria_stynsgea) — achtergrond; Café Stynsgea; bronveld gecontroleerd: onbekend
 - [https://www.het-menu.nl/balk/restaurant/borrel_en_feestcafe_het_swaentje](https://www.het-menu.nl/balk/restaurant/borrel_en_feestcafe_het_swaentje) — achtergrond; Feestcafé Het Swaentje; bronveld gecontroleerd: onbekend
 - [https://www.het-menu.nl/buren/restaurant/de_huyskamer/menukaart](https://www.het-menu.nl/buren/restaurant/de_huyskamer/menukaart) — achtergrond; Restaurant De Huyskamer; bronveld gecontroleerd: onbekend
+- [https://www.het-menu.nl/coevorden/restaurant/de_huuskamer/menukaart](https://www.het-menu.nl/coevorden/restaurant/de_huuskamer/menukaart) — achtergrond; Brasserie de Huuskamer; bronveld gecontroleerd: onbekend
 - [https://www.het-menu.nl/de-knipe/restaurant/cafe_de_knyp/menukaart](https://www.het-menu.nl/de-knipe/restaurant/cafe_de_knyp/menukaart) — achtergrond; Café de Knyp; bronveld gecontroleerd: onbekend
 - [https://www.het-menu.nl/grou/restaurant/de_bierhalle](https://www.het-menu.nl/grou/restaurant/de_bierhalle) — achtergrond; Café De Bierhalle; bronveld gecontroleerd: onbekend
 - [https://www.het-menu.nl/harkema/restaurant/cafe_de_klok](https://www.het-menu.nl/harkema/restaurant/cafe_de_klok) — achtergrond; Café De Klok; bronveld gecontroleerd: onbekend
@@ -3492,8 +4312,9 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 ### hetoudeboothuis.nl
 
-- [https://hetoudeboothuis.nl/](https://hetoudeboothuis.nl/) — website; Het Oude Boothuis; bronveld gecontroleerd: 2026-10-30
+- [https://hetoudeboothuis.nl/](https://hetoudeboothuis.nl/) — website; Het Oude Boothuis; bronveld gecontroleerd: 2026-11-13
 - [https://hetoudeboothuis.nl/contact/](https://hetoudeboothuis.nl/contact/) — achtergrond, openingstijden, sluitingstijden; Het Oude Boothuis; bronveld gecontroleerd: 2026-10-30
+- [https://hetoudeboothuis.nl/over-ons/](https://hetoudeboothuis.nl/over-ons/) — achtergrond; Het Oude Boothuis; bronveld gecontroleerd: onbekend
 
 ### hetoudetolhuys.nl
 
@@ -3512,6 +4333,14 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://hettheehuis.nl/faq/](https://hettheehuis.nl/faq/) — achtergrond, openingstijden; Het Theehuis; bronveld gecontroleerd: 2026-10-31
 - [https://hettheehuis.nl/vacatures-3/](https://hettheehuis.nl/vacatures-3/) — achtergrond; Het Theehuis; bronveld gecontroleerd: onbekend
 
+### hetvliegendepaard.nl
+
+- [https://www.hetvliegendepaard.nl/](https://www.hetvliegendepaard.nl/) — achtergrond, openingstijden, sluitingstijden, website; Het Vliegende Paard; bronveld gecontroleerd: 2026-11-19
+
+### hetwapen.nl
+
+- [https://www.hetwapen.nl/](https://www.hetwapen.nl/) — website; Het Wapen van Schotland; bronveld gecontroleerd: onbekend
+
 ### hetwapenvanbarradeel.com
 
 - [https://www.hetwapenvanbarradeel.com/](https://www.hetwapenvanbarradeel.com/) — openingstijden, website; Het Wapen van Barradeel; bronveld gecontroleerd: 2026-10-30
@@ -3527,6 +4356,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.hfsfreelancers.nl/locaties/bolsward/bars/de-hut-van-oom-tom](https://www.hfsfreelancers.nl/locaties/bolsward/bars/de-hut-van-oom-tom) — achtergrond; De Hut van Oom Tom; bronveld gecontroleerd: onbekend
 - [https://www.hfsfreelancers.nl/locaties/buren/restaurants/restaurant-stranders-2732931306](https://www.hfsfreelancers.nl/locaties/buren/restaurants/restaurant-stranders-2732931306) — achtergrond; Restaurant StrAnders; bronveld gecontroleerd: onbekend
 - [https://www.hfsfreelancers.nl/locaties/frieschepalen/bars/ma-kellys-muziekcafe](https://www.hfsfreelancers.nl/locaties/frieschepalen/bars/ma-kellys-muziekcafe) — achtergrond; Ma Kelly's Muziekcafé; bronveld gecontroleerd: onbekend
+- [https://www.hfsfreelancers.nl/locaties/groningen/bars/de-bres](https://www.hfsfreelancers.nl/locaties/groningen/bars/de-bres) — achtergrond; Café De Bres; bronveld gecontroleerd: onbekend
 - [https://www.hfsfreelancers.nl/locaties/grou/cafes/bierhalle](https://www.hfsfreelancers.nl/locaties/grou/cafes/bierhalle) — achtergrond; Café De Bierhalle; bronveld gecontroleerd: onbekend
 - [https://www.hfsfreelancers.nl/locaties/grou/restaurants/stube-oostria](https://www.hfsfreelancers.nl/locaties/grou/restaurants/stube-oostria) — achtergrond; Stube Oostria; bronveld gecontroleerd: onbekend
 - [https://www.hfsfreelancers.nl/locaties/koudum/bars/tarantella-4741900778](https://www.hfsfreelancers.nl/locaties/koudum/bars/tarantella-4741900778) — achtergrond; Café Tarantella; bronveld gecontroleerd: onbekend
@@ -3536,6 +4366,8 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.hfsfreelancers.nl/locaties/leeuwarden/bars/elzibar-classic-rock-cafe](https://www.hfsfreelancers.nl/locaties/leeuwarden/bars/elzibar-classic-rock-cafe) — achtergrond; Elzibar; bronveld gecontroleerd: onbekend
 - [https://www.hfsfreelancers.nl/locaties/leeuwarden/bars/freezone](https://www.hfsfreelancers.nl/locaties/leeuwarden/bars/freezone) — achtergrond; Poolcafé Freezone; bronveld gecontroleerd: onbekend
 - [https://www.hfsfreelancers.nl/locaties/leeuwarden/restaurants/eetcafe-de-basuin](https://www.hfsfreelancers.nl/locaties/leeuwarden/restaurants/eetcafe-de-basuin) — achtergrond; Eetcafé De Basuin; bronveld gecontroleerd: onbekend
+- [https://www.hfsfreelancers.nl/locaties/uithuizen/bars/cafe-rickys](https://www.hfsfreelancers.nl/locaties/uithuizen/bars/cafe-rickys) — achtergrond; Restaurant Café Ricky’s; bronveld gecontroleerd: onbekend
+- [https://www.hfsfreelancers.nl/locaties/veendam/restaurants/bij-java](https://www.hfsfreelancers.nl/locaties/veendam/restaurants/bij-java) — achtergrond; Grand Café Java; bronveld gecontroleerd: onbekend
 - [https://www.hfsfreelancers.nl/locaties/wolvega/bars/bar-suc6](https://www.hfsfreelancers.nl/locaties/wolvega/bars/bar-suc6) — achtergrond; Bar Suc 6; bronveld gecontroleerd: onbekend
 - [https://www.hfsfreelancers.nl/locaties/wolvega/bars/de-babbel-2736393874](https://www.hfsfreelancers.nl/locaties/wolvega/bars/de-babbel-2736393874) — achtergrond; Café De Babbel; bronveld gecontroleerd: onbekend
 
@@ -3566,6 +4398,21 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://hopperdrachten.nl/](https://hopperdrachten.nl/) — website; Theatercafé Hopper; bronveld gecontroleerd: 2026-10-29
 - [https://hopperdrachten.nl/contact/](https://hopperdrachten.nl/contact/) — achtergrond, openingstijden, sluitingstijden; Theatercafé Hopper; bronveld gecontroleerd: 2026-10-29
+
+### horecagroningen.nl
+
+- [https://horecagroningen.nl/gelegenheid/cafe-der-witz/](https://horecagroningen.nl/gelegenheid/cafe-der-witz/) — achtergrond; Café Der Witz; bronveld gecontroleerd: onbekend
+- [https://horecagroningen.nl/gelegenheid/cafe-uurwerker/](https://horecagroningen.nl/gelegenheid/cafe-uurwerker/) — achtergrond; De Uurwerker; bronveld gecontroleerd: onbekend
+- [https://horecagroningen.nl/gelegenheid/de-opstal/](https://horecagroningen.nl/gelegenheid/de-opstal/) — achtergrond; De Opstal; bronveld gecontroleerd: onbekend
+- [https://horecagroningen.nl/gelegenheid/eetcafe-lambik/](https://horecagroningen.nl/gelegenheid/eetcafe-lambik/) — achtergrond; Eetcafé Lambik; bronveld gecontroleerd: onbekend
+- [https://horecagroningen.nl/gelegenheid/eetcafe-moeke-vaatstra/](https://horecagroningen.nl/gelegenheid/eetcafe-moeke-vaatstra/) — achtergrond; Eetcafé Moeke Vaatstra; bronveld gecontroleerd: onbekend
+- [https://horecagroningen.nl/gelegenheid/graansilo/](https://horecagroningen.nl/gelegenheid/graansilo/) — achtergrond; Graansilo Eten & Drinken; bronveld gecontroleerd: onbekend
+
+### horecahofsteenge.nl
+
+- [https://horecahofsteenge.nl/](https://horecahofsteenge.nl/) — openingstijden, sluitingstijden, website; Grandcafé Hofsteenge; bronveld gecontroleerd: 2026-12-02
+- [https://horecahofsteenge.nl/cafe-restaurant-hofsteenge-rolde/](https://horecahofsteenge.nl/cafe-restaurant-hofsteenge-rolde/) — achtergrond; Grandcafé Hofsteenge; bronveld gecontroleerd: onbekend
+- [https://horecahofsteenge.nl/contact/](https://horecahofsteenge.nl/contact/) — achtergrond; Grandcafé Hofsteenge; bronveld gecontroleerd: onbekend
 
 ### horecavest.nl
 
@@ -3612,6 +4459,13 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.hotelnobel.nl/](https://www.hotelnobel.nl/) — website; Café Nobel; bronveld gecontroleerd: 2026-11-01
 - [https://www.hotelnobel.nl/contact/](https://www.hotelnobel.nl/contact/) — achtergrond; Café Nobel; bronveld gecontroleerd: onbekend
 
+### hotelonderdelinden.nl
+
+- [https://hotelonderdelinden.nl/](https://hotelonderdelinden.nl/) — achtergrond, website; Gastrobar Onder de Linden; bronveld gecontroleerd: onbekend
+- [https://hotelonderdelinden.nl/gastrobar-roden/](https://hotelonderdelinden.nl/gastrobar-roden/) — sluitingstijden; Gastrobar Onder de Linden; bronveld gecontroleerd: onbekend
+- [https://hotelonderdelinden.nl/gastrobar-roden/borrelen/](https://hotelonderdelinden.nl/gastrobar-roden/borrelen/) — achtergrond; Gastrobar Onder de Linden; bronveld gecontroleerd: onbekend
+- [https://hotelonderdelinden.nl/gastrobar-roden/menukaart/](https://hotelonderdelinden.nl/gastrobar-roden/menukaart/) — openingstijden; Gastrobar Onder de Linden; bronveld gecontroleerd: 2026-11-20
+
 ### hotelsneek.nl
 
 - [https://www.hotelsneek.nl/](https://www.hotelsneek.nl/) — achtergrond; Birdy's Bar (Hotel Sneek); bronveld gecontroleerd: onbekend
@@ -3649,6 +4503,15 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.houtsje.nl/](https://www.houtsje.nl/) — achtergrond, sluitingstijden, website; Café It Houtsje; bronveld gecontroleerd: onbekend
 
+### huisdebeurs.nl
+
+- [https://www.huisdebeurs.nl/](https://www.huisdebeurs.nl/) — openingstijden, sluitingstijden, website; Huis de Beurs; bronveld gecontroleerd: 2026-11-22
+
+### hulsbeek.nl
+
+- [https://www.hulsbeek.nl/arrangementen/halfpensionarrangement/](https://www.hulsbeek.nl/arrangementen/halfpensionarrangement/) — achtergrond; Brasserie Bij Erve (Erve Hulsbeek); bronveld gecontroleerd: onbekend
+- [https://www.hulsbeek.nl/restaurant/](https://www.hulsbeek.nl/restaurant/) — achtergrond, sluitingstijden, website; Brasserie Bij Erve (Erve Hulsbeek); bronveld gecontroleerd: onbekend
+
 ### ietstedoen.nl
 
 - [https://ietstedoen.nl/en/event/4446/](https://ietstedoen.nl/en/event/4446/) — achtergrond; Rock Café Sneek; bronveld gecontroleerd: onbekend
@@ -3670,6 +4533,25 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://insolence-restaurant.nl/](https://insolence-restaurant.nl/) — website; Insolence; bronveld gecontroleerd: 2026-10-29
 - [https://insolence-restaurant.nl/contact/](https://insolence-restaurant.nl/contact/) — openingstijden, sluitingstijden; Insolence; bronveld gecontroleerd: 2026-10-29
+
+### intoarnhem.nl
+
+- [https://intoarnhem.nl/locatie/cafe-arnhem/](https://intoarnhem.nl/locatie/cafe-arnhem/) — achtergrond, openingstijden, sluitingstijden; Café Arnhem; bronveld gecontroleerd: 2026-11-23
+- [https://intoarnhem.nl/locatie/cafe-de-schoof/](https://intoarnhem.nl/locatie/cafe-de-schoof/) — achtergrond, openingstijden, sluitingstijden; Café de Schoof; bronveld gecontroleerd: 2026-11-23
+- [https://intoarnhem.nl/locatie/cafe-stout/](https://intoarnhem.nl/locatie/cafe-stout/) — achtergrond, openingstijden, sluitingstijden; Café Stout; bronveld gecontroleerd: 2026-11-23
+- [https://intoarnhem.nl/locatie/davo-proeflokaal/](https://intoarnhem.nl/locatie/davo-proeflokaal/) — achtergrond, openingstijden, sluitingstijden; DAVO Proeflokaal Arnhem; bronveld gecontroleerd: 2026-11-23
+- [https://intoarnhem.nl/locatie/favourite/](https://intoarnhem.nl/locatie/favourite/) — achtergrond, openingstijden, sluitingstijden; Bar Favourite; bronveld gecontroleerd: 2026-11-23
+- [https://intoarnhem.nl/locatie/shooters/](https://intoarnhem.nl/locatie/shooters/) — achtergrond, openingstijden, sluitingstijden; Shooters Arnhem; bronveld gecontroleerd: 2026-11-23
+
+### intonijmegen.com
+
+- [https://www.intonijmegen.com/locaties/1375128479/cafe-de-mug](https://www.intonijmegen.com/locaties/1375128479/cafe-de-mug) — openingstijden, sluitingstijden; Café De Mug; bronveld gecontroleerd: 2026-11-24
+- [https://www.intonijmegen.com/locaties/2776692657/cafe-samson](https://www.intonijmegen.com/locaties/2776692657/cafe-samson) — achtergrond, openingstijden, sluitingstijden; Café Samson; bronveld gecontroleerd: 2026-11-24
+- [https://www.intonijmegen.com/locaties/2821282535/cafe-de-fuik-1](https://www.intonijmegen.com/locaties/2821282535/cafe-de-fuik-1) — achtergrond; Café De Fuik; bronveld gecontroleerd: onbekend
+- [https://www.intonijmegen.com/locaties/3372194341/cafe-de-blonde-pater-1](https://www.intonijmegen.com/locaties/3372194341/cafe-de-blonde-pater-1) — achtergrond; Café de Blonde Pater; bronveld gecontroleerd: onbekend
+- [https://www.intonijmegen.com/locaties/3438359167/cafe-de-opera](https://www.intonijmegen.com/locaties/3438359167/cafe-de-opera) — achtergrond; Café de Opera; bronveld gecontroleerd: onbekend
+- [https://www.intonijmegen.com/locaties/392286047/cafe-maxim](https://www.intonijmegen.com/locaties/392286047/cafe-maxim) — openingstijden, sluitingstijden; Café Maxim; bronveld gecontroleerd: 2026-11-24
+- [https://www.intonijmegen.com/locaties/630363978/cafe-faber-1](https://www.intonijmegen.com/locaties/630363978/cafe-faber-1) — sluitingstijden; Café Faber; bronveld gecontroleerd: onbekend
 
 ### irishpubsneek.nl
 
@@ -3828,6 +4710,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://kbfood.nl/](https://kbfood.nl/) — website; KB Food & Drinks; bronveld gecontroleerd: onbekend
 - [https://kbfood.nl/kbfood/](https://kbfood.nl/kbfood/) — achtergrond, openingstijden, sluitingstijden; KB Food & Drinks; bronveld gecontroleerd: 2026-10-30
 
+### keernpunt.nl
+
+- [https://keernpunt.nl/](https://keernpunt.nl/) — sluitingstijden, website; ’t Keernpunt; bronveld gecontroleerd: onbekend
+
 ### keunstwurk.nl
 
 - [https://keunstwurk.nl/agenda/kunstbende-kick-off-the-first-try-out/](https://keunstwurk.nl/agenda/kunstbende-kick-off-the-first-try-out/) — achtergrond; The Drunken Dragon; bronveld gecontroleerd: onbekend
@@ -3882,6 +4768,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.kookatelierzuiderzee.nl/pop-up-restaurant-kookatelier-zuiderzee-in-de-hollandse-kus/](https://www.kookatelierzuiderzee.nl/pop-up-restaurant-kookatelier-zuiderzee-in-de-hollandse-kus/) — achtergrond; Café De Hollandse Kus; bronveld gecontroleerd: onbekend
 
+### kopjegenieten.nl
+
+- [https://www.kopjegenieten.nl/](https://www.kopjegenieten.nl/) — achtergrond, website; Kopje Genieten; bronveld gecontroleerd: onbekend
+- [https://www.kopjegenieten.nl/contact/](https://www.kopjegenieten.nl/contact/) — openingstijden, sluitingstijden; Kopje Genieten; bronveld gecontroleerd: 2026-11-29
+
 ### koudenburg.nl
 
 - [https://www.koudenburg.nl/parc-koudenburg/a-g-s-pub](https://www.koudenburg.nl/parc-koudenburg/a-g-s-pub) — openingstijden, sluitingstijden, website; A.G.'s Pub; bronveld gecontroleerd: 2026-11-01
@@ -3897,6 +4788,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://kroeg.aldeste.nl/](https://kroeg.aldeste.nl/) — achtergrond, website; Café It Alde Sté; bronveld gecontroleerd: 2026-10-31
 - [https://kroeg.aldeste.nl/contact/](https://kroeg.aldeste.nl/contact/) — achtergrond; Café It Alde Sté; bronveld gecontroleerd: onbekend
+
+### kroegvanklaas.nl
+
+- [https://www.kroegvanklaas.nl/](https://www.kroegvanklaas.nl/) — website; Kroeg van Klaas; bronveld gecontroleerd: onbekend
+- [https://www.kroegvanklaas.nl/contact.html](https://www.kroegvanklaas.nl/contact.html) — sluitingstijden; Kroeg van Klaas; bronveld gecontroleerd: onbekend
 
 ### krommeknilles.nl
 
@@ -3938,6 +4834,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.lantaarndokkum.nl/](https://www.lantaarndokkum.nl/) — website; Café De Lantaarn; bronveld gecontroleerd: 2026-10-31
 - [https://www.lantaarndokkum.nl/menukaart/](https://www.lantaarndokkum.nl/menukaart/) — achtergrond; Café De Lantaarn; bronveld gecontroleerd: onbekend
 - [https://www.lantaarndokkum.nl/openingstijden/](https://www.lantaarndokkum.nl/openingstijden/) — laatste_toegang, openingstijden, sluitingstijden; Café De Lantaarn; bronveld gecontroleerd: 2026-10-31
+
+### lazylemon.nl
+
+- [https://lazylemon.nl/](https://lazylemon.nl/) — openingstijden, sluitingstijden, website; Lazy Lemon; bronveld gecontroleerd: 2026-11-16
+- [https://lazylemon.nl/arrangementen/](https://lazylemon.nl/arrangementen/) — achtergrond; Lazy Lemon; bronveld gecontroleerd: onbekend
 
 ### lc.nl
 
@@ -3994,6 +4895,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.leeuwardenstudentcity.nl/hotspots/poolcafe-freezone](https://www.leeuwardenstudentcity.nl/hotspots/poolcafe-freezone) — achtergrond; Poolcafé Freezone; bronveld gecontroleerd: onbekend
 
+### leeuwtje-meppel.nl
+
+- [https://leeuwtje-meppel.nl/](https://leeuwtje-meppel.nl/) — openingstijden, sluitingstijden, website; Bistrobar 't Leeuwtje; bronveld gecontroleerd: 2026-11-23
+
 ### lefebvre.nl
 
 - [https://lefebvre.nl/](https://lefebvre.nl/) — website; Wijncafé Lefebvre; bronveld gecontroleerd: 2026-10-26
@@ -4018,10 +4923,21 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.lekkernijdokkum.nl/assets/img/uploads/files/drankenkaart-23.pdf](https://www.lekkernijdokkum.nl/assets/img/uploads/files/drankenkaart-23.pdf) — achtergrond; Lekkernij; bronveld gecontroleerd: onbekend
 - [https://www.lekkernijdokkum.nl/contact](https://www.lekkernijdokkum.nl/contact) — openingstijden, sluitingstijden; Lekkernij; bronveld gecontroleerd: 2026-10-31
 
+### lekkerzwols.nl
+
+- [https://lekkerzwols.nl/](https://lekkerzwols.nl/) — openingstijden, sluitingstijden, website; Lekker Zwols; bronveld gecontroleerd: onbekend
+- [https://lekkerzwols.nl/dranken/](https://lekkerzwols.nl/dranken/) — achtergrond; Lekker Zwols; bronveld gecontroleerd: onbekend
+- [https://lekkerzwols.nl/reserveren/](https://lekkerzwols.nl/reserveren/) — achtergrond; Lekker Zwols; bronveld gecontroleerd: onbekend
+
 ### lemmer-leeft.nl
 
 - [https://lemmer-leeft.nl/bedrijf/centrum](https://lemmer-leeft.nl/bedrijf/centrum) — achtergrond; Restaurant Centrum; bronveld gecontroleerd: onbekend
 - [https://lemmer-leeft.nl/en/eten-en-drinken](https://lemmer-leeft.nl/en/eten-en-drinken) — achtergrond; Bierstube Oude Sluis, The Launch 't Hoekje; bronveld gecontroleerd: onbekend
+
+### lemonade-raalte.nl
+
+- [https://lemonade-raalte.nl/](https://lemonade-raalte.nl/) — website; Lemonade Raalte; bronveld gecontroleerd: onbekend
+- [https://lemonade-raalte.nl/contact/](https://lemonade-raalte.nl/contact/) — achtergrond, openingstijden, sluitingstijden; Lemonade Raalte; bronveld gecontroleerd: onbekend
 
 ### lemsternijs.nl
 
@@ -4040,6 +4956,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.levels-harlingen.nl/](https://www.levels-harlingen.nl/) — achtergrond, openingstijden, sluitingstijden, website; Grand Café Levels; bronveld gecontroleerd: 2026-11-08
 
+### lils.nl
+
+- [https://www.lils.nl/](https://www.lils.nl/) — openingstijden, sluitingstijden, website; Lils huiskamercafé; bronveld gecontroleerd: 2026-11-22
+- [https://www.lils.nl/algemene-voorwaarden](https://www.lils.nl/algemene-voorwaarden) — achtergrond; Lils huiskamercafé; bronveld gecontroleerd: onbekend
+
 ### loetje.nl
 
 - [https://www.loetje.nl/locaties/leeuwarden/](https://www.loetje.nl/locaties/leeuwarden/) — openingstijden, seizoensrooster, sluitingstijden, website; Loetje Leeuwarden; bronveld gecontroleerd: 2026-11-02
@@ -4050,6 +4971,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://loft88.nl/](https://loft88.nl/) — website; Loft 88 Utrecht; bronveld gecontroleerd: 2026-10-26
 - [https://loft88.nl/vestigingen/](https://loft88.nl/vestigingen/) — openingstijden, sluitingstijden; Loft 88 Utrecht; bronveld gecontroleerd: 2026-10-26
+
+### lokaaldelfzijl.com
+
+- [https://www.lokaaldelfzijl.com/](https://www.lokaaldelfzijl.com/) — openingstijden, sluitingstijden, website; Grand Café Het Lokaal; bronveld gecontroleerd: onbekend
 
 ### lokaleregelgeving.overheid.nl
 
@@ -4065,6 +4990,12 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.loodshotel.nl/arrangement/enjoy-5-daagse-alles-inclusief-arrangement/](https://www.loodshotel.nl/arrangement/enjoy-5-daagse-alles-inclusief-arrangement/) — achtergrond; Loods Café; bronveld gecontroleerd: onbekend
 - [https://www.loodshotel.nl/loodscafe/](https://www.loodshotel.nl/loodscafe/) — website; Loods Café; bronveld gecontroleerd: 2026-11-02
 - [https://www.loodshotel.nl/nieuws/](https://www.loodshotel.nl/nieuws/) — achtergrond; Loods Café; bronveld gecontroleerd: onbekend
+
+### lubeck.nl
+
+- [https://www.lubeck.nl/](https://www.lubeck.nl/) — achtergrond, openingstijden, website; Grand Café Lübeck; bronveld gecontroleerd: onbekend
+- [https://www.lubeck.nl/menukaart/](https://www.lubeck.nl/menukaart/) — sluitingstijden; Grand Café Lübeck; bronveld gecontroleerd: onbekend
+- [https://www.lubeck.nl/reserveren/](https://www.lubeck.nl/reserveren/) — achtergrond; Grand Café Lübeck; bronveld gecontroleerd: onbekend
 
 ### luifelutrecht.nl
 
@@ -4165,10 +5096,29 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://menukaart.menu/restaurants/leeuwarden-1/cafe-mukkes](https://menukaart.menu/restaurants/leeuwarden-1/cafe-mukkes) — achtergrond; Alternative Rockcafé Mukkes; bronveld gecontroleerd: onbekend
 - [https://menukaart.menu/restaurants/leeuwarden-1/cafe-t-wap-2](https://menukaart.menu/restaurants/leeuwarden-1/cafe-t-wap-2) — achtergrond; Café 't WAP; bronveld gecontroleerd: onbekend
 - [https://menukaart.menu/restaurants/oldeberkoop-1/snackbar-t-west-3/menu](https://menukaart.menu/restaurants/oldeberkoop-1/snackbar-t-west-3/menu) — achtergrond; Restaurant 't Koepelbos; bronveld gecontroleerd: onbekend
+- [https://menukaart.menu/restaurants/veendam-1/grandcafe-van-beresteyn-veendam](https://menukaart.menu/restaurants/veendam-1/grandcafe-van-beresteyn-veendam) — achtergrond; Grand Café vanBeresteyn; bronveld gecontroleerd: onbekend
+
+### menunu.nl
+
+- [https://menunu.nl/groningen/de-kale-jonker](https://menunu.nl/groningen/de-kale-jonker) — achtergrond; Café De Kale Jonker; bronveld gecontroleerd: onbekend
+- [https://menunu.nl/groningen/kroeg-van-klaas](https://menunu.nl/groningen/kroeg-van-klaas) — achtergrond; Kroeg van Klaas; bronveld gecontroleerd: onbekend
 
 ### menuweb.menu
 
 - [https://menuweb.menu/restaurants/fryslan/cafe-de-brege-nij-beets](https://menuweb.menu/restaurants/fryslan/cafe-de-brege-nij-beets) — achtergrond; Café de Brêge; bronveld gecontroleerd: onbekend
+
+### mimik.nl
+
+- [https://www.mimik.nl/cache/mimik-jaarplan-2025.18641/mimik-jaarplan-2025.pdf](https://www.mimik.nl/cache/mimik-jaarplan-2025.18641/mimik-jaarplan-2025.pdf) — achtergrond; MIMIK Eten & Drinken; bronveld gecontroleerd: onbekend
+- [https://www.mimik.nl/cafe](https://www.mimik.nl/cafe) — sluitingstijden, website; MIMIK Eten & Drinken; bronveld gecontroleerd: onbekend
+- [https://www.mimik.nl/contact](https://www.mimik.nl/contact) — openingstijden; MIMIK Eten & Drinken; bronveld gecontroleerd: 2026-11-23
+- [https://www.mimik.nl/contact/bereikbaarheid](https://www.mimik.nl/contact/bereikbaarheid) — achtergrond; MIMIK Eten & Drinken; bronveld gecontroleerd: onbekend
+
+### mingelmous.cafe
+
+- [https://www.mingelmous.cafe/](https://www.mingelmous.cafe/) — website; Café ’t Mingelmous; bronveld gecontroleerd: onbekend
+- [https://www.mingelmous.cafe/cocktails-by-isaak](https://www.mingelmous.cafe/cocktails-by-isaak) — achtergrond; Café ’t Mingelmous; bronveld gecontroleerd: onbekend
+- [https://www.mingelmous.cafe/contact](https://www.mingelmous.cafe/contact) — openingstijden, sluitingstijden; Café ’t Mingelmous; bronveld gecontroleerd: 2026-11-28
 
 ### missethoreca.nl
 
@@ -4179,6 +5129,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.misterjacks.nl/](https://www.misterjacks.nl/) — website; Mister Jacks; bronveld gecontroleerd: onbekend
 
+### moekevaatstra.nl
+
+- [https://www.moekevaatstra.nl/](https://www.moekevaatstra.nl/) — sluitingstijden, website; Eetcafé Moeke Vaatstra; bronveld gecontroleerd: onbekend
+
 ### mooibarradeel.nl
 
 - [https://www.mooibarradeel.nl/gids2/dorpen-en-buurtschappen/tzummarum/61-het-wapen-van-barradeel](https://www.mooibarradeel.nl/gids2/dorpen-en-buurtschappen/tzummarum/61-het-wapen-van-barradeel) — achtergrond; Het Wapen van Barradeel; bronveld gecontroleerd: onbekend
@@ -4188,10 +5142,18 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://mooidrachten.nl/horeca.html](https://mooidrachten.nl/horeca.html) — achtergrond; Sahara Food & Vibes; bronveld gecontroleerd: onbekend
 
+### moortgat.nl
+
+- [https://www.moortgat.nl/](https://www.moortgat.nl/) — openingstijden, sluitingstijden, website; Café 't Moortgat; bronveld gecontroleerd: onbekend
+
 ### moos-utrecht.nl
 
 - [https://moos-utrecht.nl/](https://moos-utrecht.nl/) — website; MOOS Utrecht; bronveld gecontroleerd: onbekend
 - [https://moos-utrecht.nl/restaurant-amsterdamsestraatweg/](https://moos-utrecht.nl/restaurant-amsterdamsestraatweg/) — openingstijden, sluitingstijden; MOOS Utrecht; bronveld gecontroleerd: 2026-10-26
+
+### moriaankampen.nl
+
+- [https://www.moriaankampen.nl/contact/](https://www.moriaankampen.nl/contact/) — sluitingstijden, website; Café De Moriaan; bronveld gecontroleerd: onbekend
 
 ### morrowutrecht.nl
 
@@ -4244,6 +5206,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.nes-cafe-ameland.nl/](https://www.nes-cafe-ameland.nl/) — openingstijden, sluitingstijden, website; Nes Café; bronveld gecontroleerd: 2026-10-30
 
+### neudenieuws.beehiiv.com
+
+- [https://neudenieuws.beehiiv.com/p/dit-weekend-fietsen-langs-architectuur-en-naar-een-lunchconcert](https://neudenieuws.beehiiv.com/p/dit-weekend-fietsen-langs-architectuur-en-naar-een-lunchconcert) — achtergrond; De Prediker; bronveld gecontroleerd: onbekend
+
 ### neushoorn.nl
 
 - [https://www.neushoorn.nl/bunkerbar](https://www.neushoorn.nl/bunkerbar) — achtergrond; Neushoorn Café; bronveld gecontroleerd: onbekend
@@ -4257,9 +5223,26 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://neutje.nl/](https://neutje.nl/) — openingstijden, sluitingstijden, website; ’t Neutje; bronveld gecontroleerd: 2026-10-31
 
+### newcafeimage.nl
+
+- [https://www.newcafeimage.nl/](https://www.newcafeimage.nl/) — openingstijden, sluitingstijden, website; New Café Image; bronveld gecontroleerd: onbekend
+
+### nielz.nl
+
+- [https://nielz.nl/](https://nielz.nl/) — achtergrond, openingstijden, website; NielZ Café Restaurant; bronveld gecontroleerd: 2026-11-21
+
 ### nieuws030.nl
 
 - [https://www.nieuws030.nl/nieuws/le-journal-keert-terug-al-le-journal/](https://www.nieuws030.nl/nieuws/le-journal-keert-terug-al-le-journal/) — achtergrond; Le Journal; bronveld gecontroleerd: onbekend
+
+### nijmegen-nieuws.nl
+
+- [https://nijmegen-nieuws.nl/adressen/cafe-faber-van-broeckhuysenstraat/](https://nijmegen-nieuws.nl/adressen/cafe-faber-van-broeckhuysenstraat/) — achtergrond; Café Faber; bronveld gecontroleerd: onbekend
+
+### nikkisdalfsen.nl
+
+- [https://www.nikkisdalfsen.nl/](https://www.nikkisdalfsen.nl/) — achtergrond, openingstijden, sluitingstijden, website; Nikki’s Dalfsen; bronveld gecontroleerd: onbekend
+- [https://www.nikkisdalfsen.nl/arrangementen/](https://www.nikkisdalfsen.nl/arrangementen/) — achtergrond; Nikki’s Dalfsen; bronveld gecontroleerd: onbekend
 
 ### njoypoolcentrum.nl
 
@@ -4273,6 +5256,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://nl.linkedin.com/in/jeroen-dijk-28936b61](https://nl.linkedin.com/in/jeroen-dijk-28936b61) — achtergrond; Café Bar De Welp; bronveld gecontroleerd: onbekend
 - [https://nl.linkedin.com/in/richard-van-daele-0789131ab](https://nl.linkedin.com/in/richard-van-daele-0789131ab) — achtergrond; Grand Café Kreas; bronveld gecontroleerd: onbekend
 - [https://nl.linkedin.com/posts/jeska-van-der-wal-235b37313_tijd-voor-een-nieuw-hoofdstuk-met-trots-activity-7465326714013904897-od9w](https://nl.linkedin.com/posts/jeska-van-der-wal-235b37313_tijd-voor-een-nieuw-hoofdstuk-met-trots-activity-7465326714013904897-od9w) — achtergrond; Bistro BRÛLÉE; bronveld gecontroleerd: onbekend
+- [https://nl.linkedin.com/posts/lilian-zandberg-63472b1b_ondernemend-leeuwarden-kwam-langs-bij-lils-activity-7501535903551782914-_CNi](https://nl.linkedin.com/posts/lilian-zandberg-63472b1b_ondernemend-leeuwarden-kwam-langs-bij-lils-activity-7501535903551782914-_CNi) — achtergrond; Lils huiskamercafé; bronveld gecontroleerd: onbekend
 - [https://nl.linkedin.com/posts/michel-tjeerdema-26a439b9_nieuwe-uitdaging-vanaf-vandaag-1-10-2026-activity-7511375841617035265-nXmp](https://nl.linkedin.com/posts/michel-tjeerdema-26a439b9_nieuwe-uitdaging-vanaf-vandaag-1-10-2026-activity-7511375841617035265-nXmp) — achtergrond; Café Tarantella; bronveld gecontroleerd: onbekend
 - [https://nl.linkedin.com/posts/willem-perridon-8b31185b_na-mijn-hele-leven-voor-een-baas-te-hebben-activity-7330690880405655554-ZMEm](https://nl.linkedin.com/posts/willem-perridon-8b31185b_na-mijn-hele-leven-voor-een-baas-te-hebben-activity-7330690880405655554-ZMEm) — achtergrond; Café Perridon; bronveld gecontroleerd: onbekend
 
@@ -4282,6 +5266,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://nl.restaurantguru.com/Bruincafe-t-Anker-Bolsward](https://nl.restaurantguru.com/Bruincafe-t-Anker-Bolsward) — achtergrond, sluitingstijden; Bruincafé Het Anker; bronveld gecontroleerd: onbekend
 - [https://nl.restaurantguru.com/Cafe-Bar-De-Leeuwarden](https://nl.restaurantguru.com/Cafe-Bar-De-Leeuwarden) — achtergrond; Café Bar-Dé; bronveld gecontroleerd: onbekend
 - [https://nl.restaurantguru.com/Cafe-Blauwhuis-Leeuwarden-2](https://nl.restaurantguru.com/Cafe-Blauwhuis-Leeuwarden-2) — achtergrond; Café Blauwhuis; bronveld gecontroleerd: onbekend
+- [https://nl.restaurantguru.com/Cafe-Rickys-Uithuizen](https://nl.restaurantguru.com/Cafe-Rickys-Uithuizen) — achtergrond; Restaurant Café Ricky’s; bronveld gecontroleerd: onbekend
 - [https://nl.restaurantguru.com/Cafe-and-cafetaria-ODL-Luinjeberd](https://nl.restaurantguru.com/Cafe-and-cafetaria-ODL-Luinjeberd) — achtergrond; Cafetaria en Eetcafé O.D.L.; bronveld gecontroleerd: onbekend
 - [https://nl.restaurantguru.com/Cafe-de-Koning-Bolsward](https://nl.restaurantguru.com/Cafe-de-Koning-Bolsward) — achtergrond; Café De Drie Koningen; bronveld gecontroleerd: onbekend
 - [https://nl.restaurantguru.com/Cafe-en-snackbar-Burgerheide-Noardburgum](https://nl.restaurantguru.com/Cafe-en-snackbar-Burgerheide-Noardburgum) — achtergrond; Café en Snackbar Burgerheide; bronveld gecontroleerd: onbekend
@@ -4322,10 +5307,19 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://nuactueel.nl/noardeast-fryslan/uit-eten](https://nuactueel.nl/noardeast-fryslan/uit-eten) — achtergrond; Spoarke Blije; bronveld gecontroleerd: onbekend
 - [https://nuactueel.nl/utrecht/uit-eten](https://nuactueel.nl/utrecht/uit-eten) — achtergrond; Bar Pleur; bronveld gecontroleerd: onbekend
 
+### oalkroegie.nl
+
+- [https://oalkroegie.nl/](https://oalkroegie.nl/) — openingstijden, sluitingstijden, website; ’t Oal Kroegie; bronveld gecontroleerd: 2026-11-29
+- [https://oalkroegie.nl/menukaart-en-dranken/](https://oalkroegie.nl/menukaart-en-dranken/) — achtergrond; ’t Oal Kroegie; bronveld gecontroleerd: onbekend
+
 ### oantwettergrou.nl
 
 - [https://oantwettergrou.nl/](https://oantwettergrou.nl/) — website; Restaurant Oan 't Wetter; bronveld gecontroleerd: 2026-10-31
 - [https://oantwettergrou.nl/menukaart/](https://oantwettergrou.nl/menukaart/) — achtergrond, openingstijden, sluitingstijden; Restaurant Oan 't Wetter; bronveld gecontroleerd: 2026-10-31
+
+### oblomov-by-jk.nl
+
+- [https://oblomov-by-jk.nl/](https://oblomov-by-jk.nl/) — achtergrond, sluitingstijden, website; Borrelcafé Oblomov; bronveld gecontroleerd: onbekend
 
 ### oerrock.nl
 
@@ -4345,6 +5339,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.omgevingsalert.nl/meldingen/8616490-verleende-terrasvergunning-voor-grootcafe-de-treemter-aan-de-doorbraak-1-9001-al-grou-ter-2026-036027](https://www.omgevingsalert.nl/meldingen/8616490-verleende-terrasvergunning-voor-grootcafe-de-treemter-aan-de-doorbraak-1-9001-al-grou-ter-2026-036027) — achtergrond; Grootcafé Treemter; bronveld gecontroleerd: onbekend
 - [https://www.omgevingsalert.nl/meldingen/8673516-verleende-gewijzigde-alcoholwetvergunning-voor-the-drunken-dragon-aan-de-weerd-13-8911-hl-leeuwarden-hor-2026-037845](https://www.omgevingsalert.nl/meldingen/8673516-verleende-gewijzigde-alcoholwetvergunning-voor-the-drunken-dragon-aan-de-weerd-13-8911-hl-leeuwarden-hor-2026-037845) — achtergrond; The Drunken Dragon; bronveld gecontroleerd: onbekend
 - [https://www.omgevingsalert.nl/meldingen/8673557-verleende-terrasvergunning-voor-the-drunken-dragon-aan-de-weerd-13-8911-hl-leeuwarden-ter-2026-037844](https://www.omgevingsalert.nl/meldingen/8673557-verleende-terrasvergunning-voor-the-drunken-dragon-aan-de-weerd-13-8911-hl-leeuwarden-ter-2026-037844) — achtergrond; The Drunken Dragon; bronveld gecontroleerd: onbekend
+
+### onderdeeiken.nl
+
+- [https://onderdeeiken.nl/](https://onderdeeiken.nl/) — openingstijden, website; Onder de Eiken; bronveld gecontroleerd: 2026-11-29
 
 ### onderdepannen.eu
 
@@ -4381,6 +5379,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.ontdek-utrecht.nl/locatie/toque-toque](https://www.ontdek-utrecht.nl/locatie/toque-toque) — achtergrond; Toque Toque Foodcafé; bronveld gecontroleerd: onbekend
 - [https://www.ontdek-utrecht.nl/locatie/werkspoorcafe](https://www.ontdek-utrecht.nl/locatie/werkspoorcafe) — achtergrond, openingstijden, sluitingstijden; Werkspoorcafé; bronveld gecontroleerd: 2026-10-29
 - [https://www.ontdek-utrecht.nl/nieuws/nieuwe-hotspots/](https://www.ontdek-utrecht.nl/nieuws/nieuwe-hotspots/) — achtergrond; Brisa, Do Belo, En Public, Gastrobar Florijn, Morrow (+ 3 meer); bronveld gecontroleerd: onbekend
+
+### ontdekmeppel.nl
+
+- [https://ontdekmeppel.nl/ontdek-meppel/eten-drinken/cafes/bistrobar-t-leeuwtje/709/](https://ontdekmeppel.nl/ontdek-meppel/eten-drinken/cafes/bistrobar-t-leeuwtje/709/) — achtergrond; Bistrobar 't Leeuwtje; bronveld gecontroleerd: onbekend
 
 ### oostergoo.nl
 
@@ -4472,6 +5474,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.oudepierement.nl/](https://www.oudepierement.nl/) — openingstijden, sluitingstijden, website; Café ’t Oude Pierement; bronveld gecontroleerd: 2026-10-26
 
+### oudewacht.nl
+
+- [https://oudewacht.nl/](https://oudewacht.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café de Oude Wacht; bronveld gecontroleerd: 2026-11-23
+
 ### outofhome-shops.nl
 
 - [https://www.outofhome-shops.nl/barista-cafe-geopend-in-drachten](https://www.outofhome-shops.nl/barista-cafe-geopend-in-drachten) — achtergrond; Barista Cafe Drachten; bronveld gecontroleerd: onbekend
@@ -4492,6 +5498,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.overuwbuurt.nl/kennisgeving/appelwyk-11-8501-bm-joure-zijl-3-8501-az-joure-verleende-evenementenvergunning-inrichten-van-een-horecaplein-rond-de-tolhuisbrug-tijdens-de-jouster-merke-z-904342/8846180](https://www.overuwbuurt.nl/kennisgeving/appelwyk-11-8501-bm-joure-zijl-3-8501-az-joure-verleende-evenementenvergunning-inrichten-van-een-horecaplein-rond-de-tolhuisbrug-tijdens-de-jouster-merke-z-904342/8846180) — achtergrond; ROEST Urban Food Bar; bronveld gecontroleerd: onbekend
 - [https://www.overuwbuurt.nl/kennisgeving/gemeente-achtkarspelen-verleende-ontheffing-geluidshinder-bouwvak-bbq-cafe-de-klok-harkema-op-18-juli-2026-van-19-00-tot-01-00-uur/8769016](https://www.overuwbuurt.nl/kennisgeving/gemeente-achtkarspelen-verleende-ontheffing-geluidshinder-bouwvak-bbq-cafe-de-klok-harkema-op-18-juli-2026-van-19-00-tot-01-00-uur/8769016) — achtergrond; Café De Klok; bronveld gecontroleerd: onbekend
 - [https://www.overuwbuurt.nl/kennisgeving/melding-voor-een-incidentele-festiviteit-et-live-muziek-op-26-september-2026-bij-eetcafe-het-oude-boothuis-te-schiermonnikoog/8948268](https://www.overuwbuurt.nl/kennisgeving/melding-voor-een-incidentele-festiviteit-et-live-muziek-op-26-september-2026-bij-eetcafe-het-oude-boothuis-te-schiermonnikoog/8948268) — achtergrond; Het Oude Boothuis; bronveld gecontroleerd: onbekend
+- [https://www.overuwbuurt.nl/kennisgeving/verleende-alcoholwetvergunning-voor-lils-huiskamercafe-aan-de-kleine-kerkstraat-41-8911-dl-leeuwarden-hor-2026-036164/8832279](https://www.overuwbuurt.nl/kennisgeving/verleende-alcoholwetvergunning-voor-lils-huiskamercafe-aan-de-kleine-kerkstraat-41-8911-dl-leeuwarden-hor-2026-036164/8832279) — achtergrond; Lils huiskamercafé; bronveld gecontroleerd: onbekend
 - [https://www.overuwbuurt.nl/kennisgeving/verleende-gewijzigde-alcoholwetvergunning-voor-cafe-de-toeter-aan-de-kleine-hoogstraat-2-8911-he-leeuwarden-hor-2026-038994/8969365](https://www.overuwbuurt.nl/kennisgeving/verleende-gewijzigde-alcoholwetvergunning-voor-cafe-de-toeter-aan-de-kleine-hoogstraat-2-8911-he-leeuwarden-hor-2026-038994/8969365) — achtergrond; De Toeter; bronveld gecontroleerd: onbekend
 
 ### ovijlst.nl
@@ -4533,6 +5540,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://paloma-utrecht.nl/](https://paloma-utrecht.nl/) — openingstijden, sluitingstijden, website; Paloma; bronveld gecontroleerd: 2026-10-26
 
+### pand147.nl
+
+- [https://www.pand147.nl/](https://www.pand147.nl/) — achtergrond, openingstijden, sluitingstijden, website; Brasserie Pand 147; bronveld gecontroleerd: 2026-11-22
+
 ### pand1880.nl
 
 - [https://www.pand1880.nl/](https://www.pand1880.nl/) — website; Pand 1880; bronveld gecontroleerd: 2026-10-31
@@ -4560,6 +5571,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.paradisobar.nl/agenda/bildtstar/](https://www.paradisobar.nl/agenda/bildtstar/) — seizoensrooster; Paradiso Bar; bronveld gecontroleerd: 2026-11-01
 - [https://www.paradisobar.nl/contact/](https://www.paradisobar.nl/contact/) — achtergrond, openingstijden; Paradiso Bar; bronveld gecontroleerd: 2026-10-31
 
+### parkzicht.com
+
+- [https://www.parkzicht.com/](https://www.parkzicht.com/) — website; Brouwhotel Parkzicht; bronveld gecontroleerd: onbekend
+
 ### partyflock.nl
 
 - [https://partyflock.nl/city/2/locations](https://partyflock.nl/city/2/locations) — achtergrond; Bassment; bronveld gecontroleerd: onbekend
@@ -4569,6 +5584,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.paulkruger.frl/](https://www.paulkruger.frl/) — achtergrond; Paultje Café Restaurant; bronveld gecontroleerd: onbekend
 - [https://www.paulkruger.frl/contact](https://www.paulkruger.frl/contact) — achtergrond; Paultje Café Restaurant; bronveld gecontroleerd: onbekend
+
+### paviljoenflonk.nl
+
+- [https://www.paviljoenflonk.nl/](https://www.paviljoenflonk.nl/) — website; Paviljoen Flonk; bronveld gecontroleerd: onbekend
+- [https://www.paviljoenflonk.nl/contact/](https://www.paviljoenflonk.nl/contact/) — achtergrond, openingstijden, sluitingstijden; Paviljoen Flonk; bronveld gecontroleerd: 2026-11-29
 
 ### paviljoensalt.nl
 
@@ -4581,9 +5601,26 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://paviljoentmar.nl/](https://paviljoentmar.nl/) — sluitingstijden, website; Paviljoen 't Mar; bronveld gecontroleerd: 2026-10-31
 - [https://paviljoentmar.nl/contact/](https://paviljoentmar.nl/contact/) — achtergrond; Paviljoen 't Mar; bronveld gecontroleerd: onbekend
 
+### pekelahof.nl
+
+- [https://www.pekelahof.nl/](https://www.pekelahof.nl/) — website; Pekelahof; bronveld gecontroleerd: onbekend
+- [https://www.pekelahof.nl/contact-route/](https://www.pekelahof.nl/contact-route/) — achtergrond; Pekelahof; bronveld gecontroleerd: onbekend
+- [https://www.pekelahof.nl/de-feestzaal/](https://www.pekelahof.nl/de-feestzaal/) — achtergrond; Pekelahof; bronveld gecontroleerd: onbekend
+- [https://www.pekelahof.nl/openingstijden/](https://www.pekelahof.nl/openingstijden/) — openingstijden, sluitingstijden; Pekelahof; bronveld gecontroleerd: 2026-11-29
+
+### pelles.nl
+
+- [https://pelles.nl/](https://pelles.nl/) — website; Pelle’s Bier- & Eetcafé; bronveld gecontroleerd: onbekend
+- [https://pelles.nl/contact/](https://pelles.nl/contact/) — openingstijden, sluitingstijden; Pelle’s Bier- & Eetcafé; bronveld gecontroleerd: 2026-11-20
+
 ### persbureau-ameland.nl
 
 - [https://www.persbureau-ameland.nl/paviljoen-sjoerd-maakt-zich-klaar-voor-nieuw-seizoen](https://www.persbureau-ameland.nl/paviljoen-sjoerd-maakt-zich-klaar-voor-nieuw-seizoen) — achtergrond; Strandpaviljoen Sjoerd; bronveld gecontroleerd: onbekend
+
+### persee.nl
+
+- [https://www.persee.nl/](https://www.persee.nl/) — website; Café Persee; bronveld gecontroleerd: onbekend
+- [https://www.persee.nl/contact/](https://www.persee.nl/contact/) — openingstijden, sluitingstijden; Café Persee; bronveld gecontroleerd: 2026-11-22
 
 ### petrusenpaulusparochie.nl
 
@@ -4601,6 +5638,14 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://pieterpoot.nl/contact/](https://pieterpoot.nl/contact/) — achtergrond, sluitingstijden; Restaurant Pieter Poot; bronveld gecontroleerd: onbekend
 - [https://pieterpoot.nl/trouwen/](https://pieterpoot.nl/trouwen/) — achtergrond; Restaurant Pieter Poot; bronveld gecontroleerd: onbekend
 
+### piethuisman.nl
+
+- [https://www.piethuisman.nl/](https://www.piethuisman.nl/) — achtergrond, openingstijden, sluitingstijden, website; Café Piet Huisman; bronveld gecontroleerd: 2026-11-24
+
+### pintelier.nl
+
+- [https://pintelier.nl/](https://pintelier.nl/) — openingstijden, website; Belgisch Café De Pintelier; bronveld gecontroleerd: onbekend
+
 ### pizzeria-debranding.nl
 
 - [https://www.pizzeria-debranding.nl/](https://www.pizzeria-debranding.nl/) — website; Pizzeria De Branding; bronveld gecontroleerd: onbekend
@@ -4609,6 +5654,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### pizzeria-jubbega.nl
 
 - [https://www.pizzeria-jubbega.nl/](https://www.pizzeria-jubbega.nl/) — achtergrond; Kafee De Turf; bronveld gecontroleerd: onbekend
+
+### plein10.nl
+
+- [https://plein10.nl/](https://plein10.nl/) — openingstijden, sluitingstijden, website; Plein 10; bronveld gecontroleerd: onbekend
+- [https://plein10.nl/wp-content/uploads/2024/03/menu-drinks-maart-2024.pdf](https://plein10.nl/wp-content/uploads/2024/03/menu-drinks-maart-2024.pdf) — achtergrond; Plein 10; bronveld gecontroleerd: onbekend
 
 ### podiuminfo.nl
 
@@ -4619,6 +5669,22 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://politiek.app/gemeente/tytsjerksteradiel/bekendmaking/gmb-2026-428734/gemeente-tytsjerksteradiel-melding-livemuziek-op-21-november-2026-in-hurdegaryp/](https://politiek.app/gemeente/tytsjerksteradiel/bekendmaking/gmb-2026-428734/gemeente-tytsjerksteradiel-melding-livemuziek-op-21-november-2026-in-hurdegaryp/) — achtergrond; Café 't Trefpunt; bronveld gecontroleerd: onbekend
 - [https://politiek.app/gemeente/tytsjerksteradiel/bekendmaking/gmb-2026-466232/gemeente-tytsjerksteradiel-aanvraag-evenementenvergunning-oktoberfest-op-31-okto/](https://politiek.app/gemeente/tytsjerksteradiel/bekendmaking/gmb-2026-466232/gemeente-tytsjerksteradiel-aanvraag-evenementenvergunning-oktoberfest-op-31-okto/) — achtergrond; It Pypke; bronveld gecontroleerd: onbekend
 - [https://politiek.app/gemeente/tytsjerksteradiel/bekendmaking/gmb-2026-500630/gemeente-tytsjerksteradiel-melding-livemuziek-in-cafe-burgerheide-op-7-november/](https://politiek.app/gemeente/tytsjerksteradiel/bekendmaking/gmb-2026-500630/gemeente-tytsjerksteradiel-melding-livemuziek-in-cafe-burgerheide-op-7-november/) — achtergrond; Café en Snackbar Burgerheide; bronveld gecontroleerd: onbekend
+
+### pompstee.nl
+
+- [https://www.pompstee.nl/](https://www.pompstee.nl/) — website; De Pompstee; bronveld gecontroleerd: onbekend
+- [https://www.pompstee.nl/cafe-restaurant/](https://www.pompstee.nl/cafe-restaurant/) — achtergrond; De Pompstee; bronveld gecontroleerd: onbekend
+- [https://www.pompstee.nl/contact/](https://www.pompstee.nl/contact/) — openingstijden, sluitingstijden; De Pompstee; bronveld gecontroleerd: 2026-11-27
+
+### ponkje.nl
+
+- [https://www.ponkje.nl/](https://www.ponkje.nl/) — openingstijden, sluitingstijden, website; Kerkrestaurant ’t Ponkje; bronveld gecontroleerd: 2026-11-28
+- [https://www.ponkje.nl/wp-content/uploads/2026/04/Ponkje-Lunch-310326.pdf](https://www.ponkje.nl/wp-content/uploads/2026/04/Ponkje-Lunch-310326.pdf) — achtergrond; Kerkrestaurant ’t Ponkje; bronveld gecontroleerd: onbekend
+
+### ponybargieten.nl
+
+- [https://ponybargieten.nl/](https://ponybargieten.nl/) — openingstijden, sluitingstijden, website; Ponybar; bronveld gecontroleerd: 2026-12-02
+- [https://ponybargieten.nl/locations/ponybar/](https://ponybargieten.nl/locations/ponybar/) — achtergrond; Ponybar; bronveld gecontroleerd: onbekend
 
 ### poolcafe-tijdloos.nl
 
@@ -4653,6 +5719,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.post-plaza.nl/agenda](https://www.post-plaza.nl/agenda) — achtergrond; Grand Café Post-Plaza; bronveld gecontroleerd: onbekend
 - [https://www.post-plaza.nl/agenda/sounds-bites-hester-tadema](https://www.post-plaza.nl/agenda/sounds-bites-hester-tadema) — achtergrond; Grand Café Post-Plaza; bronveld gecontroleerd: onbekend
 - [https://www.post-plaza.nl/restaurant](https://www.post-plaza.nl/restaurant) — website; Grand Café Post-Plaza; bronveld gecontroleerd: 2026-10-30
+- [https://www.post-plaza.nl/restaurant/menukaart](https://www.post-plaza.nl/restaurant/menukaart) — achtergrond, openingstijden; Grand Café Post-Plaza; bronveld gecontroleerd: 2026-11-14
 - [https://www.post-plaza.nl/vergaderzalen/grand-cafe](https://www.post-plaza.nl/vergaderzalen/grand-cafe) — achtergrond; Grand Café Post-Plaza; bronveld gecontroleerd: onbekend
 
 ### postcode-adresboek.nl
@@ -4679,6 +5746,16 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://princenhof.nl/restaurant/](https://princenhof.nl/restaurant/) — achtergrond, openingstijden; Hotel-Restaurant Princenhof; bronveld gecontroleerd: onbekend
 - [https://princenhof.nl/wp-content/uploads/2025/11/Borrel-en-bakkie-2025-26-Winter-WEBVERSIE.pdf](https://princenhof.nl/wp-content/uploads/2025/11/Borrel-en-bakkie-2025-26-Winter-WEBVERSIE.pdf) — achtergrond; Hotel-Restaurant Princenhof; bronveld gecontroleerd: onbekend
 - [https://princenhof.nl/wp-content/uploads/2026/04/Borrel-en-bakkie-2026-zomer.pdf](https://princenhof.nl/wp-content/uploads/2026/04/Borrel-en-bakkie-2026-zomer.pdf) — achtergrond; Hotel-Restaurant Princenhof; bronveld gecontroleerd: onbekend
+
+### proeflokaalbelgie.nl
+
+- [https://proeflokaalbelgie.nl/](https://proeflokaalbelgie.nl/) — openingstijden, sluitingstijden, website; Proeflokaal België; bronveld gecontroleerd: 2026-12-01
+
+### proeflokaalmout.nl
+
+- [https://www.proeflokaalmout.nl/](https://www.proeflokaalmout.nl/) — website; Proeflokaal MOUT; bronveld gecontroleerd: onbekend
+- [https://www.proeflokaalmout.nl/about/](https://www.proeflokaalmout.nl/about/) — achtergrond, sluitingstijden; Proeflokaal MOUT; bronveld gecontroleerd: onbekend
+- [https://www.proeflokaalmout.nl/en/contact/](https://www.proeflokaalmout.nl/en/contact/) — achtergrond; Proeflokaal MOUT; bronveld gecontroleerd: onbekend
 
 ### proeflokaalwouters.nl
 
@@ -4725,6 +5802,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.raadscafeterschelling.nl/](https://www.raadscafeterschelling.nl/) — website; Raadscafé Terschelling; bronveld gecontroleerd: 2026-11-01
 - [https://www.raadscafeterschelling.nl/contact](https://www.raadscafeterschelling.nl/contact) — openingstijden, sluitingstijden; Raadscafé Terschelling; bronveld gecontroleerd: 2026-11-01
+
+### rabenhauptgroningen.nl
+
+- [https://rabenhauptgroningen.nl/](https://rabenhauptgroningen.nl/) — website; Rabenhaupt; bronveld gecontroleerd: onbekend
 
 ### raedhus.nl
 
@@ -4795,6 +5876,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://restaurantdefuke.nl/Menukaart/](https://restaurantdefuke.nl/Menukaart/) — achtergrond; Restaurant De Fûke; bronveld gecontroleerd: onbekend
 - [https://www.restaurantdefuke.nl/](https://www.restaurantdefuke.nl/) — openingstijden, sluitingstijden, website; Restaurant De Fûke; bronveld gecontroleerd: 2026-10-31
 
+### restaurantdehemel.nl
+
+- [https://restaurantdehemel.nl/en/opening-hours/](https://restaurantdehemel.nl/en/opening-hours/) — openingstijden, sluitingstijden, website; De Hemel; bronveld gecontroleerd: 2026-11-24
+
 ### restaurantdeklokkenstoel.nl
 
 - [https://restaurantdeklokkenstoel.nl/](https://restaurantdeklokkenstoel.nl/) — achtergrond, openingstijden, sluitingstijden, website; Restaurant De Klokkenstoel; bronveld gecontroleerd: 2026-11-01
@@ -4805,6 +5890,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.restaurantdenostalgie.nl/openingstijden/](https://www.restaurantdenostalgie.nl/openingstijden/) — openingstijden, sluitingstijden; Restaurant De Nostalgie; bronveld gecontroleerd: 2026-10-31
 - [https://www.restaurantdenostalgie.nl/restaurant/](https://www.restaurantdenostalgie.nl/restaurant/) — achtergrond; Restaurant De Nostalgie; bronveld gecontroleerd: onbekend
 
+### restaurantdeturfsteker.nl
+
+- [https://www.restaurantdeturfsteker.nl/](https://www.restaurantdeturfsteker.nl/) — website; Iers Restaurant & Pub De Turfsteker; bronveld gecontroleerd: onbekend
+- [https://www.restaurantdeturfsteker.nl/ierse-pub-westerbork](https://www.restaurantdeturfsteker.nl/ierse-pub-westerbork) — achtergrond; Iers Restaurant & Pub De Turfsteker; bronveld gecontroleerd: onbekend
+
 ### restaurantdewildeman.nl
 
 - [https://restaurantdewildeman.nl/](https://restaurantdewildeman.nl/) — openingstijden, website; Herberg De Wildeman; bronveld gecontroleerd: 2026-10-31
@@ -4813,6 +5903,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### restaurantgids.nl
 
 - [https://restaurantgids.nl/restaurant/de-grillerije-franeker](https://restaurantgids.nl/restaurant/de-grillerije-franeker) — achtergrond; De Grillerije; bronveld gecontroleerd: onbekend
+
+### restaurantgraansilo.nl
+
+- [https://restaurantgraansilo.nl/](https://restaurantgraansilo.nl/) — sluitingstijden, website; Graansilo Eten & Drinken; bronveld gecontroleerd: onbekend
 
 ### restaurantguru.com
 
@@ -4854,6 +5948,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://restaurantlauwersmeer.nl/](https://restaurantlauwersmeer.nl/) — website; Het Raadsel van de Wadden; bronveld gecontroleerd: 2026-10-31
 - [https://restaurantlauwersmeer.nl/contact/](https://restaurantlauwersmeer.nl/contact/) — openingstijden, sluitingstijden; Het Raadsel van de Wadden; bronveld gecontroleerd: 2026-10-31
 - [https://restaurantlauwersmeer.nl/evenementen/](https://restaurantlauwersmeer.nl/evenementen/) — achtergrond; Het Raadsel van de Wadden; bronveld gecontroleerd: onbekend
+
+### restaurantpuik.nl
+
+- [https://restaurantpuik.nl/](https://restaurantpuik.nl/) — openingstijden, sluitingstijden, website; Restaurant Puik; bronveld gecontroleerd: 2026-11-27
 
 ### restaurants.nl
 
@@ -4898,6 +5996,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### rockcafe-leeuwarden.nl
 
 - [https://www.rockcafe-leeuwarden.nl/](https://www.rockcafe-leeuwarden.nl/) — achtergrond, openingstijden, website; Elzibar; bronveld gecontroleerd: 2026-10-30
+
+### roden.nl
+
+- [https://roden.nl/foodcafe-burgers-en-zo/](https://roden.nl/foodcafe-burgers-en-zo/) — achtergrond, openingstijden, sluitingstijden; Foodcafé Burgers En Zo; bronveld gecontroleerd: 2026-11-27
 
 ### roestjoure.nl
 
@@ -4954,6 +6056,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.rustendejager.com/](https://www.rustendejager.com/) — openingstijden, sluitingstijden, website; De Rustende Jager; bronveld gecontroleerd: 2026-10-30
 - [https://www.rustendejager.com/menu/](https://www.rustendejager.com/menu/) — achtergrond; De Rustende Jager; bronveld gecontroleerd: onbekend
 
+### rustendejager.nl
+
+- [https://rustendejager.nl/](https://rustendejager.nl/) — openingstijden, sluitingstijden, website; De Rustende Jager; bronveld gecontroleerd: 2026-11-25
+
 ### scamele.nl
 
 - [https://www.scamele.nl/](https://www.scamele.nl/) — achtergrond, openingstijden, sluitingstijden, website; Scamele - Muziek & Sportcafé; bronveld gecontroleerd: 2026-11-01
@@ -4967,6 +6073,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.schiermonnikoog-horeca.nl/de-halte/](https://www.schiermonnikoog-horeca.nl/de-halte/) — website; De Halte; bronveld gecontroleerd: 2026-11-01
 - [https://www.schiermonnikoog-horeca.nl/halte-contact/](https://www.schiermonnikoog-horeca.nl/halte-contact/) — achtergrond; De Halte; bronveld gecontroleerd: onbekend
 - [https://www.schiermonnikoog-horeca.nl/openingstijden-de-halte/](https://www.schiermonnikoog-horeca.nl/openingstijden-de-halte/) — openingstijden, sluitingstijden; De Halte; bronveld gecontroleerd: 2026-11-01
+
+### schippershuus.nl
+
+- [https://schippershuus.nl/](https://schippershuus.nl/) — website; 't Schippershuus; bronveld gecontroleerd: onbekend
 
 ### schotsevier.nl
 
@@ -5134,6 +6244,26 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://stadscafe-artisante.nl/](https://stadscafe-artisante.nl/) — achtergrond, website; Stadscafé Artisante; bronveld gecontroleerd: onbekend
 - [https://stadscafe-artisante.nl/contact/](https://stadscafe-artisante.nl/contact/) — achtergrond, openingstijden; Stadscafé Artisante; bronveld gecontroleerd: 2026-11-02
 
+### stadscafebijzon.nl
+
+- [https://stadscafebijzon.nl/reserveren/](https://stadscafebijzon.nl/reserveren/) — achtergrond, openingstijden, sluitingstijden; Stadscafé Bij Zon; bronveld gecontroleerd: 2026-11-22
+
+### stadscafeblauw.nl
+
+- [https://stadscafeblauw.nl/](https://stadscafeblauw.nl/) — openingstijden, sluitingstijden, website; Stadscafé Blauw; bronveld gecontroleerd: 2026-11-23
+- [https://stadscafeblauw.nl/restaurant/drinken/](https://stadscafeblauw.nl/restaurant/drinken/) — achtergrond; Stadscafé Blauw; bronveld gecontroleerd: onbekend
+
+### stadscafededriepaardjes.com
+
+- [https://stadscafededriepaardjes.com/](https://stadscafededriepaardjes.com/) — website; Stadscafé De Drie Paardjes; bronveld gecontroleerd: 2026-11-22
+- [https://stadscafededriepaardjes.com/contact/](https://stadscafededriepaardjes.com/contact/) — openingstijden; Stadscafé De Drie Paardjes; bronveld gecontroleerd: 2026-11-22
+- [https://stadscafededriepaardjes.com/over-ons/](https://stadscafededriepaardjes.com/over-ons/) — achtergrond; Stadscafé De Drie Paardjes; bronveld gecontroleerd: onbekend
+
+### stadscafepronk.nl
+
+- [https://www.stadscafepronk.nl/](https://www.stadscafepronk.nl/) — website; Stadscafé Pronk; bronveld gecontroleerd: onbekend
+- [https://www.stadscafepronk.nl/contact/](https://www.stadscafepronk.nl/contact/) — achtergrond, openingstijden, sluitingstijden; Stadscafé Pronk; bronveld gecontroleerd: onbekend
+
 ### stadsherbergfraneker.nl
 
 - [https://www.stadsherbergfraneker.nl/](https://www.stadsherbergfraneker.nl/) — openingstijden, website; Hotel Restaurant De Stadsherberg; bronveld gecontroleerd: 2026-11-02
@@ -5144,6 +6274,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://stadsschouwburg-utrecht.nl/eten-drinken/zindering](https://stadsschouwburg-utrecht.nl/eten-drinken/zindering) — sluitingstijden, website; Zindering; bronveld gecontroleerd: 2026-10-25
 - [https://stadsschouwburg-utrecht.nl/nieuws/drankje-inclusief](https://stadsschouwburg-utrecht.nl/nieuws/drankje-inclusief) — sluitingstijden; Stadsschouwburg Utrecht; bronveld gecontroleerd: onbekend
+
+### stadtenschede.de
+
+- [https://www.stadtenschede.de/standorte/het-bolwerk](https://www.stadtenschede.de/standorte/het-bolwerk) — openingstijden, sluitingstijden; Café Het Bolwerk; bronveld gecontroleerd: 2026-11-23
 
 ### stage-entertainment.nl
 
@@ -5161,6 +6295,12 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.standaard.be/inspiratie/ongerepte-kust-voor-niet-zo-eenzame-fietsers/41302961.html](https://www.standaard.be/inspiratie/ongerepte-kust-voor-niet-zo-eenzame-fietsers/41302961.html) — achtergrond; De Groene Weide; bronveld gecontroleerd: onbekend
 
+### stanislausbrewskovitch.nl
+
+- [https://www.stanislausbrewskovitch.nl/brewpub/](https://www.stanislausbrewskovitch.nl/brewpub/) — openingstijden, sluitingstijden, website; Stanislaus Brewskovitch Brewpub; bronveld gecontroleerd: onbekend
+- [https://www.stanislausbrewskovitch.nl/reservation/](https://www.stanislausbrewskovitch.nl/reservation/) — achtergrond; Stanislaus Brewskovitch Brewpub; bronveld gecontroleerd: onbekend
+- [https://www.stanislausbrewskovitch.nl/vacatures/](https://www.stanislausbrewskovitch.nl/vacatures/) — achtergrond; Stanislaus Brewskovitch Brewpub; bronveld gecontroleerd: onbekend
+
 ### stathe.nl
 
 - [https://www.stathe.nl/](https://www.stathe.nl/) — website; Stathe; bronveld gecontroleerd: 2026-10-26
@@ -5172,6 +6312,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### stationsplein2.nl
 
 - [https://stationsplein2.nl/](https://stationsplein2.nl/) — achtergrond, website; Grand Café Stationsplein 2; bronveld gecontroleerd: 2026-10-30
+- [https://stationsplein2.nl/openingstijden/](https://stationsplein2.nl/openingstijden/) — openingstijden, sluitingstijden; Grand Café Stationsplein 2; bronveld gecontroleerd: 2026-11-27
+
+### stayingroningen.com
+
+- [https://stayingroningen.com/nl/locations/lambik](https://stayingroningen.com/nl/locations/lambik) — achtergrond; Eetcafé Lambik; bronveld gecontroleerd: onbekend
 
 ### steaksandribs.nl
 
@@ -5225,7 +6370,13 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 ### storm-terschelling.nl
 
-- [https://www.storm-terschelling.nl/](https://www.storm-terschelling.nl/) — achtergrond, openingstijden, sluitingstijden, website; Eetcafé Storm; bronveld gecontroleerd: 2026-10-30
+- [https://www.storm-terschelling.nl/](https://www.storm-terschelling.nl/) — achtergrond, website; Eetcafé Storm; bronveld gecontroleerd: 2026-10-30
+- [https://www.storm-terschelling.nl/openingstijden/](https://www.storm-terschelling.nl/openingstijden/) — openingstijden, sluitingstijden; Eetcafé Storm; bronveld gecontroleerd: 2026-11-17
+
+### straatfestivalzwolle.nl
+
+- [https://straatfestivalzwolle.nl/deelnemers/cafe-de-gezelligheid](https://straatfestivalzwolle.nl/deelnemers/cafe-de-gezelligheid) — achtergrond, sluitingstijden; Café De Gezelligheid; bronveld gecontroleerd: onbekend
+- [https://straatfestivalzwolle.nl/deelnemers/het-vliegende-paard](https://straatfestivalzwolle.nl/deelnemers/het-vliegende-paard) — achtergrond; Het Vliegende Paard; bronveld gecontroleerd: onbekend
 
 ### strandbar-thuishaven.nl
 
@@ -5287,6 +6438,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://suwald.nl/nieuws](https://suwald.nl/nieuws) — achtergrond; It Pypke; bronveld gecontroleerd: onbekend
 
+### swolschcafe.nl
+
+- [https://www.swolschcafe.nl/](https://www.swolschcafe.nl/) — website; 't Swolsch Café; bronveld gecontroleerd: onbekend
+
 ### t-diel.nl
 
 - [https://www.t-diel.nl/evenementenkalender](https://www.t-diel.nl/evenementenkalender) — achtergrond; It Pypke; bronveld gecontroleerd: onbekend
@@ -5302,6 +6457,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://tablova.nl/zaak/leeuwarden/de-lytse-pub-n3066854028](https://tablova.nl/zaak/leeuwarden/de-lytse-pub-n3066854028) — achtergrond; De Lytse Pub; bronveld gecontroleerd: onbekend
 - [https://tablova.nl/zaak/leeuwarden/nachtwacht-n2102872856](https://tablova.nl/zaak/leeuwarden/nachtwacht-n2102872856) — achtergrond; Café De Nachtwacht; bronveld gecontroleerd: onbekend
 - [https://tablova.nl/zaak/leeuwarden/scamele-n3066861214](https://tablova.nl/zaak/leeuwarden/scamele-n3066861214) — achtergrond; Scamele - Muziek & Sportcafé; bronveld gecontroleerd: onbekend
+- [https://tablova.nl/zaak/nijmegen/cafe-maxim-n2847308996](https://tablova.nl/zaak/nijmegen/cafe-maxim-n2847308996) — achtergrond; Café Maxim; bronveld gecontroleerd: onbekend
 - [https://tablova.nl/zaak/utrecht/bar-pleur-n14318483190](https://tablova.nl/zaak/utrecht/bar-pleur-n14318483190) — achtergrond; Bar Pleur; bronveld gecontroleerd: onbekend
 
 ### taf.frl
@@ -5392,6 +6548,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://thesunset.nl/](https://thesunset.nl/) — website; Beachclub The Sunset; bronveld gecontroleerd: 2026-11-01
 
+### thijs-co.nl
+
+- [https://thijs-co.nl/](https://thijs-co.nl/) — website; Thijs & Co; bronveld gecontroleerd: onbekend
+- [https://thijs-co.nl/contact/](https://thijs-co.nl/contact/) — achtergrond, openingstijden, sluitingstijden; Thijs & Co; bronveld gecontroleerd: onbekend
+
 ### thuisbezorgd.nl
 
 - [https://www.thuisbezorgd.nl/en/menu/enoteca-winebites](https://www.thuisbezorgd.nl/en/menu/enoteca-winebites) — achtergrond; Enoteca Wine & Bites; bronveld gecontroleerd: onbekend
@@ -5400,6 +6561,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.thusdrachten.nl/](https://www.thusdrachten.nl/) — achtergrond; Grand Café Kreas; bronveld gecontroleerd: onbekend
 - [https://www.thusdrachten.nl/grand-cafe-kreas/](https://www.thusdrachten.nl/grand-cafe-kreas/) — achtergrond; Grand Café Kreas; bronveld gecontroleerd: onbekend
+
+### tipsvoordrenthe.nl
+
+- [https://tipsvoordrenthe.nl/bedrijf/cafe-de-hare-majesteit/](https://tipsvoordrenthe.nl/bedrijf/cafe-de-hare-majesteit/) — achtergrond; Café de Hare Majesteit; bronveld gecontroleerd: onbekend
 
 ### tivolivredenburg.nl
 
@@ -5414,6 +6579,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### to-the-beach.com
 
 - [https://to-the-beach.com/beach-bar/netherlands/harlingen/t-zilt](https://to-the-beach.com/beach-bar/netherlands/harlingen/t-zilt) — achtergrond; Strandpaviljoen 't Zilt; bronveld gecontroleerd: onbekend
+
+### toegankelijkgroningen.nl
+
+- [https://www.toegankelijkgroningen.nl/locaties-overzicht/218684282/cafe-de-bres](https://www.toegankelijkgroningen.nl/locaties-overzicht/218684282/cafe-de-bres) — achtergrond; Café De Bres; bronveld gecontroleerd: onbekend
 
 ### tolhuisjoure.nl
 
@@ -5490,6 +6659,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.tripadvisor.nl/Restaurant_Review-g3348478-d24003413-Reviews-Grand_Cafe_WALD-Kollum_Friesland_Province.html](https://www.tripadvisor.nl/Restaurant_Review-g3348478-d24003413-Reviews-Grand_Cafe_WALD-Kollum_Friesland_Province.html) — openingstijden, sluitingstijden; Grand Café WALD; bronveld gecontroleerd: 2026-10-30
 - [https://www.tripadvisor.nl/Restaurant_Review-g3646687-d21327920-Reviews-Route_32_Diner-Grou_Friesland_Province.html](https://www.tripadvisor.nl/Restaurant_Review-g3646687-d21327920-Reviews-Route_32_Diner-Grou_Friesland_Province.html) — achtergrond; Route32 Diner; bronveld gecontroleerd: onbekend
 - [https://www.tripadvisor.nl/Restaurant_Review-g3675837-d10365556-Reviews-Boppe_de_Golle-Gaastmeer_Friesland_Province.html](https://www.tripadvisor.nl/Restaurant_Review-g3675837-d10365556-Reviews-Boppe_de_Golle-Gaastmeer_Friesland_Province.html) — achtergrond; Boppe de Golle; bronveld gecontroleerd: onbekend
+- [https://www.tripadvisor.nl/Restaurant_Review-g3981760-d15510286-Reviews-De_Opstal-Zuidhorn.html](https://www.tripadvisor.nl/Restaurant_Review-g3981760-d15510286-Reviews-De_Opstal-Zuidhorn.html) — achtergrond; De Opstal; bronveld gecontroleerd: onbekend
 - [https://www.tripadvisor.nl/Restaurant_Review-g4971655-d24109077-Reviews-Noflik_by_Zwigt_Bosma-Langweer_Friesland_Province.html](https://www.tripadvisor.nl/Restaurant_Review-g4971655-d24109077-Reviews-Noflik_by_Zwigt_Bosma-Langweer_Friesland_Province.html) — sluitingstijden; Noflik by Zwigt & Bosma; bronveld gecontroleerd: 2026-11-01
 - [https://www.tripadvisor.nl/Restaurant_Review-g4971655-d4932571-Reviews-Brasserie_AnderS-Langweer_Friesland_Province.html](https://www.tripadvisor.nl/Restaurant_Review-g4971655-d4932571-Reviews-Brasserie_AnderS-Langweer_Friesland_Province.html) — achtergrond; Brasserie AnderS; bronveld gecontroleerd: onbekend
 - [https://www.tripadvisor.nl/Restaurant_Review-g612459-d23987437-Reviews-Grandcafe_De_Reus-Harlingen_Friesland_Province.html](https://www.tripadvisor.nl/Restaurant_Review-g612459-d23987437-Reviews-Grandcafe_De_Reus-Harlingen_Friesland_Province.html) — achtergrond; Grandcafé De Reus; bronveld gecontroleerd: onbekend
@@ -5547,10 +6717,13 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.uitagenda.nl/dokkum](https://www.uitagenda.nl/dokkum) — terugkerende_vindplaats; algemene bron; bronveld gecontroleerd: onbekend
 - [https://www.uitagenda.nl/drachten](https://www.uitagenda.nl/drachten) — terugkerende_vindplaats; algemene bron; bronveld gecontroleerd: onbekend
 - [https://www.uitagenda.nl/index.php/utrecht](https://www.uitagenda.nl/index.php/utrecht) — achtergrond, terugkerende_vindplaats; Achter de Koekoek, ACU, Averechts, Back & Fourth, Bar & Bistro Op Zuid (+ 69 meer); bronveld gecontroleerd: onbekend
+- [https://www.uitagenda.nl/locaties/bar-de-kelder-oldenzaal](https://www.uitagenda.nl/locaties/bar-de-kelder-oldenzaal) — achtergrond; Bar de Kelder; bronveld gecontroleerd: onbekend
 - [https://www.uitagenda.nl/locaties/cafe-bar-de-welp](https://www.uitagenda.nl/locaties/cafe-bar-de-welp) — achtergrond; Café Bar De Welp; bronveld gecontroleerd: onbekend
 - [https://www.uitagenda.nl/locaties/cafe-bij-de-buuf](https://www.uitagenda.nl/locaties/cafe-bij-de-buuf) — achtergrond; Eetcafé bij de Buuf; bronveld gecontroleerd: onbekend
+- [https://www.uitagenda.nl/locaties/cafe-de-bestemming](https://www.uitagenda.nl/locaties/cafe-de-bestemming) — achtergrond; Café De Bestemming; bronveld gecontroleerd: onbekend
 - [https://www.uitagenda.nl/locaties/cafe-de-bierhalle](https://www.uitagenda.nl/locaties/cafe-de-bierhalle) — achtergrond; Café De Bierhalle; bronveld gecontroleerd: onbekend
 - [https://www.uitagenda.nl/locaties/cafe-de-brege](https://www.uitagenda.nl/locaties/cafe-de-brege) — achtergrond; Café de Brêge; bronveld gecontroleerd: onbekend
+- [https://www.uitagenda.nl/locaties/cafe-de-herberg](https://www.uitagenda.nl/locaties/cafe-de-herberg) — achtergrond; Café De Herberg; bronveld gecontroleerd: onbekend
 - [https://www.uitagenda.nl/locaties/cafe-de-huyskamer](https://www.uitagenda.nl/locaties/cafe-de-huyskamer) — achtergrond; Café De Huyskamer; bronveld gecontroleerd: onbekend
 - [https://www.uitagenda.nl/locaties/cafe-de-knyp-de-knipe](https://www.uitagenda.nl/locaties/cafe-de-knyp-de-knipe) — achtergrond; Café de Knyp; bronveld gecontroleerd: onbekend
 - [https://www.uitagenda.nl/locaties/cafe-de-lits](https://www.uitagenda.nl/locaties/cafe-de-lits) — achtergrond, sluitingstijden; Café De Lits; bronveld gecontroleerd: onbekend
@@ -5566,6 +6739,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.uitagenda.nl/locaties/grand-cafe-stationsplein-2](https://www.uitagenda.nl/locaties/grand-cafe-stationsplein-2) — achtergrond; Grand Café Stationsplein 2; bronveld gecontroleerd: onbekend
 - [https://www.uitagenda.nl/locaties/grootcafe-treemter](https://www.uitagenda.nl/locaties/grootcafe-treemter) — achtergrond; Grootcafé Treemter; bronveld gecontroleerd: onbekend
 - [https://www.uitagenda.nl/locaties/it-kroechje](https://www.uitagenda.nl/locaties/it-kroechje) — achtergrond; Eetcafé 't Hoekje; bronveld gecontroleerd: onbekend
+- [https://www.uitagenda.nl/locaties/ponybar-gieten](https://www.uitagenda.nl/locaties/ponybar-gieten) — achtergrond; Ponybar; bronveld gecontroleerd: onbekend
 
 ### uitbalk.com
 
@@ -5586,7 +6760,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://uitgaanskaart.nl/cafe/heerenveen](https://uitgaanskaart.nl/cafe/heerenveen) — achtergrond; 't Kannet, Café Bak, Café Bleeker, Café De Blauwe Kater, Café De Skoffel (+ 6 meer); bronveld gecontroleerd: onbekend
 - [https://uitgaanskaart.nl/cafe/hollum](https://uitgaanskaart.nl/cafe/hollum) — achtergrond; Café Bok, De Welvaart, Herberg De Zwaan; bronveld gecontroleerd: onbekend
 - [https://uitgaanskaart.nl/cafe/joure](https://uitgaanskaart.nl/cafe/joure) — achtergrond; Café 't Hert, Café 't Syl, Grand Café De Jongens van Joure, Grand Café De Oranjerie, Stoker Koffiebar; bronveld gecontroleerd: onbekend
-- [https://uitgaanskaart.nl/cafe/leeuwarden](https://uitgaanskaart.nl/cafe/leeuwarden) — achtergrond; Bar Sybs, Café De Ouwe Stoep, Café de Pastorie, Café De Rus, Café De Spoek (+ 20 meer); bronveld gecontroleerd: onbekend
+- [https://uitgaanskaart.nl/cafe/leeuwarden](https://uitgaanskaart.nl/cafe/leeuwarden) — achtergrond; Bar Sybs, Café De Ouwe Stoep, Café de Pastorie, Café De Rus, Café De Spoek (+ 19 meer); bronveld gecontroleerd: onbekend
 - [https://uitgaanskaart.nl/cafe/lemmer](https://uitgaanskaart.nl/cafe/lemmer) — achtergrond; Bar Café Populair, Café De Laatste Stuiver, Café Le Duc, De Held van 63, Eetcafé De Eerste Aanleg (+ 3 meer); bronveld gecontroleerd: onbekend
 - [https://uitgaanskaart.nl/cafe/nes](https://uitgaanskaart.nl/cafe/nes) — achtergrond; Grand Café Brood Ameland, Nes Café; bronveld gecontroleerd: onbekend
 - [https://uitgaanskaart.nl/cafe/schiermonnikoog](https://uitgaanskaart.nl/cafe/schiermonnikoog) — achtergrond; Het Oude Boothuis, Tox Bar; bronveld gecontroleerd: onbekend
@@ -5604,6 +6778,15 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### uitheerenveen.com
 
 - [https://uitheerenveen.com/uitgaan/](https://uitheerenveen.com/uitgaan/) — terugkerende_vindplaats; algemene bron; bronveld gecontroleerd: onbekend
+
+### uitinenschede.nl
+
+- [https://www.uitinenschede.nl/locaties/de-beiaard](https://www.uitinenschede.nl/locaties/de-beiaard) — achtergrond, openingstijden, sluitingstijden; De Beiaard; bronveld gecontroleerd: onbekend
+
+### uitinoldenzaal.nl
+
+- [https://www.uitinoldenzaal.nl/plan-je-bezoek/eten-drinken/cafes-bars/3453-bar-de-kelder/](https://www.uitinoldenzaal.nl/plan-je-bezoek/eten-drinken/cafes-bars/3453-bar-de-kelder/) — openingstijden, sluitingstijden, website; Bar de Kelder; bronveld gecontroleerd: onbekend
+- [https://www.uitinoldenzaal.nl/plan-je-bezoek/eten-drinken/cafes-bars/7475-cafe-de-bestemming/](https://www.uitinoldenzaal.nl/plan-je-bezoek/eten-drinken/cafes-bars/7475-cafe-de-bestemming/) — sluitingstijden; Café De Bestemming; bronveld gecontroleerd: onbekend
 
 ### uitleeuwarden.com
 
@@ -5634,6 +6817,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://untappd.com/b/koningshert-kreas-e-tripel/7635263](https://untappd.com/b/koningshert-kreas-e-tripel/7635263) — achtergrond; Grand Café Kreas; bronveld gecontroleerd: onbekend
 - [https://untappd.com/v/b-and-b-rijsterbosch/5119159/activity](https://untappd.com/v/b-and-b-rijsterbosch/5119159/activity) — achtergrond; Brasserie Rijsterbosch; bronveld gecontroleerd: onbekend
 - [https://untappd.com/v/b-and-b-rijsterbosch/5119159/event/955367/attending](https://untappd.com/v/b-and-b-rijsterbosch/5119159/event/955367/attending) — achtergrond; Brasserie Rijsterbosch; bronveld gecontroleerd: onbekend
+- [https://untappd.com/v/bier-en-eetcafe-t-pleintje/162974](https://untappd.com/v/bier-en-eetcafe-t-pleintje/162974) — achtergrond; Bier- en Eetcafé 't Pleintje; bronveld gecontroleerd: onbekend
 - [https://untappd.com/v/fire-cafe/614452/beers](https://untappd.com/v/fire-cafe/614452/beers) — achtergrond; Fire Café-Restaurant; bronveld gecontroleerd: onbekend
 - [https://untappd.com/v/route-32-diner/13737319](https://untappd.com/v/route-32-diner/13737319) — achtergrond; Route32 Diner; bronveld gecontroleerd: onbekend
 - [https://untappd.com/v/tigh-barra/1971504](https://untappd.com/v/tigh-barra/1971504) — achtergrond; Tigh Barra; bronveld gecontroleerd: onbekend
@@ -5661,6 +6845,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### uu.nl
 
 - [https://www.uu.nl/organisatie/praktische-zaken/facilitair/catering](https://www.uu.nl/organisatie/praktische-zaken/facilitair/catering) — openingstijden, sluitingstijden, terugkerende_vindplaats; Sportcafé Olympos; bronveld gecontroleerd: 2026-10-26
+
+### uurwerker.nl
+
+- [https://uurwerker.nl/](https://uurwerker.nl/) — website; De Uurwerker; bronveld gecontroleerd: onbekend
+- [https://uurwerker.nl/uurwerker.html](https://uurwerker.nl/uurwerker.html) — achtergrond; De Uurwerker; bronveld gecontroleerd: onbekend
 
 ### van-heeckeren.nl
 
@@ -5725,6 +6914,46 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.visitgorredijk.nl/horeca-in-gorredijk](https://www.visitgorredijk.nl/horeca-in-gorredijk) — achtergrond; Café De Peer; bronveld gecontroleerd: onbekend
 
+### visitgroningen.nl
+
+- [https://www.visitgroningen.nl/en/locations/1434308633/moeke-vaatstra](https://www.visitgroningen.nl/en/locations/1434308633/moeke-vaatstra) — achtergrond; Eetcafé Moeke Vaatstra; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/en/locations/16083495/dinercafe-soestdijk](https://www.visitgroningen.nl/en/locations/16083495/dinercafe-soestdijk) — achtergrond, openingstijden, sluitingstijden; Dinercafé Soestdijk; bronveld gecontroleerd: 2026-11-20
+- [https://www.visitgroningen.nl/en/locations/3613596683/grandcafe-de-rechtbank](https://www.visitgroningen.nl/en/locations/3613596683/grandcafe-de-rechtbank) — achtergrond, sluitingstijden; Grand Café De Rechtbank; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/blogs/10-x-bruine-kroegen](https://www.visitgroningen.nl/nl/blogs/10-x-bruine-kroegen) — achtergrond, openingstijden, sluitingstijden; Café De Kale Jonker; bronveld gecontroleerd: 2026-11-22
+- [https://www.visitgroningen.nl/nl/blogs/terrassen-uit-de-buurt](https://www.visitgroningen.nl/nl/blogs/terrassen-uit-de-buurt) — achtergrond; Kroeg van Klaas; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/doen/eten-en-drinken/restaurants-en-cafes-in-groningen/175210561/belgisch-cafe-de-pintelier](https://www.visitgroningen.nl/nl/doen/eten-en-drinken/restaurants-en-cafes-in-groningen/175210561/belgisch-cafe-de-pintelier) — achtergrond; Belgisch Café De Pintelier; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/1091917070/eetcafe-lambik](https://www.visitgroningen.nl/nl/locaties/1091917070/eetcafe-lambik) — achtergrond; Eetcafé Lambik; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/1135663375/news-cafe](https://www.visitgroningen.nl/nl/locaties/1135663375/news-cafe) — achtergrond, openingstijden, sluitingstijden, website; News Café; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/127446590/de-uurwerker](https://www.visitgroningen.nl/nl/locaties/127446590/de-uurwerker) — achtergrond, openingstijden, sluitingstijden; De Uurwerker; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/1486613990/cafe-bij-hammingh](https://www.visitgroningen.nl/nl/locaties/1486613990/cafe-bij-hammingh) — achtergrond; Café Bij Hammingh; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/175210561/belgisch-cafe-de-pintelier](https://www.visitgroningen.nl/nl/locaties/175210561/belgisch-cafe-de-pintelier) — sluitingstijden; Belgisch Café De Pintelier; bronveld gecontroleerd: 2026-11-22
+- [https://www.visitgroningen.nl/nl/locaties/2237916401/huis-de-beurs](https://www.visitgroningen.nl/nl/locaties/2237916401/huis-de-beurs) — achtergrond; Huis de Beurs; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/2349164931/grand-cafe-mr-bakels](https://www.visitgroningen.nl/nl/locaties/2349164931/grand-cafe-mr-bakels) — achtergrond, openingstijden, sluitingstijden; Grand Café Mr. Bakels; bronveld gecontroleerd: 2026-11-20
+- [https://www.visitgroningen.nl/nl/locaties/2456309255/bodega-y-tapas-winschoten](https://www.visitgroningen.nl/nl/locaties/2456309255/bodega-y-tapas-winschoten) — achtergrond, openingstijden, sluitingstijden, website; Bodega y Tapas Winschoten; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/2550355976/buckshot-cafe](https://www.visitgroningen.nl/nl/locaties/2550355976/buckshot-cafe) — achtergrond, sluitingstijden; Buckshot Café; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/2666664928/cilinder](https://www.visitgroningen.nl/nl/locaties/2666664928/cilinder) — achtergrond, sluitingstijden; Cilinder; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/2812239315/wolvie-s-place](https://www.visitgroningen.nl/nl/locaties/2812239315/wolvie-s-place) — achtergrond, openingstijden, sluitingstijden, website; Wolvie’s Place; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/2819623553/struis](https://www.visitgroningen.nl/nl/locaties/2819623553/struis) — achtergrond, openingstijden, sluitingstijden, website; Struis; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/2864553146/cafe-eureka](https://www.visitgroningen.nl/nl/locaties/2864553146/cafe-eureka) — achtergrond, openingstijden; Café Eureka; bronveld gecontroleerd: 2026-11-20
+- [https://www.visitgroningen.nl/nl/locaties/2982487697/herberg-de-gouden-karper](https://www.visitgroningen.nl/nl/locaties/2982487697/herberg-de-gouden-karper) — achtergrond; Herberg de Gouden Karper; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/3034129829/koffiehuys-de-smederij](https://www.visitgroningen.nl/nl/locaties/3034129829/koffiehuys-de-smederij) — openingstijden, sluitingstijden, website; Koffiehuys De Smederij; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/3055301928/graansilo](https://www.visitgroningen.nl/nl/locaties/3055301928/graansilo) — achtergrond; Graansilo Eten & Drinken; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/3056732415/taveerne-rabenhaupt](https://www.visitgroningen.nl/nl/locaties/3056732415/taveerne-rabenhaupt) — achtergrond, openingstijden, sluitingstijden; Rabenhaupt; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/316811464/cafe-lily](https://www.visitgroningen.nl/nl/locaties/316811464/cafe-lily) — achtergrond, openingstijden, sluitingstijden; Café Lily; bronveld gecontroleerd: 2026-11-20
+- [https://www.visitgroningen.nl/nl/locaties/323802447/stadscafe-pronk](https://www.visitgroningen.nl/nl/locaties/323802447/stadscafe-pronk) — achtergrond; Stadscafé Pronk; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/3294237963/restaurant-grand-cafe-het-lokaal](https://www.visitgroningen.nl/nl/locaties/3294237963/restaurant-grand-cafe-het-lokaal) — achtergrond; Grand Café Het Lokaal; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/3308380389/brouwhotel-parkzicht](https://www.visitgroningen.nl/nl/locaties/3308380389/brouwhotel-parkzicht) — achtergrond; Brouwhotel Parkzicht; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/3768310890/grand-cafe-vanberesteyn](https://www.visitgroningen.nl/nl/locaties/3768310890/grand-cafe-vanberesteyn) — achtergrond; Grand Café vanBeresteyn; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/4182700154/cafe-salud](https://www.visitgroningen.nl/nl/locaties/4182700154/cafe-salud) — achtergrond; Café Salud; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/4226886150/eetbar-luke](https://www.visitgroningen.nl/nl/locaties/4226886150/eetbar-luke) — achtergrond, openingstijden, sluitingstijden; Eetbar Luke; bronveld gecontroleerd: 2026-11-20
+- [https://www.visitgroningen.nl/nl/locaties/450393950/cafe-bistro-kult](https://www.visitgroningen.nl/nl/locaties/450393950/cafe-bistro-kult) — achtergrond; Café bistro Kult; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/locaties/636230051/eetcafe-t-oal-kroegie](https://www.visitgroningen.nl/nl/locaties/636230051/eetcafe-t-oal-kroegie) — achtergrond; ’t Oal Kroegie; bronveld gecontroleerd: onbekend
+- [https://www.visitgroningen.nl/nl/plekken/westerwolde/groepsuitjes](https://www.visitgroningen.nl/nl/plekken/westerwolde/groepsuitjes) — achtergrond; De Rode Loper; bronveld gecontroleerd: onbekend
+
+### visitkampen.nl
+
+- [https://visitkampen.nl/locaties/cafe-eigenwijs](https://visitkampen.nl/locaties/cafe-eigenwijs) — sluitingstijden, website; Café Eigenwijs; bronveld gecontroleerd: onbekend
+
 ### visitlangweer.wordpress.com
 
 - [https://visitlangweer.wordpress.com/cafes/](https://visitlangweer.wordpress.com/cafes/) — achtergrond; Eetcafé De Drie Zwaantjes; bronveld gecontroleerd: onbekend
@@ -5740,6 +6969,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://visitleeuwarden.com/locaties/143017345/post-plaza-grand-cafe](https://visitleeuwarden.com/locaties/143017345/post-plaza-grand-cafe) — achtergrond; Grand Café Post-Plaza; bronveld gecontroleerd: onbekend
 - [https://visitleeuwarden.com/locaties/1489954868/www-cafescooters-com](https://visitleeuwarden.com/locaties/1489954868/www-cafescooters-com) — achtergrond; Muziekcafé Scooter's; bronveld gecontroleerd: onbekend
 - [https://visitleeuwarden.com/locaties/2152107581/vino-verder](https://visitleeuwarden.com/locaties/2152107581/vino-verder) — achtergrond; Vino & Verder; bronveld gecontroleerd: onbekend
+- [https://visitleeuwarden.com/locaties/2235720491/brouwerij-gudzekop](https://visitleeuwarden.com/locaties/2235720491/brouwerij-gudzekop) — achtergrond; Gudzekop Proeflokaal Blokhuispoort; bronveld gecontroleerd: onbekend
 - [https://visitleeuwarden.com/locaties/2337185225/grand-cafe-wouters](https://visitleeuwarden.com/locaties/2337185225/grand-cafe-wouters) — achtergrond; Proeflokaal Wouters; bronveld gecontroleerd: onbekend
 - [https://visitleeuwarden.com/locaties/2614250416/cafe-de-pastorie](https://visitleeuwarden.com/locaties/2614250416/cafe-de-pastorie) — achtergrond; Café de Pastorie; bronveld gecontroleerd: onbekend
 - [https://visitleeuwarden.com/locaties/2626283791/dax-gastrobar](https://visitleeuwarden.com/locaties/2626283791/dax-gastrobar) — achtergrond; Dax Gastrobar; bronveld gecontroleerd: onbekend
@@ -5767,7 +6997,12 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.visitleeuwarden.com/locaties/3504707878/boel](https://www.visitleeuwarden.com/locaties/3504707878/boel) — achtergrond; BOEL Leeuwarden; bronveld gecontroleerd: onbekend
 - [https://www.visitleeuwarden.com/locaties/3541994683/toon-luisterbar](https://www.visitleeuwarden.com/locaties/3541994683/toon-luisterbar) — achtergrond; TOON Luisterbar; bronveld gecontroleerd: onbekend
 - [https://www.visitleeuwarden.com/locaties/3575594477/dr-watson](https://www.visitleeuwarden.com/locaties/3575594477/dr-watson) — achtergrond; Cocktailbar Dr. Watson; bronveld gecontroleerd: onbekend
+- [https://www.visitleeuwarden.com/locaties/743521415/lazy-lemon](https://www.visitleeuwarden.com/locaties/743521415/lazy-lemon) — achtergrond; Lazy Lemon; bronveld gecontroleerd: onbekend
 - [https://www.visitleeuwarden.com/nl/locaties/1396692218/stek-leeuwarden](https://www.visitleeuwarden.com/nl/locaties/1396692218/stek-leeuwarden) — achtergrond; STEK Leeuwarden; bronveld gecontroleerd: onbekend
+
+### visitnijmegen.com
+
+- [https://www.visitnijmegen.com/locaties/4160421158/de-hemel-de-kracht-van-ambacht](https://www.visitnijmegen.com/locaties/4160421158/de-hemel-de-kracht-van-ambacht) — achtergrond; De Hemel; bronveld gecontroleerd: onbekend
 
 ### visitnoardwestfryslan.nl
 
@@ -5775,6 +7010,16 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.visitnoardwestfryslan.nl/nl/locaties/2807283627/restaurant-oan-t-we](https://www.visitnoardwestfryslan.nl/nl/locaties/2807283627/restaurant-oan-t-we) — achtergrond; Restaurant Oan 't Wetter; bronveld gecontroleerd: onbekend
 - [https://www.visitnoardwestfryslan.nl/nl/locaties/4036639597/t-skutsje](https://www.visitnoardwestfryslan.nl/nl/locaties/4036639597/t-skutsje) — achtergrond; Café 't Skûtsje; bronveld gecontroleerd: onbekend
 - [https://www.visitnoardwestfryslan.nl/nl/streken-steden/dorpen/dronrijp](https://www.visitnoardwestfryslan.nl/nl/streken-steden/dorpen/dronrijp) — achtergrond; Bar Yn 'e Stâl; bronveld gecontroleerd: onbekend
+
+### visittwente.nl
+
+- [https://www.visittwente.nl/agenda-item/181776/bokbier-proeverij-2026-bij-njoy/](https://www.visittwente.nl/agenda-item/181776/bokbier-proeverij-2026-bij-njoy/) — achtergrond; Café NJOY; bronveld gecontroleerd: onbekend
+- [https://www.visittwente.nl/overnachten/in-de-stad/46064-othmar-bier/](https://www.visittwente.nl/overnachten/in-de-stad/46064-othmar-bier/) — achtergrond, openingstijden, sluitingstijden; Othmar Bier – Proeflokaal; bronveld gecontroleerd: 2026-11-20
+- [https://www.visittwente.nl/trouwen/8694-twentse-bierbrouwerij-proeflokaal/](https://www.visittwente.nl/trouwen/8694-twentse-bierbrouwerij-proeflokaal/) — achtergrond, sluitingstijden; Twentse Bierbrouwerij & Proeflokaal; bronveld gecontroleerd: onbekend
+- [https://www.visittwente.nl/wat-te-doen/eten-drinken/alle-locaties/10497-pelle-s-bier-eetcafe/](https://www.visittwente.nl/wat-te-doen/eten-drinken/alle-locaties/10497-pelle-s-bier-eetcafe/) — achtergrond; Pelle’s Bier- & Eetcafé; bronveld gecontroleerd: onbekend
+- [https://www.visittwente.nl/wat-te-doen/eten-drinken/alle-locaties/2516-nielz-cafe-restaurant/](https://www.visittwente.nl/wat-te-doen/eten-drinken/alle-locaties/2516-nielz-cafe-restaurant/) — achtergrond, sluitingstijden; NielZ Café Restaurant; bronveld gecontroleerd: onbekend
+- [https://www.visittwente.nl/wat-te-doen/eten-drinken/alle-locaties/6562-bier-en-wijnlokaal-t-hookhoes/](https://www.visittwente.nl/wat-te-doen/eten-drinken/alle-locaties/6562-bier-en-wijnlokaal-t-hookhoes/) — achtergrond, openingstijden, sluitingstijden, website; Bier en Wijnlokaal 't Hookhoes; bronveld gecontroleerd: onbekend
+- [https://www.visittwente.nl/wat-te-doen/eten-drinken/lunch/40211-sprakel-eten-drinken/](https://www.visittwente.nl/wat-te-doen/eten-drinken/lunch/40211-sprakel-eten-drinken/) — achtergrond, sluitingstijden; Sprakel eten & drinken; bronveld gecontroleerd: onbekend
 
 ### visitvlieland.nl
 
@@ -5795,16 +7040,32 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/2535678832/cafe-het-grauwe-paard](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/2535678832/cafe-het-grauwe-paard) — achtergrond; Café Het Grauwe Paard; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/2990038149/de-4-dames](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/2990038149/de-4-dames) — achtergrond; De4dames – wijnbar & bistro; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3200748601/herbergh-het-wapen-van-baarderadeel](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3200748601/herbergh-het-wapen-van-baarderadeel) — achtergrond; Café Het Wapen van Baarderadeel; bronveld gecontroleerd: onbekend
+- [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3266546825/havenpaviljoen-de-dining-vlieland](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3266546825/havenpaviljoen-de-dining-vlieland) — achtergrond; Havenpaviljoen De Dining; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3318571321/grand-cafe-de-oude-stoep](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3318571321/grand-cafe-de-oude-stoep) — achtergrond; Grand Café De Oude Stoep; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3338356321/brasserie-de-stadstuin](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3338356321/brasserie-de-stadstuin) — achtergrond; Brasserie De Stadstuin; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3673976771/halve-maan](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3673976771/halve-maan) — achtergrond; De Halve Maan; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3910421738/eetcafe-het-graauwe-paard](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3910421738/eetcafe-het-graauwe-paard) — achtergrond; Eetcafé Het Graauwe Paard; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3988243168/grand-cafe-de-brass](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/3988243168/grand-cafe-de-brass) — achtergrond; Grand Café De Brass; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/4027903447/cafe-veldzicht](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/4027903447/cafe-veldzicht) — achtergrond; Café Veldzicht; bronveld gecontroleerd: onbekend
+- [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/614209464/koffiehuys-de-smederij](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/614209464/koffiehuys-de-smederij) — achtergrond; Koffiehuys De Smederij; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/711630499/it-reade-hynder-grand-cafe](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/711630499/it-reade-hynder-grand-cafe) — achtergrond; It Reade Hynder; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/949803355/muziekcafe-de-vijfpoort](https://www.visitwadden.nl/nl/bezoeken/activiteiten-overzicht/949803355/muziekcafe-de-vijfpoort) — achtergrond; Muziekcafé De Vijfpoort; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/eten-drinken/brasseries/1391310235/restaurant-noderstraun](https://www.visitwadden.nl/nl/bezoeken/eten-drinken/brasseries/1391310235/restaurant-noderstraun) — achtergrond; Beachclub Noderstraun; bronveld gecontroleerd: onbekend
 - [https://www.visitwadden.nl/nl/bezoeken/eten-drinken/brasseries/3978738178/station-marrum-de-pannekoektrein](https://www.visitwadden.nl/nl/bezoeken/eten-drinken/brasseries/3978738178/station-marrum-de-pannekoektrein) — achtergrond; De Pannekoektrein; bronveld gecontroleerd: onbekend
+
+### visitweerribbenwieden.com
+
+- [https://www.visitweerribbenwieden.com/wat-te-doen/uit-eten/restaurants/36847-de-heren-van-de-rechter/](https://www.visitweerribbenwieden.com/wat-te-doen/uit-eten/restaurants/36847-de-heren-van-de-rechter/) — achtergrond; De Heren van de Rechter; bronveld gecontroleerd: onbekend
+
+### visitzwolle.com
+
+- [https://www.visitzwolle.com/eten-drinken/45216-t-swolsch-cafe/](https://www.visitzwolle.com/eten-drinken/45216-t-swolsch-cafe/) — achtergrond, openingstijden, sluitingstijden; 't Swolsch Café; bronveld gecontroleerd: onbekend
+- [https://www.visitzwolle.com/nachtleven/locaties/45193-bloopers/](https://www.visitzwolle.com/nachtleven/locaties/45193-bloopers/) — openingstijden; Bloopers; bronveld gecontroleerd: 2026-11-23
+- [https://www.visitzwolle.com/nachtleven/locaties/45210-jack-s-music-bar/](https://www.visitzwolle.com/nachtleven/locaties/45210-jack-s-music-bar/) — achtergrond, sluitingstijden; Jack's Music Bar; bronveld gecontroleerd: onbekend
+- [https://www.visitzwolle.com/nachtleven/locaties/46102-cafe-koos/](https://www.visitzwolle.com/nachtleven/locaties/46102-cafe-koos/) — achtergrond, sluitingstijden; Café Koos; bronveld gecontroleerd: onbekend
+- [https://www.visitzwolle.com/wat-te-doen/uitgaan/28239-cafe-t-beugeltje/](https://www.visitzwolle.com/wat-te-doen/uitgaan/28239-cafe-t-beugeltje/) — achtergrond; Café 't Beugeltje; bronveld gecontroleerd: onbekend
+- [https://www.visitzwolle.com/wat-te-doen/uitgaan/45193-bloopers/](https://www.visitzwolle.com/wat-te-doen/uitgaan/45193-bloopers/) — achtergrond, sluitingstijden; Bloopers; bronveld gecontroleerd: onbekend
+- [https://www.visitzwolle.com/wat-te-doen/uitgaan/45203-de-stoof/](https://www.visitzwolle.com/wat-te-doen/uitgaan/45203-de-stoof/) — achtergrond, sluitingstijden; De Stoof; bronveld gecontroleerd: onbekend
 
 ### vlieland.net
 
@@ -5830,6 +7091,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### vriendenvanleeuwarden.nl
 
 - [https://vriendenvanleeuwarden.nl/](https://vriendenvanleeuwarden.nl/) — sluitingstijden, website; Vrienden van Leeuwarden; bronveld gecontroleerd: onbekend
+- [https://vriendenvanleeuwarden.nl/jouw-feest/](https://vriendenvanleeuwarden.nl/jouw-feest/) — achtergrond; Vrienden van Leeuwarden; bronveld gecontroleerd: onbekend
 
 ### vvbl.nl
 
@@ -5921,6 +7183,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://www.wadanderz.nl/](https://www.wadanderz.nl/) — openingstijden, sluitingstijden, website; Havenpaviljoen Wad Anderz; bronveld gecontroleerd: 2026-10-30
 - [https://www.wadanderz.nl/wp-content/uploads/2026/04/Wad-Anderz-Drankenkaart-2026.pdf](https://www.wadanderz.nl/wp-content/uploads/2026/04/Wad-Anderz-Drankenkaart-2026.pdf) — achtergrond; Havenpaviljoen Wad Anderz; bronveld gecontroleerd: onbekend
+
+### wadapartja.nl
+
+- [https://wadapartja.nl/](https://wadapartja.nl/) — openingstijden, sluitingstijden, website; Wadapartja Zuiderdiep; bronveld gecontroleerd: 2026-11-22
+- [https://wadapartja.nl/over-ons/](https://wadapartja.nl/over-ons/) — achtergrond; Wadapartja Zuiderdiep; bronveld gecontroleerd: onbekend
 
 ### waddentour.nl
 
@@ -6035,6 +7302,10 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://westcordhotels.nl/te-doen-vlieland/](https://westcordhotels.nl/te-doen-vlieland/) — achtergrond; Strandpaviljoen 't Badhuys; bronveld gecontroleerd: onbekend
 - [https://westcordhotels.nl/westcord-hotels-verkoopt-hotel-noordsee-op-ameland-aan-dunavast/](https://westcordhotels.nl/westcord-hotels-verkoopt-hotel-noordsee-op-ameland-aan-dunavast/) — achtergrond; Restaurant Mr Sandman; bronveld gecontroleerd: onbekend
 
+### westerburcht.nl
+
+- [https://www.westerburcht.nl/](https://www.westerburcht.nl/) — website; Restaurant de Westerburcht; bronveld gecontroleerd: onbekend
+
 ### westereender.nl
 
 - [https://www.westereender.nl/2024/december-2024/wat-er-precies-in-t-hossebosje-pinda-gaat-is-geheim/](https://www.westereender.nl/2024/december-2024/wat-er-precies-in-t-hossebosje-pinda-gaat-is-geheim/) — achtergrond; Café De Hossebos, Café De Stapper; bronveld gecontroleerd: onbekend
@@ -6065,6 +7336,14 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 
 - [https://wijnberg-bolsward.nl/](https://wijnberg-bolsward.nl/) — achtergrond, sluitingstijden, website; Stadsherberg De Wijnberg; bronveld gecontroleerd: 2026-10-30
 
+### wijnboerzwolle.nl
+
+- [https://wijnboerzwolle.nl/contact/](https://wijnboerzwolle.nl/contact/) — achtergrond, openingstijden, sluitingstijden, website; Wijn Boer; bronveld gecontroleerd: 2026-11-21
+
+### wijnhuiszwolle.nl
+
+- [https://wijnhuiszwolle.nl/](https://wijnhuiszwolle.nl/) — achtergrond, openingstijden, sluitingstijden, website; Het Wijnhuis; bronveld gecontroleerd: 2026-11-21
+
 ### willemslok.nl
 
 - [https://willemslok.nl/](https://willemslok.nl/) — openingstijden, sluitingstijden, website; Café Willem Slok; bronveld gecontroleerd: 2026-10-31
@@ -6072,6 +7351,11 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 ### winkelcentrumbilgaard.nl
 
 - [https://www.winkelcentrumbilgaard.nl/grandcafe-bilgaard/](https://www.winkelcentrumbilgaard.nl/grandcafe-bilgaard/) — openingstijden, sluitingstijden; Grand Café Bilgaard; bronveld gecontroleerd: 2026-10-30
+
+### winschoten.roegh.nl
+
+- [https://winschoten.roegh.nl/](https://winschoten.roegh.nl/) — achtergrond, openingstijden, sluitingstijden, website; Stadscafé Roegh; bronveld gecontroleerd: 2026-11-22
+- [https://winschoten.roegh.nl/menukaart](https://winschoten.roegh.nl/menukaart) — achtergrond; Stadscafé Roegh; bronveld gecontroleerd: onbekend
 
 ### wirdum-swichum.nl
 
@@ -6083,9 +7367,25 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://wittehuisolterterp.nl/nieuwe-zomerkaart-2026/](https://wittehuisolterterp.nl/nieuwe-zomerkaart-2026/) — achtergrond; Hotel Restaurant Het Witte Huis; bronveld gecontroleerd: onbekend
 - [https://wittehuisolterterp.nl/wp-content/uploads/2264488_dinerkaart-NL-v2.pdf](https://wittehuisolterterp.nl/wp-content/uploads/2264488_dinerkaart-NL-v2.pdf) — achtergrond; Hotel Restaurant Het Witte Huis; bronveld gecontroleerd: onbekend
 
+### witterbrug.nl
+
+- [https://www.witterbrug.nl/](https://www.witterbrug.nl/) — website; Eetcafé de Witterbrug; bronveld gecontroleerd: onbekend
+- [https://www.witterbrug.nl/contact](https://www.witterbrug.nl/contact) — openingstijden, sluitingstijden; Eetcafé de Witterbrug; bronveld gecontroleerd: 2026-11-23
+- [https://www.witterbrug.nl/menu](https://www.witterbrug.nl/menu) — achtergrond; Eetcafé de Witterbrug; bronveld gecontroleerd: onbekend
+
+### wokkywokky.nl
+
+- [https://wokkywokky.nl/](https://wokkywokky.nl/) — website; Restaurant Wokky Wokky; bronveld gecontroleerd: onbekend
+- [https://wokkywokky.nl/contact/](https://wokkywokky.nl/contact/) — openingstijden, sluitingstijden; Restaurant Wokky Wokky; bronveld gecontroleerd: 2026-11-28
+- [https://wokkywokky.nl/reserveren/](https://wokkywokky.nl/reserveren/) — achtergrond; Restaurant Wokky Wokky; bronveld gecontroleerd: onbekend
+
 ### wommels.nl
 
 - [https://wommels.nl/bov/jimbar/](https://wommels.nl/bov/jimbar/) — achtergrond; Bruin Café Jimbar; bronveld gecontroleerd: onbekend
+
+### woodies-zwolle.nl
+
+- [https://woodies-zwolle.nl/contact-us/](https://woodies-zwolle.nl/contact-us/) — achtergrond, openingstijden, sluitingstijden, website; Woodies Zwolle; bronveld gecontroleerd: 2026-11-21
 
 ### workum.nl
 
@@ -6116,6 +7416,14 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.zakkendrager.nl/](https://www.zakkendrager.nl/) — website; Restaurant De Zakkendrager; bronveld gecontroleerd: 2026-11-11
 - [https://www.zakkendrager.nl/groepen-lunch/](https://www.zakkendrager.nl/groepen-lunch/) — openingstijden, sluitingstijden; Restaurant De Zakkendrager; bronveld gecontroleerd: 2026-11-11
 
+### zalencentrumwielens.nl
+
+- [https://zalencentrumwielens.nl/](https://zalencentrumwielens.nl/) — website; Restaurant Wielens; bronveld gecontroleerd: onbekend
+- [https://zalencentrumwielens.nl/contact/](https://zalencentrumwielens.nl/contact/) — achtergrond; Restaurant Wielens; bronveld gecontroleerd: onbekend
+- [https://zalencentrumwielens.nl/direct-reserveren/](https://zalencentrumwielens.nl/direct-reserveren/) — achtergrond; Restaurant Wielens; bronveld gecontroleerd: onbekend
+- [https://zalencentrumwielens.nl/restaurant/openingstijden/](https://zalencentrumwielens.nl/restaurant/openingstijden/) — openingstijden, sluitingstijden; Restaurant Wielens; bronveld gecontroleerd: onbekend
+- [https://zalencentrumwielens.nl/trailcenter/](https://zalencentrumwielens.nl/trailcenter/) — achtergrond; Restaurant Wielens; bronveld gecontroleerd: onbekend
+
 ### zeezicht-terschelling.nl
 
 - [https://zeezicht-terschelling.nl/](https://zeezicht-terschelling.nl/) — achtergrond, openingstijden, sluitingstijden, website; Grand Café Restaurant Zeezicht; bronveld gecontroleerd: 2026-10-30
@@ -6134,6 +7442,7 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://zoek.officielebekendmakingen.nl/gmb-2025-102227.html](https://zoek.officielebekendmakingen.nl/gmb-2025-102227.html) — achtergrond; De Lytse Pub; bronveld gecontroleerd: onbekend
 - [https://zoek.officielebekendmakingen.nl/gmb-2025-260315.html](https://zoek.officielebekendmakingen.nl/gmb-2025-260315.html) — achtergrond; Café De Bierhalle; bronveld gecontroleerd: onbekend
 - [https://zoek.officielebekendmakingen.nl/gmb-2025-283805.html](https://zoek.officielebekendmakingen.nl/gmb-2025-283805.html) — achtergrond; Café en Snackbar Burgerheide; bronveld gecontroleerd: onbekend
+- [https://zoek.officielebekendmakingen.nl/gmb-2025-533703.html](https://zoek.officielebekendmakingen.nl/gmb-2025-533703.html) — achtergrond; Café De Beestenmarkt; bronveld gecontroleerd: onbekend
 - [https://zoek.officielebekendmakingen.nl/gmb-2026-126235.html](https://zoek.officielebekendmakingen.nl/gmb-2026-126235.html) — achtergrond; Café De Klok; bronveld gecontroleerd: onbekend
 - [https://zoek.officielebekendmakingen.nl/gmb-2026-134849.pdf](https://zoek.officielebekendmakingen.nl/gmb-2026-134849.pdf) — achtergrond; Hof van Oldeberkoop; bronveld gecontroleerd: onbekend
 - [https://zoek.officielebekendmakingen.nl/gmb-2026-140356.html](https://zoek.officielebekendmakingen.nl/gmb-2026-140356.html) — achtergrond; TOON Luisterbar; bronveld gecontroleerd: onbekend
@@ -6157,9 +7466,23 @@ Dit is een inventaris, GEEN controle van live websites of tijden. Een eerdere co
 - [https://www.zuidoostfriesland.nl/alle-locaties/4273639531/tijdloos-poolcafe](https://www.zuidoostfriesland.nl/alle-locaties/4273639531/tijdloos-poolcafe) — achtergrond; Tijdloos Poolcafé; bronveld gecontroleerd: onbekend
 - [https://www.zuidoostfriesland.nl/bezoeken/eten-drinken/alle-horecagelegenheden](https://www.zuidoostfriesland.nl/bezoeken/eten-drinken/alle-horecagelegenheden) — terugkerende_vindplaats; algemene bron; bronveld gecontroleerd: onbekend
 
+### zuidwestdrenthe.nl
+
+- [https://www.zuidwestdrenthe.nl/en/locations/1972517440/restaurant-under-the-oaks](https://www.zuidwestdrenthe.nl/en/locations/1972517440/restaurant-under-the-oaks) — achtergrond, sluitingstijden; Onder de Eiken; bronveld gecontroleerd: onbekend
+- [https://www.zuidwestdrenthe.nl/nl/locaties/720929482/t-keernpunt](https://www.zuidwestdrenthe.nl/nl/locaties/720929482/t-keernpunt) — achtergrond; ’t Keernpunt; bronveld gecontroleerd: onbekend
+
+### zusbarkitchen.nl
+
+- [https://zusbarkitchen.nl/](https://zusbarkitchen.nl/) — openingstijden, sluitingstijden, website; ZUS. Bar - Kitchen; bronveld gecontroleerd: onbekend
+- [https://zusbarkitchen.nl/menukaart/](https://zusbarkitchen.nl/menukaart/) — achtergrond; ZUS. Bar - Kitchen; bronveld gecontroleerd: onbekend
+
 ### zusjedrachten.nl
 
 - [https://www.zusjedrachten.nl/](https://www.zusjedrachten.nl/) — openingstijden, sluitingstijden, website; Grootcafé M'n Zusje; bronveld gecontroleerd: 2026-11-02
+
+### zusjesdeboer.nl
+
+- [https://www.zusjesdeboer.nl/contact/](https://www.zusjesdeboer.nl/contact/) — openingstijden, sluitingstijden, website; Eetcafé Zusjes de Boer; bronveld gecontroleerd: 2026-11-23
 
 ### zwartehaan.nl
 

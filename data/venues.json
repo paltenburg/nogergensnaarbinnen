@@ -10986,7 +10986,13 @@
         "za": "12:00",
         "zo": "21:00"
       },
-      "checked_on": "2026-11-05"
+      "checked_on": "2026-11-05",
+      "geo": {
+        "lat": 53.200605,
+        "lon": 5.7925052,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oude Doelesteeg 2a, 8911CA Leeuwarden"
+      }
     },
     {
       "id": "muziekcafe-scooter-s-leeuwarden-959cd30",
@@ -17693,7 +17699,13 @@
       "website_provenance": "Eigen website bevestigt Grand Café It Reade Hynder, It Noard 6 te Wommels, telefoon en 2026-jubileumactiviteiten. Actuele pagina rechtstreeks gecontroleerd 29-10-2026.",
       "website_checked_on": "2026-10-29",
       "opening_quality": "Eigen site direct gecontroleerd 29-10-2026: ma 16:00–21:00, di uitsluitend op afspraak, wo 11:00–21:00, do 10:30–21:00, vr/za vanaf 10:30, zo vanaf 11:00. VVV Friesland noemt een afwijkend, kennelijk niet synchroon bijgewerkt rooster (ma–wo gesloten, do–zo 10:00–00:30). Eigen rooster voorrang.",
-      "geocode_notes": "BAG-afgeleide postcode 8731BB toont exact 't Noard 6 als bijeenkomstfunctie (zonder suffix), met afzonderlijke 6a–6h. VVV gebruikt 'It Noard 6'; BAG noemt 't Noard 6. Strikte PDOK-geocoder leverde geen match, mogelijk spelling-/zoekprobleem. Niet naar 6a–6h verplaatsen; exact 6 opnieuw via postcode zoeken. | 02-11-2026: BAG/Kadaster-afgeleid https://allecijfers.nl/postcode/8731BB/ toont officiële straatnaam met typografische apostrof **’t Noard**, exact huisnummer 6 met bijeenkomstfunctie en afzonderlijke 6a–6h. Exploitant https://www.itreadehynder.nl/contact/ gebruikt alternatieve spelling It Noard 6. Adres nu letterlijk genormaliseerd naar BAG-weergave ’t Noard 6, zonder een marker of andere huisnummerkeuze te verzinnen. Nieuwe PDOK-workflow moet exacte match opnieuw controleren."
+      "geocode_notes": "BAG-afgeleide postcode 8731BB toont exact 't Noard 6 als bijeenkomstfunctie (zonder suffix), met afzonderlijke 6a–6h. VVV gebruikt 'It Noard 6'; BAG noemt 't Noard 6. Strikte PDOK-geocoder leverde geen match, mogelijk spelling-/zoekprobleem. Niet naar 6a–6h verplaatsen; exact 6 opnieuw via postcode zoeken. | 02-11-2026: BAG/Kadaster-afgeleid https://allecijfers.nl/postcode/8731BB/ toont officiële straatnaam met typografische apostrof **’t Noard**, exact huisnummer 6 met bijeenkomstfunctie en afzonderlijke 6a–6h. Exploitant https://www.itreadehynder.nl/contact/ gebruikt alternatieve spelling It Noard 6. Adres nu letterlijk genormaliseerd naar BAG-weergave ’t Noard 6, zonder een marker of andere huisnummerkeuze te verzinnen. Nieuwe PDOK-workflow moet exacte match opnieuw controleren.",
+      "geo": {
+        "lat": 53.1092974,
+        "lon": 5.5888162,
+        "method": "PDOK BAG-adres",
+        "matched_address": "'t Noard 6, 8731BB Wommels"
+      }
     },
     {
       "id": "cafe-de-otterbar-witmarsum-52640a7",
@@ -28195,7 +28207,13 @@
         "https://www.cylex.nl/bedrijf/eetcaf%C3%A9-boppe-de-golle-11836632.html"
       ],
       "checked_on": "2026-10-31",
-      "features": "Borrel met uitzicht; extra feestdagopening; groepen op afspraak"
+      "features": "Borrel met uitzicht; extra feestdagopening; groepen op afspraak",
+      "geo": {
+        "lat": 52.9669402,
+        "lon": 5.5454245,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Munkedyk 2, 8611JM Gaastmeer"
+      }
     },
     {
       "id": "home-brasserie-wolvega-20261031",
@@ -31613,7 +31631,13 @@
         "https://www.vvvameland.nl/bedrijven/eten-drinken-ameland/bars-ameland/bars-en-cafes-in-nes/mr-sandman",
         "https://westcordhotels.nl/westcord-hotels-verkoopt-hotel-noordsee-op-ameland-aan-dunavast/"
       ],
-      "original_status": "Huidige Fletcher-exploitatie en borrelbar bevestigd; oude WestCord-bronnen niet meer als actueel gebruikt."
+      "original_status": "Huidige Fletcher-exploitatie en borrelbar bevestigd; oude WestCord-bronnen niet meer als actueel gebruikt.",
+      "geo": {
+        "lat": 53.4508571,
+        "lon": 5.7754498,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Strandweg 42, 9163GN Nes"
+      }
     },
     {
       "id": "danscafe-de-stoep-midsland-20261101",
@@ -39034,7 +39058,13 @@
         "https://de-visserman.nl/"
       ],
       "original_status": "Eigen site bevestigt actuele borrelfunctie, alcohol, adres en vijfdaags rooster.",
-      "features": "Haventerras, speciaalbier, huiswijn; zelfstandige borrel"
+      "features": "Haventerras, speciaalbier, huiswijn; zelfstandige borrel",
+      "geo": {
+        "lat": 52.8859719,
+        "lon": 5.3586832,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Noord 14, 8715HR Stavoren"
+      }
     },
     {
       "id": "de-dining-vlieland-20261114",
@@ -39078,7 +39108,13 @@
       ],
       "closing_notes": "14-11-2026: eigen homepage en contactpagina geven zeven dagen gesloten wegens bouwput in jachthaven gedurende winter. Oude /home-pagina bevat afwijkend historisch winterrooster; actuele homepage gevolgd. Heropeningsdatum en reguliere zomeruren onbekend; niet automatisch als permanent gesloten interpreteren. Laatste toegang onbekend. Geen geocode gegokt.",
       "original_status": "Exploitant bevestigt locatie en tijdelijke wintersluiting; heropening niet bekend.",
-      "features": "Vlieland D0; winterstop; niet als nu open tonen"
+      "features": "Vlieland D0; winterstop; niet als nu open tonen",
+      "geo": {
+        "lat": 53.296589,
+        "lon": 5.0915304,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Havenweg 70, 8899BC Vlieland"
+      }
     },
     {
       "id": "lazy-lemon-leeuwarden-20261116",
@@ -39125,7 +39161,13 @@
         "https://www.visitleeuwarden.com/locaties/743521415/lazy-lemon"
       ],
       "features": "Publieke borrel, restaurant, terras; feestdagen uitzonderingen",
-      "original_status": "16-11-2026: eigen exploitantwebsite bevestigt adres, publieke borrel en openingstijden. Geen BAG-geocode of fysieke ingang geverifieerd."
+      "original_status": "16-11-2026: eigen exploitantwebsite bevestigt adres, publieke borrel en openingstijden. Geen BAG-geocode of fysieke ingang geverifieerd.",
+      "geo": {
+        "lat": 53.2000285,
+        "lon": 5.794111,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Ruiterskwartier 135a, 8911BS Leeuwarden"
+      }
     },
     {
       "id": "lils-huiskamercafe-leeuwarden-2026",
@@ -39172,7 +39214,13 @@
       "opening_quality": "Eigen homepage; menukaart vermeldt zondag 10:00 in plaats van 11:00.",
       "website_checked_on": "2026-11-22",
       "website_provenance": "Eigen website gecontroleerd 19-11-2026; publiek aanbod, pilsjes, adres en openingsdagen bevestigd.",
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "geo": {
+        "lat": 53.2025863,
+        "lon": 5.7915205,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kleine Kerkstraat 41, 8911DL Leeuwarden"
+      }
     },
     {
       "id": "cafe-de-koffer-groningen",
@@ -39217,7 +39265,13 @@
       "website_checked_on": "2026-11-19",
       "website_provenance": "Eigen website gecontroleerd op 2026-11-19; aanbod, locatie en uren waar vermeld.",
       "original_status": "Actuele eigen site geraadpleegd 2026-11-19; niet live gegarandeerd.",
-      "checked_on": "2026-11-19"
+      "checked_on": "2026-11-19",
+      "geo": {
+        "lat": 53.2163017,
+        "lon": 6.5553577,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Nieuwe Blekerstraat 1, 9718ED Groningen"
+      }
     },
     {
       "id": "de-drie-gezusters-groningen",
@@ -39309,7 +39363,13 @@
       "website_provenance": "Eigen website gecontroleerd op 2026-11-19; aanbod, locatie en uren waar vermeld.",
       "original_status": "Actuele eigen site geraadpleegd 2026-11-19; niet live gegarandeerd.",
       "checked_on": "2026-11-21",
-      "closing_source": "https://discovergroningen.com/locatie/cafe-wolthoorn-co/"
+      "closing_source": "https://discovergroningen.com/locatie/cafe-wolthoorn-co/",
+      "geo": {
+        "lat": 53.2181749,
+        "lon": 6.5616966,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Turftorenstraat 6, 9712BP Groningen"
+      }
     },
     {
       "id": "de-koppelpaarden-assen",
@@ -39353,7 +39413,13 @@
       "website_checked_on": "2026-11-19",
       "website_provenance": "Eigen website gecontroleerd op 2026-11-19; aanbod, locatie en uren waar vermeld.",
       "original_status": "Actuele eigen site geraadpleegd 2026-11-19; niet live gegarandeerd.",
-      "checked_on": "2026-11-19"
+      "checked_on": "2026-11-19",
+      "geo": {
+        "lat": 52.9937696,
+        "lon": 6.5607578,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Markt 22, 9401GT Assen"
+      }
     },
     {
       "id": "cafe-de-dependance-assen",
@@ -39398,7 +39464,13 @@
       "website_checked_on": "2026-11-19",
       "website_provenance": "Eigen website gecontroleerd op 2026-11-19; aanbod, locatie en uren waar vermeld.",
       "original_status": "Actuele eigen site geraadpleegd 2026-11-19; niet live gegarandeerd.",
-      "checked_on": "2026-11-19"
+      "checked_on": "2026-11-19",
+      "geo": {
+        "lat": 52.9961348,
+        "lon": 6.5642475,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Rolderstraat 5, 9401AM Assen"
+      }
     },
     {
       "id": "het-vliegende-paard-zwolle",
@@ -39488,7 +39560,13 @@
       "website_checked_on": "2026-11-19",
       "website_provenance": "Eigen website gecontroleerd op 2026-11-19; aanbod, locatie en uren waar vermeld.",
       "original_status": "Actuele eigen site geraadpleegd 2026-11-19; niet live gegarandeerd.",
-      "checked_on": "2026-11-19"
+      "checked_on": "2026-11-19",
+      "geo": {
+        "lat": 52.5108874,
+        "lon": 6.0952784,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Nieuwe Markt 9, 8011PE Zwolle"
+      }
     },
     {
       "id": "cafe-de-gezelligheid-zwolle",
@@ -39535,7 +39613,13 @@
       "website_provenance": "Eigen website gecontroleerd op 2026-11-19; aanbod, locatie en uren waar vermeld.",
       "original_status": "Actuele eigen site geraadpleegd 2026-11-19; niet live gegarandeerd.",
       "checked_on": "2026-11-23",
-      "closing_source": "https://straatfestivalzwolle.nl/deelnemers/cafe-de-gezelligheid"
+      "closing_source": "https://straatfestivalzwolle.nl/deelnemers/cafe-de-gezelligheid",
+      "geo": {
+        "lat": 52.5122603,
+        "lon": 6.0957665,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Gasthuisplein 11, 8011SB Zwolle"
+      }
     },
     {
       "id": "cafe-de-toeter-groningen",
@@ -39575,7 +39659,13 @@
         "zo": "16:00"
       },
       "opening_source": "https://www.cafedetoeter.nl/contact/",
-      "opening_quality": "Eigen website, gecontroleerd 23-11-2026"
+      "opening_quality": "Eigen website, gecontroleerd 23-11-2026",
+      "geo": {
+        "lat": 53.2224462,
+        "lon": 6.5655066,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Turfsingel 6, 9712KP Groningen"
+      }
     },
     {
       "id": "eetcafe-zusjes-de-boer-assen",
@@ -39614,7 +39704,13 @@
       },
       "opening_source": "https://www.zusjesdeboer.nl/contact/",
       "opening_quality": "Officiële contactpagina; maandag en dinsdag niet vermeld",
-      "opening_checked_on": "2026-11-23"
+      "opening_checked_on": "2026-11-23",
+      "geo": {
+        "lat": 52.9935511,
+        "lon": 6.5601263,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Markt 13, 9401GT Assen"
+      }
     },
     {
       "id": "stadscafe-blij-zwolle",
@@ -39650,7 +39746,13 @@
       "checked_on": "2026-11-19",
       "closing_notes": "Openingstijden rechtstreeks van eigen website; geen afgeleide laatste toegang. Feestdagen kunnen afwijken.",
       "website": "https://www.blijzwolle.nl/contact/",
-      "other_sources": []
+      "other_sources": [],
+      "geo": {
+        "lat": 52.5122468,
+        "lon": 6.0922865,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Markt 13A, 8011LW Zwolle"
+      }
     },
     {
       "id": "cafe-de-tagrijn-zwolle",
@@ -39688,7 +39790,13 @@
         "zo": "14:00"
       },
       "opening_source": "https://cafedetagrijn.com/",
-      "opening_quality": "Eigen website"
+      "opening_quality": "Eigen website",
+      "geo": {
+        "lat": 52.5141508,
+        "lon": 6.0907563,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Buitenkant 8, 8011VH Zwolle"
+      }
     },
     {
       "id": "cafe-persee-deventer",
@@ -39728,7 +39836,13 @@
         "zo": "13:00"
       },
       "opening_source": "https://www.persee.nl/contact/",
-      "opening_quality": "Eigen website"
+      "opening_quality": "Eigen website",
+      "geo": {
+        "lat": 52.2515806,
+        "lon": 6.1605985,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brink 32, 7411BT Deventer"
+      }
     },
     {
       "id": "bierencafe-de-heks-deventer",
@@ -39767,7 +39881,13 @@
       },
       "opening_source": "https://www.deheks.nl/contact/",
       "opening_quality": "Eigen website",
-      "opening_checked_on": "2026-11-22"
+      "opening_checked_on": "2026-11-22",
+      "geo": {
+        "lat": 52.2509825,
+        "lon": 6.1593581,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brink 63, 7411BV Deventer"
+      }
     },
     {
       "id": "eetcafe-de-witterbrug-assen",
@@ -39808,7 +39928,13 @@
       },
       "opening_source": "https://www.witterbrug.nl/contact",
       "opening_quality": "Officiële contactpagina",
-      "opening_checked_on": "2026-11-23"
+      "opening_checked_on": "2026-11-23",
+      "geo": {
+        "lat": 52.9942151,
+        "lon": 6.551235,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Vaart N.Z. 86, 9406CM Assen"
+      }
     },
     {
       "id": "cafe-bistro-kult-groningen",
@@ -39847,7 +39973,13 @@
         "za": "16:00",
         "zo": "16:00"
       },
-      "opening_source": "https://cafekult.nl/info"
+      "opening_source": "https://cafekult.nl/info",
+      "geo": {
+        "lat": 53.2166158,
+        "lon": 6.5727021,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Steentilstraat 36, 9711GN Groningen"
+      }
     },
     {
       "id": "cafe-salud-groningen",
@@ -39887,7 +40019,13 @@
         "za": "14:00",
         "zo": "15:00"
       },
-      "opening_source": "https://cafesalud.nl/"
+      "opening_source": "https://cafesalud.nl/",
+      "geo": {
+        "lat": 53.2164767,
+        "lon": 6.57009,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Carolieweg 31, 9711LR Groningen"
+      }
     },
     {
       "id": "cilinder-groningen",
@@ -39916,7 +40054,13 @@
       "website": "",
       "other_sources": [
         "https://www.visitgroningen.nl/nl/locaties/2666664928/cilinder"
-      ]
+      ],
+      "geo": {
+        "lat": 53.2178582,
+        "lon": 6.5690958,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oosterstraat 13a, 9711NN Groningen"
+      }
     },
     {
       "id": "de-uurwerker-groningen",
@@ -39960,7 +40104,13 @@
         "zo": "12:00"
       },
       "opening_source": "https://www.visitgroningen.nl/nl/locaties/127446590/de-uurwerker",
-      "opening_quality": "Regionale toeristische organisatie"
+      "opening_quality": "Regionale toeristische organisatie",
+      "geo": {
+        "lat": 53.2187331,
+        "lon": 6.561547,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Uurwerkersplein 1, 9712BH Groningen"
+      }
     },
     {
       "id": "ons-cafe-assen",
@@ -40001,7 +40151,13 @@
       },
       "opening_source": "https://www.ditisassen.nl/nl/locaties/81855761/ons-cafe",
       "opening_checked_on": "2026-11-22",
-      "opening_quality": "Regionale toeristische organisatie Dit is Assen"
+      "opening_quality": "Regionale toeristische organisatie Dit is Assen",
+      "geo": {
+        "lat": 52.9928487,
+        "lon": 6.5602712,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kerkstraat 9, 9401GV Assen"
+      }
     },
     {
       "id": "de-witte-bal-assen",
@@ -40042,7 +40198,13 @@
       },
       "opening_source": "https://www.ditisassen.nl/nl/locaties/1356541085/de-witte-bal",
       "opening_checked_on": "2026-11-23",
-      "opening_quality": "Regionale toeristische bron"
+      "opening_quality": "Regionale toeristische bron",
+      "geo": {
+        "lat": 52.9941563,
+        "lon": 6.5625556,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kleine Marktstraat 1, 9401JD Assen"
+      }
     },
     {
       "id": "rock-cafe-metropolis-assen",
@@ -40083,7 +40245,13 @@
       },
       "opening_source": "https://www.ditisassen.nl/nl/locaties/1292844536/rock-cafe-metropolis",
       "opening_checked_on": "2026-11-22",
-      "opening_quality": "Regionale toeristische organisatie Dit is Assen"
+      "opening_quality": "Regionale toeristische organisatie Dit is Assen",
+      "geo": {
+        "lat": 52.9959417,
+        "lon": 6.5646892,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Rolderstraat 12A, 9401AS Assen"
+      }
     },
     {
       "id": "restaurant-grand-cafe-liff-assen",
@@ -40124,7 +40292,13 @@
       },
       "opening_source": "https://www.ditisassen.nl/nl/locaties/715485188/restaurant-grandcafe-liff",
       "opening_checked_on": "2026-11-22",
-      "opening_quality": "Regionale toeristische organisatie Dit is Assen"
+      "opening_quality": "Regionale toeristische organisatie Dit is Assen",
+      "geo": {
+        "lat": 52.9940015,
+        "lon": 6.5627599,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brink 14, 9401HS Assen"
+      }
     },
     {
       "id": "bloopers-zwolle",
@@ -40165,7 +40339,13 @@
       },
       "opening_source": "https://www.visitzwolle.com/nachtleven/locaties/45193-bloopers/",
       "opening_quality": "Regionale toeristische bron; expliciet donderdag t/m zaterdag 20:00–03:00",
-      "opening_checked_on": "2026-11-23"
+      "opening_checked_on": "2026-11-23",
+      "geo": {
+        "lat": 52.5123167,
+        "lon": 6.0913387,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Voorstraat 7, 8011MK Zwolle"
+      }
     },
     {
       "id": "jack-s-music-bar-zwolle",
@@ -40194,7 +40374,13 @@
       "website": "",
       "other_sources": [
         "https://www.visitzwolle.com/nachtleven/locaties/45210-jack-s-music-bar/"
-      ]
+      ],
+      "geo": {
+        "lat": 52.511418,
+        "lon": 6.094151,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Sassenstraat 29, 8011PA Zwolle"
+      }
     },
     {
       "id": "de-stoof-zwolle",
@@ -40223,7 +40409,13 @@
       "website": "",
       "other_sources": [
         "https://www.visitzwolle.com/wat-te-doen/uitgaan/45203-de-stoof/"
-      ]
+      ],
+      "geo": {
+        "lat": 52.5119382,
+        "lon": 6.0950129,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oude Vismarkt 29, 8011TA Zwolle"
+      }
     },
     {
       "id": "sprakel-eten-drinken-enschede",
@@ -40252,7 +40444,13 @@
       "website": "",
       "other_sources": [
         "https://www.visittwente.nl/wat-te-doen/eten-drinken/lunch/40211-sprakel-eten-drinken/"
-      ]
+      ],
+      "geo": {
+        "lat": 52.249741,
+        "lon": 6.9110067,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Dorpsstraat 137, 7524CH Enschede"
+      }
     },
     {
       "id": "de-drie-uiltjes-groningen-20261119",
@@ -40290,7 +40488,13 @@
       "opening_source": "https://www.3uiltjes.nl/",
       "other_sources": [
         "https://www.3uiltjes.nl/"
-      ]
+      ],
+      "geo": {
+        "lat": 53.2205675,
+        "lon": 6.566419,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oude Ebbingestraat 47, 9712HB Groningen"
+      }
     },
     {
       "id": "diner-cafe-plein-emmen-20261119",
@@ -40328,7 +40532,13 @@
       "opening_source": "https://www.dinercafeplein.nl/",
       "other_sources": [
         "https://www.dinercafeplein.nl/"
-      ]
+      ],
+      "geo": {
+        "lat": 52.782837,
+        "lon": 6.8932948,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Dalipassage 36, 7811DB Emmen"
+      }
     },
     {
       "id": "cafe-t-ponton-kampen-20261119",
@@ -40406,7 +40616,13 @@
       "opening_source": "https://www.drenthe.nl/locaties/2849844298/cafe-de-kansel",
       "other_sources": [
         "https://www.drenthe.nl/locaties/2849844298/cafe-de-kansel"
-      ]
+      ],
+      "geo": {
+        "lat": 52.6971453,
+        "lon": 6.1916804,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Kerkstraat 20, 7941LB Meppel"
+      }
     },
     {
       "id": "cafe-de-casteleyn-meppel-20261119",
@@ -40444,7 +40660,13 @@
       "opening_source": "https://www.drenthe.nl/locaties/819232240/cafe-de-casteleyn",
       "other_sources": [
         "https://www.drenthe.nl/locaties/819232240/cafe-de-casteleyn"
-      ]
+      ],
+      "geo": {
+        "lat": 52.6971615,
+        "lon": 6.1919986,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Kerkstraat 17, 7941LA Meppel"
+      }
     },
     {
       "id": "grand-cafe-salud-meppel-20261119",
@@ -40482,7 +40704,13 @@
       "opening_source": "https://www.drenthe.nl/locaties/3005654432/grand-cafe-salud",
       "other_sources": [
         "https://www.drenthe.nl/locaties/3005654432/grand-cafe-salud"
-      ]
+      ],
+      "geo": {
+        "lat": 52.6974712,
+        "lon": 6.1896805,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kerkplein 20, 7941BG Meppel"
+      }
     },
     {
       "id": "eetcafe-de-kastelein-ruinerwold-20261119",
@@ -40558,7 +40786,13 @@
       "opening_source": "https://www.drenthe.nl/locaties/4186538135/cafe-brinkzicht",
       "other_sources": [
         "https://www.drenthe.nl/locaties/4186538135/cafe-brinkzicht"
-      ]
+      ],
+      "geo": {
+        "lat": 52.7644422,
+        "lon": 6.3602957,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brink 47, 7963AB Ruinen"
+      }
     },
     {
       "id": "eetcafe-de-beurs-meppel-20261119",
@@ -40596,7 +40830,13 @@
       "opening_source": "https://www.drenthe.nl/locaties/710468030/eetcafe-de-beurs",
       "other_sources": [
         "https://www.drenthe.nl/locaties/710468030/eetcafe-de-beurs"
-      ]
+      ],
+      "geo": {
+        "lat": 52.697367,
+        "lon": 6.1909308,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Kerkstraat 3, 7941LA Meppel"
+      }
     },
     {
       "id": "herberg-t-plein-meppel-20261119",
@@ -40634,7 +40874,13 @@
       "opening_source": "https://www.drenthe.nl/locaties/99496033/herberg-t-plein",
       "other_sources": [
         "https://www.drenthe.nl/locaties/99496033/herberg-t-plein"
-      ]
+      ],
+      "geo": {
+        "lat": 52.6965316,
+        "lon": 6.193264,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Prinsengracht 1, 7941KD Meppel"
+      }
     },
     {
       "id": "wolvie-s-place-hoogezand-20261119",
@@ -40672,7 +40918,13 @@
       "opening_source": "https://www.visitgroningen.nl/nl/locaties/2812239315/wolvie-s-place",
       "other_sources": [
         "https://www.visitgroningen.nl/nl/locaties/2812239315/wolvie-s-place"
-      ]
+      ],
+      "geo": {
+        "lat": 53.1640031,
+        "lon": 6.7423419,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Sluiskade 49, 9601LA Hoogezand"
+      }
     },
     {
       "id": "stadscafe-pronk-groningen-20261119",
@@ -40712,7 +40964,13 @@
         "https://www.visitgroningen.nl/nl/locaties/323802447/stadscafe-pronk",
         "https://www.stadscafepronk.nl/contact/"
       ],
-      "opening_quality": "Eigen website"
+      "opening_quality": "Eigen website",
+      "geo": {
+        "lat": 53.2166991,
+        "lon": 6.5640981,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Vismarkt 56, 9711KV Groningen"
+      }
     },
     {
       "id": "news-cafe-groningen-20261119",
@@ -40750,7 +41008,13 @@
       "opening_source": "https://www.visitgroningen.nl/nl/locaties/1135663375/news-cafe",
       "other_sources": [
         "https://www.visitgroningen.nl/nl/locaties/1135663375/news-cafe"
-      ]
+      ],
+      "geo": {
+        "lat": 53.2182775,
+        "lon": 6.5664801,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Waagplein 5, 9712JZ Groningen"
+      }
     },
     {
       "id": "bier-en-wijnlokaal-t-hookhoes-almelo-20261120",
@@ -40788,7 +41052,13 @@
       "opening_source": "https://www.visittwente.nl/wat-te-doen/eten-drinken/alle-locaties/6562-bier-en-wijnlokaal-t-hookhoes/",
       "other_sources": [
         "https://www.visittwente.nl/wat-te-doen/eten-drinken/alle-locaties/6562-bier-en-wijnlokaal-t-hookhoes/"
-      ]
+      ],
+      "geo": {
+        "lat": 52.3541101,
+        "lon": 6.6665755,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grotestraat 126, 7607CW Almelo"
+      }
     },
     {
       "id": "struis-groningen-20261120",
@@ -40826,7 +41096,13 @@
       "opening_source": "https://www.visitgroningen.nl/nl/locaties/2819623553/struis",
       "other_sources": [
         "https://www.visitgroningen.nl/nl/locaties/2819623553/struis"
-      ]
+      ],
+      "geo": {
+        "lat": 53.2170768,
+        "lon": 6.5505725,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kraneweg 62, 9718JT Groningen"
+      }
     },
     {
       "id": "bodega-y-tapas-winschoten-winschoten-20261120",
@@ -40864,7 +41140,13 @@
       "opening_source": "https://www.visitgroningen.nl/nl/locaties/2456309255/bodega-y-tapas-winschoten",
       "other_sources": [
         "https://www.visitgroningen.nl/nl/locaties/2456309255/bodega-y-tapas-winschoten"
-      ]
+      ],
+      "geo": {
+        "lat": 53.1440325,
+        "lon": 7.0359234,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Bosstraat 6, 9671GG Winschoten"
+      }
     },
     {
       "id": "grand-cafe-het-lokaal-delfzijl-20261120",
@@ -40902,7 +41184,13 @@
       "country": "Nederland",
       "access": "Publiek toegankelijke horeca",
       "selection": "Voorlopig",
-      "checked_on": "2026-11-20"
+      "checked_on": "2026-11-20",
+      "geo": {
+        "lat": 53.3304704,
+        "lon": 6.9247587,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Schoolstraat 27, 9934CD Delfzijl"
+      }
     },
     {
       "id": "koffiehuys-de-smederij-delfzijl-20261120",
@@ -40940,7 +41228,13 @@
       "country": "Nederland",
       "access": "Publiek toegankelijke horeca",
       "selection": "Voorlopig",
-      "checked_on": "2026-11-20"
+      "checked_on": "2026-11-20",
+      "geo": {
+        "lat": 53.3322059,
+        "lon": 6.9272586,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Waterstraat 43, 9934AS Delfzijl"
+      }
     },
     {
       "id": "bar-de-kelder-oldenzaal-20261120",
@@ -40978,7 +41272,13 @@
       "country": "Nederland",
       "access": "Publiek toegankelijke horeca",
       "selection": "Voorlopig",
-      "checked_on": "2026-11-20"
+      "checked_on": "2026-11-20",
+      "geo": {
+        "lat": 52.3116473,
+        "lon": 6.9274992,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Steenstraat 10, 7571BK Oldenzaal"
+      }
     },
     {
       "id": "cafe-de-sigaar-groningen",
@@ -41020,7 +41320,13 @@
       },
       "opening_source": "https://cafedesigaar.nl/contact/",
       "opening_quality": "Eigen website",
-      "opening_checked_on": "2026-11-22"
+      "opening_checked_on": "2026-11-22",
+      "geo": {
+        "lat": 53.2168296,
+        "lon": 6.559789,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoge der A 2, 9712AC Groningen"
+      }
     },
     {
       "id": "cafe-de-oude-wacht-groningen",
@@ -41104,7 +41410,13 @@
       },
       "opening_source": "https://www.cafebardebuurman.nl/",
       "opening_checked_on": "2026-11-23",
-      "opening_quality": "Eigen website, gecontroleerd 23-11-2026"
+      "opening_quality": "Eigen website, gecontroleerd 23-11-2026",
+      "geo": {
+        "lat": 52.5754572,
+        "lon": 6.6172505,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Voorstraat 30, 7772AC Hardenberg"
+      }
     },
     {
       "id": "grand-cafe-den-herdenbergher-hardenberg",
@@ -41146,7 +41458,13 @@
       },
       "opening_source": "https://denherdenbergher.nl/",
       "opening_checked_on": "2026-11-23",
-      "opening_quality": "Officiële website"
+      "opening_quality": "Officiële website",
+      "geo": {
+        "lat": 52.5758081,
+        "lon": 6.6217054,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oosteinde 32, 7772CB Hardenberg"
+      }
     },
     {
       "id": "eetcafe-j-a-winsum",
@@ -41229,7 +41547,13 @@
         "https://discovergroningen.com/locatie/cafe-de-klikspaan/"
       ],
       "original_status": "Eigen website actief, geen live deurcontrole",
-      "checked_on": "2026-11-20"
+      "checked_on": "2026-11-20",
+      "geo": {
+        "lat": 53.2087205,
+        "lon": 6.5678305,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Rabenhauptstraat 78, 9725CG Groningen"
+      }
     },
     {
       "id": "cafe-de-zolder-groningen",
@@ -41268,7 +41592,13 @@
       "other_sources": [
         "https://www.cafedezolder.com/contact"
       ],
-      "checked_on": "2026-11-20"
+      "checked_on": "2026-11-20",
+      "geo": {
+        "lat": 53.2174319,
+        "lon": 6.570448,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Papengang 3a, 9711PA Groningen"
+      }
     },
     {
       "id": "cafe-de-heeren-hoogeveen",
@@ -41307,7 +41637,13 @@
       "other_sources": [
         "https://deheerenhoogeveen.nl/contact/"
       ],
-      "checked_on": "2026-11-20"
+      "checked_on": "2026-11-20",
+      "geo": {
+        "lat": 52.7275138,
+        "lon": 6.4772392,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 38, 7901JR Hoogeveen"
+      }
     },
     {
       "id": "grandcafe-marron-hoogeveen",
@@ -41348,7 +41684,13 @@
         "https://www.drenthe.nl/locaties/1803319721/grandcafe-marron",
         "https://www.drenthe.nl/blogs/5x-lekker-loeren"
       ],
-      "checked_on": "2026-11-23"
+      "checked_on": "2026-11-23",
+      "geo": {
+        "lat": 52.7249338,
+        "lon": 6.4779507,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 85, 7902EC Hoogeveen"
+      }
     },
     {
       "id": "grand-cafe-de-rechtbank-appingedam",
@@ -41377,7 +41719,13 @@
       "other_sources": [
         "https://www.visitgroningen.nl/en/locations/3613596683/grandcafe-de-rechtbank"
       ],
-      "original_status": "Vermeld in actuele toeristische gids; dagstatus niet live gecontroleerd"
+      "original_status": "Vermeld in actuele toeristische gids; dagstatus niet live gecontroleerd",
+      "geo": {
+        "lat": 53.3198079,
+        "lon": 6.8583276,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Wijkstraat 38, 9901AJ Appingedam"
+      }
     },
     {
       "id": "twentse-bierbrouwerij-proeflokaal-hengelo",
@@ -41406,7 +41754,13 @@
       "other_sources": [
         "https://www.visittwente.nl/trouwen/8694-twentse-bierbrouwerij-proeflokaal/"
       ],
-      "original_status": "Vermeld in actuele toeristische gids; dagstatus niet live gecontroleerd"
+      "original_status": "Vermeld in actuele toeristische gids; dagstatus niet live gecontroleerd",
+      "geo": {
+        "lat": 52.2470116,
+        "lon": 6.7671235,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Haaksbergerstraat 51, 7554PA Hengelo"
+      }
     },
     {
       "id": "brouwhotel-parkzicht-veendam-20261120",
@@ -41444,7 +41798,13 @@
         "https://www.visitgroningen.nl/nl/locaties/3308380389/brouwhotel-parkzicht"
       ],
       "checked_on": "2026-11-20",
-      "original_status": "Grand café en bierbrouwerij bevestigd door regionale toeristische organisatie; exacte publieksuren café niet vastgesteld."
+      "original_status": "Grand café en bierbrouwerij bevestigd door regionale toeristische organisatie; exacte publieksuren café niet vastgesteld.",
+      "geo": {
+        "lat": 53.106676,
+        "lon": 6.8755127,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Museumplein 3, 9641AD Veendam"
+      }
     },
     {
       "id": "cafe-t-keerpunt-spijkerboor-20261120",
@@ -41483,7 +41843,13 @@
         "https://www.drenthe.nl/locaties/47128155/cafe-t-keerpunt-1"
       ],
       "checked_on": "2026-11-20",
-      "original_status": "Toegang en bier bevestigd; seizoensrooster vergt aanvullende verificatie."
+      "original_status": "Toegang en bier bevestigd; seizoensrooster vergt aanvullende verificatie.",
+      "geo": {
+        "lat": 53.0763772,
+        "lon": 6.7648421,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oostermoer 1, 9656PE Spijkerboor"
+      }
     },
     {
       "id": "cafe-njoy-oldenzaal-20261120",
@@ -41521,7 +41887,13 @@
         "https://www.visittwente.nl/agenda-item/181776/bokbier-proeverij-2026-bij-njoy/"
       ],
       "checked_on": "2026-11-20",
-      "original_status": "Recent publiek bierevenement bevestigd; huidige reguliere openingstijden onbekend."
+      "original_status": "Recent publiek bierevenement bevestigd; huidige reguliere openingstijden onbekend.",
+      "geo": {
+        "lat": 52.3089079,
+        "lon": 6.9269912,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Steenstraat 108, 7571BH Oldenzaal"
+      }
     },
     {
       "id": "cafe-de-brasserie-emmen-20261120",
@@ -41558,7 +41930,13 @@
         "https://www.drenthe.nl/locaties/2160186484/cafe-de-brasserie"
       ],
       "checked_on": "2026-11-20",
-      "original_status": "Alcohol en adres geverifieerd; sluituren onbekend."
+      "original_status": "Alcohol en adres geverifieerd; sluituren onbekend.",
+      "geo": {
+        "lat": 52.7861456,
+        "lon": 6.8939275,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 53, 7811ED Emmen"
+      }
     },
     {
       "id": "de-rode-loper-stadskanaal-20261120",
@@ -41632,7 +42010,13 @@
         "https://brasseriezusenzo.nl/borrel/"
       ],
       "checked_on": "2026-11-20",
-      "original_status": "Adres, publieke horeca, alcohol en gepubliceerde uren via eigen site gecontroleerd; geen live-garantie."
+      "original_status": "Adres, publieke horeca, alcohol en gepubliceerde uren via eigen site gecontroleerd; geen live-garantie.",
+      "geo": {
+        "lat": 52.7869014,
+        "lon": 6.1160106,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Markt 20, 8331HH Steenwijk"
+      }
     },
     {
       "id": "heeren-van-coevorden-20261120",
@@ -41669,7 +42053,13 @@
         "https://www.heerenvancoevorden.nl/"
       ],
       "checked_on": "2026-11-20",
-      "original_status": "Adres, publieke horeca, alcohol en gepubliceerde uren via eigen site gecontroleerd; geen live-garantie."
+      "original_status": "Adres, publieke horeca, alcohol en gepubliceerde uren via eigen site gecontroleerd; geen live-garantie.",
+      "geo": {
+        "lat": 52.6614656,
+        "lon": 6.7409546,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kasteel 1A, 7741GC Coevorden"
+      }
     },
     {
       "id": "bistro-de-opschepper-steenwijk-20261120",
@@ -41706,7 +42096,13 @@
         "https://www.bistrodeopschepper.nl/contact/"
       ],
       "checked_on": "2026-11-20",
-      "original_status": "Adres, publieke horeca, alcohol en gepubliceerde uren via eigen site gecontroleerd; geen live-garantie."
+      "original_status": "Adres, publieke horeca, alcohol en gepubliceerde uren via eigen site gecontroleerd; geen live-garantie.",
+      "geo": {
+        "lat": 52.7865759,
+        "lon": 6.1177988,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Molenstraat 7, 8331HP Steenwijk"
+      }
     },
     {
       "id": "eetcafe-groothuis-emmen-20261120",
@@ -41747,7 +42143,13 @@
       "other_sources": [
         "https://www.drenthe.nl/locaties/3571599996/cafe-groothuis"
       ],
-      "original_status": "Toeristische bron geraadpleegd; niet live gegarandeerd."
+      "original_status": "Toeristische bron geraadpleegd; niet live gegarandeerd.",
+      "geo": {
+        "lat": 52.7898194,
+        "lon": 6.8976567,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Stationsstraat 75, 7811GS Emmen"
+      }
     },
     {
       "id": "melody-barger-oosterveld-20261120",
@@ -41788,7 +42190,13 @@
       "other_sources": [
         "https://www.drenthe.nl/locaties/1303441620/melody"
       ],
-      "original_status": "Toeristische bron geraadpleegd; niet live gegarandeerd."
+      "original_status": "Toeristische bron geraadpleegd; niet live gegarandeerd.",
+      "geo": {
+        "lat": 52.7730269,
+        "lon": 6.9589979,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Splitting 45, 7826CN Emmen"
+      }
     },
     {
       "id": "de-drie-esschen-assen",
@@ -41868,7 +42276,13 @@
       "checked_on": "2026-11-20",
       "website": "https://www.bovenmeestersteenwijk.nl/",
       "other_sources": [],
-      "original_status": "Actueel vermeld op geraadpleegde bron"
+      "original_status": "Actueel vermeld op geraadpleegde bron",
+      "geo": {
+        "lat": 52.7879897,
+        "lon": 6.1130735,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Woldpoort 57, 8331KP Steenwijk"
+      }
     },
     {
       "id": "cafe-hooghoudt-groningen",
@@ -41908,7 +42322,13 @@
       "checked_on": "2026-11-20",
       "website": "https://discovergroningen.com/locatie/cafe-hooghoudt/",
       "other_sources": [],
-      "original_status": "Actueel vermeld op geraadpleegde bron"
+      "original_status": "Actueel vermeld op geraadpleegde bron",
+      "geo": {
+        "lat": 53.2181299,
+        "lon": 6.5675418,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Markt 42, 9711LV Groningen"
+      }
     },
     {
       "id": "cafe-eureka-groningen-20261120",
@@ -41947,7 +42367,13 @@
         "https://www.visitgroningen.nl/nl/locaties/2864553146/cafe-eureka"
       ],
       "checked_on": "2026-11-20",
-      "original_status": "Alcohol, adres en gedeeltelijke beginuren geverifieerd; sluituren onbekend."
+      "original_status": "Alcohol, adres en gedeeltelijke beginuren geverifieerd; sluituren onbekend.",
+      "geo": {
+        "lat": 53.2166702,
+        "lon": 6.5721633,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Gedempte Kattendiep 15, 9711PL Groningen"
+      }
     },
     {
       "country": "Nederland",
@@ -41988,7 +42414,13 @@
       "other_sources": [
         "https://www.visittwente.nl/wat-te-doen/eten-drinken/alle-locaties/10497-pelle-s-bier-eetcafe/"
       ],
-      "closing_notes": "Eigen site dinsdag 23:00, Visit Twente dinsdag 00:00; eigen site leidend."
+      "closing_notes": "Eigen site dinsdag 23:00, Visit Twente dinsdag 00:00; eigen site leidend.",
+      "geo": {
+        "lat": 52.3006295,
+        "lon": 6.8362163,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 9, 7561AB Deurningen"
+      }
     },
     {
       "country": "Nederland",
@@ -42028,7 +42460,13 @@
       "website": "https://www.drenthe.nl/locaties/3456255060/bart-and-bites",
       "other_sources": [
         "https://deals.indebuurt.nl/restaurants/bart-en-bites/heerlijke-high-wine-beer-of-cocktail-bij-barts-en-bites-geniet-van-twee-glazen-wijn-speciaalbier-of-cocktails-naar-keuze-met-een-goedgevulde-borrelplank-jun-2023-drenthe/"
-      ]
+      ],
+      "geo": {
+        "lat": 52.8557777,
+        "lon": 6.4972992,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Domoweg 1, 9411TX Beilen"
+      }
     },
     {
       "country": "Nederland",
@@ -42066,7 +42504,13 @@
       "website": "https://www.cafethecrown.nl/en/contact/",
       "closing_notes": "Eigen contactpagina noemt dagelijks tot 02:00 maar Engelstalige en Nederlandstalige beginuren verschillen; beginuren uit Engelse sectie.",
       "opening_source": "https://www.cafethecrown.nl/en/contact/",
-      "closing_source": "https://www.cafethecrown.nl/en/contact/"
+      "closing_source": "https://www.cafethecrown.nl/en/contact/",
+      "geo": {
+        "lat": 53.215851,
+        "lon": 6.5712982,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Gedempte Zuiderdiep 2, 9711HG Groningen"
+      }
     },
     {
       "country": "Nederland",
@@ -42103,7 +42547,13 @@
       },
       "website": "https://cafe-omejan.nl/",
       "opening_source": "https://cafe-omejan.nl/",
-      "closing_source": "https://cafe-omejan.nl/"
+      "closing_source": "https://cafe-omejan.nl/",
+      "geo": {
+        "lat": 52.5010194,
+        "lon": 6.1099958,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hortensiastraat 32, 8013AE Zwolle"
+      }
     },
     {
       "country": "Nederland",
@@ -42140,7 +42590,13 @@
       },
       "website": "https://cafedekuiperij.nl/contact/",
       "opening_source": "https://cafedekuiperij.nl/contact/",
-      "closing_source": "https://cafedekuiperij.nl/contact/"
+      "closing_source": "https://cafedekuiperij.nl/contact/",
+      "geo": {
+        "lat": 52.5123769,
+        "lon": 6.0911331,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Voorstraat 13, 8011MK Zwolle"
+      }
     },
     {
       "country": "Nederland",
@@ -42182,7 +42638,13 @@
       "other_sources": [
         "https://grandcafezuidlaren.nl/contact-grand-cafe-zuidlaren/",
         "https://grandcafezuidlaren.nl/grand-cafe/menukaart/"
-      ]
+      ],
+      "geo": {
+        "lat": 53.094829,
+        "lon": 6.6867481,
+        "method": "PDOK BAG-adres",
+        "matched_address": "de Millystraat 8, 9471AH Zuidlaren"
+      }
     },
     {
       "country": "Nederland",
@@ -42219,7 +42681,13 @@
       },
       "website": "https://www.drenthe.nl/locaties/4157007074/bij-cosineros",
       "opening_source": "https://www.drenthe.nl/locaties/4157007074/bij-cosineros",
-      "closing_source": "https://www.drenthe.nl/locaties/4157007074/bij-cosineros"
+      "closing_source": "https://www.drenthe.nl/locaties/4157007074/bij-cosineros",
+      "geo": {
+        "lat": 53.0935404,
+        "lon": 6.6854107,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Stationsweg 13, 9471GJ Zuidlaren"
+      }
     },
     {
       "country": "Nederland",
@@ -42257,7 +42725,13 @@
       "website": "https://www.drenthe.nl/locaties/3654530048/koffieplein-zuidlaren",
       "opening_source": "https://www.drenthe.nl/locaties/3654530048/koffieplein-zuidlaren",
       "closing_source": "https://www.drenthe.nl/locaties/3654530048/koffieplein-zuidlaren",
-      "closing_notes": "Seizoensconflict: tekst zegt herfst/winter alleen do–za; gepubliceerde weektabel zegt ma–za. Geen vaste tijden overgenomen."
+      "closing_notes": "Seizoensconflict: tekst zegt herfst/winter alleen do–za; gepubliceerde weektabel zegt ma–za. Geen vaste tijden overgenomen.",
+      "geo": {
+        "lat": 53.0927206,
+        "lon": 6.6844839,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Verlengde Hondsrugstraat 12A, 9471GX Zuidlaren"
+      }
     },
     {
       "id": "herberg-van-es-roderesch",
@@ -42298,7 +42772,13 @@
         "https://www.drenthe.nl/locaties/778992058/herberg-van-es"
       ],
       "checked_on": "2026-11-20",
-      "original_status": "Regionale toeristische bron geraadpleegd 20-11-2026; niet live gecontroleerd."
+      "original_status": "Regionale toeristische bron geraadpleegd 20-11-2026; niet live gecontroleerd.",
+      "geo": {
+        "lat": 53.1165891,
+        "lon": 6.4256154,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdweg 1, 9305TD Roderesch"
+      }
     },
     {
       "id": "othmar-proeflokaal-ootmarsum",
@@ -42339,7 +42819,13 @@
         "https://www.visittwente.nl/overnachten/in-de-stad/46064-othmar-bier/"
       ],
       "checked_on": "2026-11-20",
-      "original_status": "Regionale toeristische bron geraadpleegd 20-11-2026; niet live gecontroleerd."
+      "original_status": "Regionale toeristische bron geraadpleegd 20-11-2026; niet live gecontroleerd.",
+      "geo": {
+        "lat": 52.4048843,
+        "lon": 6.8996484,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Commanderieplein 6, 7631EA Ootmarsum"
+      }
     },
     {
       "id": "graansilo-eten-drinken-groningen-20261120",
@@ -42370,7 +42856,13 @@
         "https://www.visitgroningen.nl/nl/locaties/3055301928/graansilo",
         "https://horecagroningen.nl/gelegenheid/graansilo/"
       ],
-      "original_status": "Publieke borrel en diner bevestigd; exacte sluituren niet bevestigd."
+      "original_status": "Publieke borrel en diner bevestigd; exacte sluituren niet bevestigd.",
+      "geo": {
+        "lat": 53.214919,
+        "lon": 6.5781523,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Griffeweg 4, 9724GG Groningen"
+      }
     },
     {
       "id": "herberg-de-gouden-karper-winsum-20261120",
@@ -42440,7 +42932,13 @@
       "other_sources": [
         "https://www.drenthe.nl/locaties/3788675520/amer-cultureel"
       ],
-      "original_status": "Publieke horeca en bier/wijn bevestigd; vaste sluituren onbekend."
+      "original_status": "Publieke horeca en bier/wijn bevestigd; vaste sluituren onbekend.",
+      "geo": {
+        "lat": 52.9424104,
+        "lon": 6.6124713,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Amen 20, 9446PC Amen"
+      }
     },
     {
       "id": "bistrobar-t-leeuwtje-meppel-20261120",
@@ -42482,7 +42980,13 @@
       "opening_source": "https://leeuwtje-meppel.nl/",
       "opening_checked_on": "2026-11-23",
       "opening_quality": "Eigen website, gecontroleerd 23-11-2026",
-      "opening_notes": "Zondag tegenstrijdig: homepage zegt dagelijks vanaf 11:00, weekrooster zondag 10:00; onbekend gehouden."
+      "opening_notes": "Zondag tegenstrijdig: homepage zegt dagelijks vanaf 11:00, weekrooster zondag 10:00; onbekend gehouden.",
+      "geo": {
+        "lat": 52.6923516,
+        "lon": 6.1972106,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Stationsweg 51, 7941HC Meppel"
+      }
     },
     {
       "id": "cafe-de-hare-majesteit-hoogeveen-20261120",
@@ -42524,7 +43028,13 @@
       ],
       "opening_source": "https://www.cafedeharemajesteit.nl/openingstijden",
       "opening_checked_on": "2026-11-20",
-      "original_status": "Eigen website actief, geen individuele fysieke exploitatiecontrole"
+      "original_status": "Eigen website actief, geen individuele fysieke exploitatiecontrole",
+      "geo": {
+        "lat": 52.72612,
+        "lon": 6.4783,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Kerkstraat 8, 7902CJ Hoogeveen"
+      }
     },
     {
       "id": "dinercafe-soestdijk-groningen-20261120",
@@ -42565,7 +43075,13 @@
       ],
       "opening_source": "https://www.visitgroningen.nl/en/locations/16083495/dinercafe-soestdijk",
       "opening_checked_on": "2026-11-20",
-      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd"
+      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd",
+      "geo": {
+        "lat": 53.2179915,
+        "lon": 6.5627331,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Kromme Elleboog 6, 9712BK Groningen"
+      }
     },
     {
       "id": "iers-restaurant-pub-de-turfsteker-westerbork-20261120",
@@ -42607,7 +43123,13 @@
       ],
       "opening_source": "https://www.drenthe.nl/locaties/2448203711/restaurant-meursinge",
       "opening_checked_on": "2026-11-20",
-      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd"
+      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd",
+      "geo": {
+        "lat": 52.8493861,
+        "lon": 6.615608,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 48, 9431AE Westerbork"
+      }
     },
     {
       "id": "brasserie-diggels-westerbork-20261120",
@@ -42648,7 +43170,13 @@
       ],
       "opening_source": "https://www.drenthe.nl/locaties/370369486/brasserie-diggels",
       "opening_checked_on": "2026-11-20",
-      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd"
+      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd",
+      "geo": {
+        "lat": 52.8502404,
+        "lon": 6.6085653,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 8, 9431AD Westerbork"
+      }
     },
     {
       "id": "cafe-lily-groningen-20261120",
@@ -42689,7 +43217,13 @@
       ],
       "opening_source": "https://www.visitgroningen.nl/nl/locaties/316811464/cafe-lily",
       "opening_checked_on": "2026-11-20",
-      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd"
+      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd",
+      "geo": {
+        "lat": 53.222106,
+        "lon": 6.5599134,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kleine Leliestraat 33, 9712TD Groningen"
+      }
     },
     {
       "id": "eetbar-luke-groningen-20261120",
@@ -42771,7 +43305,13 @@
       ],
       "opening_source": "https://www.visitgroningen.nl/nl/locaties/2349164931/grand-cafe-mr-bakels",
       "opening_checked_on": "2026-11-20",
-      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd"
+      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd",
+      "geo": {
+        "lat": 53.2145516,
+        "lon": 6.5671642,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Gedempte Zuiderdiep 56, 9711HK Groningen"
+      }
     },
     {
       "id": "grand-cafe-museum-de-proefkolonie-frederiksoord-20261120",
@@ -42812,7 +43352,13 @@
       ],
       "opening_source": "https://www.drenthe.nl/locaties/181327644/grand-cafe-museum-de-proefkolonie",
       "opening_checked_on": "2026-11-20",
-      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd"
+      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd",
+      "geo": {
+        "lat": 52.8446955,
+        "lon": 6.1889776,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Majoor van Swietenlaan 1a, 8382CE Frederiksoord"
+      }
     },
     {
       "id": "koffiebar-knus-dokkum-20261120",
@@ -42853,7 +43399,13 @@
       ],
       "opening_source": "https://www.friesland.nl/nl/locaties/4030614729/koffiebar-knus",
       "opening_checked_on": "2026-11-20",
-      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd"
+      "original_status": "Actuele vermelding op regionale toeristische website; fysieke exploitatie niet individueel gecontroleerd",
+      "geo": {
+        "lat": 53.3273742,
+        "lon": 5.999885,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oranjewal 2, 9101JV Dokkum"
+      }
     },
     {
       "id": "gastrobar-onder-de-linden-roden-20261120",
@@ -42895,7 +43447,13 @@
       ],
       "opening_source": "https://hotelonderdelinden.nl/gastrobar-roden/menukaart/",
       "opening_checked_on": "2026-11-20",
-      "original_status": "Eigen website actueel geraadpleegd; fysieke exploitatie niet individueel gecontroleerd"
+      "original_status": "Eigen website actueel geraadpleegd; fysieke exploitatie niet individueel gecontroleerd",
+      "geo": {
+        "lat": 53.1353698,
+        "lon": 6.4321943,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brink 27, 9301JK Roden"
+      }
     },
     {
       "id": "cafe-bij-hammingh-garnwerd-20261120",
@@ -42937,7 +43495,13 @@
       ],
       "opening_source": "https://www.bijhammingh.nl/",
       "opening_checked_on": "2026-11-20",
-      "original_status": "Eigen website actueel geraadpleegd; fysieke exploitatie niet individueel gecontroleerd"
+      "original_status": "Eigen website actueel geraadpleegd; fysieke exploitatie niet individueel gecontroleerd",
+      "geo": {
+        "lat": 53.3052791,
+        "lon": 6.4936324,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hunzeweg 32, 9893PC Garnwerd"
+      }
     },
     {
       "id": "brasserie-de-huuskamer-coevorden-20261121",
@@ -42979,7 +43543,13 @@
       ],
       "opening_source": "https://brasseriedehuuskamer.nl/",
       "opening_checked_on": "2026-11-21",
-      "original_status": "Eigen website gecontroleerd; fysieke exploitatie niet individueel gecontroleerd"
+      "original_status": "Eigen website gecontroleerd; fysieke exploitatie niet individueel gecontroleerd",
+      "geo": {
+        "lat": 52.661437,
+        "lon": 6.7405492,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Markt 19, 7741JM Coevorden"
+      }
     },
     {
       "id": "grand-cafe-vanberesteyn-veendam-20261121",
@@ -43021,7 +43591,13 @@
       ],
       "opening_source": "https://www.grandcafevanberesteyn.nl/",
       "opening_checked_on": "2026-11-21",
-      "original_status": "Alcohol slechts extern gespecificeerd; eigen bevestiging nog gewenst"
+      "original_status": "Alcohol slechts extern gespecificeerd; eigen bevestiging nog gewenst",
+      "geo": {
+        "lat": 53.1074743,
+        "lon": 6.8766055,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Museumplein 5D, 9641AD Veendam"
+      }
     },
     {
       "id": "grand-cafe-centraal-haaksbergen-20261121",
@@ -43063,7 +43639,13 @@
       "checked_on": "2026-11-21",
       "opening_checked_on": "2026-11-21",
       "closing_notes": "Eigen homepage vermeldt 'uiterlijk' bij sluituren; als gepubliceerde bovengrens opgenomen. Donderdag expliciet gesloten.",
-      "original_status": "Eigen website gecontroleerd; exploitatie niet ter plaatse geverifieerd"
+      "original_status": "Eigen website gecontroleerd; exploitatie niet ter plaatse geverifieerd",
+      "geo": {
+        "lat": 52.1547595,
+        "lon": 6.7412914,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Markt 21, 7481HS Haaksbergen"
+      }
     },
     {
       "id": "de-kornuiten-haaksbergen-20261121",
@@ -43104,7 +43686,13 @@
       ],
       "checked_on": "2026-11-21",
       "opening_checked_on": "2026-11-21",
-      "original_status": "Eigen website gecontroleerd; exploitatie niet ter plaatse geverifieerd"
+      "original_status": "Eigen website gecontroleerd; exploitatie niet ter plaatse geverifieerd",
+      "geo": {
+        "lat": 52.1550585,
+        "lon": 6.7418704,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Markt 2, 7481HT Haaksbergen"
+      }
     },
     {
       "id": "stadscafe-roegh-winschoten",
@@ -43187,7 +43775,13 @@
       },
       "opening_source": "https://www.pand147.nl/",
       "opening_quality": "Officiële website",
-      "opening_checked_on": "2026-11-22"
+      "opening_checked_on": "2026-11-22",
+      "geo": {
+        "lat": 53.14516,
+        "lon": 7.034322,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Venne 147, 9671ES Winschoten"
+      }
     },
     {
       "id": "brasserie-bij-erve-erve-hulsbeek-oldenzaal",
@@ -43217,7 +43811,13 @@
       "other_sources": [
         "https://www.hulsbeek.nl/restaurant/",
         "https://www.hulsbeek.nl/arrangementen/halfpensionarrangement/"
-      ]
+      ],
+      "geo": {
+        "lat": 52.3082848,
+        "lon": 6.8871024,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oude Almeloseweg 13, 7576PE Oldenzaal"
+      }
     },
     {
       "id": "de-belgische-keizer-melkmarkt-58-zwolle",
@@ -43259,7 +43859,13 @@
       },
       "opening_source": "https://www.belgischekeizer.nl/contact/",
       "opening_checked_on": "2026-11-23",
-      "opening_quality": "Eigen website, gecontroleerd 23-11-2026"
+      "opening_quality": "Eigen website, gecontroleerd 23-11-2026",
+      "geo": {
+        "lat": 52.5135281,
+        "lon": 6.0900763,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Melkmarkt 58, 8011ME Zwolle"
+      }
     },
     {
       "id": "moeke-vaatstra-zuidwolde-groningen",
@@ -43336,7 +43942,13 @@
       "other_sources": [
         "https://www.uitagenda.nl/locaties/cafe-de-bestemming",
         "https://companyinfo.nl/organisatieprofiel/exploitatie-van-drinkgelegenheden/cafe-de-bestemming-b-v-oldenzaal-42024206-000025790269"
-      ]
+      ],
+      "geo": {
+        "lat": 52.3132804,
+        "lon": 6.9298108,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Marktstraat 5, 7571ED Oldenzaal"
+      }
     },
     {
       "id": "folkingebrew-the-pub-groningen",
@@ -43371,7 +43983,13 @@
       "closing_quality": "Officiële website",
       "closing_source": "https://www.folkingebrew.nl/the-pub/",
       "checked_on": "2026-11-21",
-      "closing_notes": "Weekuren eigen website geraadpleegd 21-11-2026; feestdagen en laatste toegang niet bevestigd."
+      "closing_notes": "Weekuren eigen website geraadpleegd 21-11-2026; feestdagen en laatste toegang niet bevestigd.",
+      "geo": {
+        "lat": 53.2248908,
+        "lon": 6.5635762,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Boterdiep 75, 9712LL Groningen"
+      }
     },
     {
       "id": "baxbier-proeflokaal-groningen",
@@ -43441,7 +44059,13 @@
         "za": "?",
         "zo": "?"
       },
-      "checked_on": "2026-11-21"
+      "checked_on": "2026-11-21",
+      "geo": {
+        "lat": 52.5581279,
+        "lon": 5.916364,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Plantage 7, 8261BV Kampen"
+      }
     },
     {
       "id": "cafe-de-moriaan-kampen",
@@ -43476,7 +44100,13 @@
       "closing_quality": "Officiële website",
       "closing_source": "https://www.moriaankampen.nl/contact/",
       "closing_notes": "Eigen contactpagina 21-11-2026; drankaanbod nader controleren.",
-      "checked_on": "2026-11-21"
+      "checked_on": "2026-11-21",
+      "geo": {
+        "lat": 52.5579028,
+        "lon": 5.9157926,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Boven Nieuwstraat 113, 8261HC Kampen"
+      }
     },
     {
       "id": "dapper-foodcafe-kampen",
@@ -43511,7 +44141,13 @@
       "closing_quality": "Officiële website",
       "closing_source": "https://dapperfoodcafe.nl/",
       "closing_notes": "Eigen website 21-11-2026; feestdagen/laatste toegang onbekend.",
-      "checked_on": "2026-11-21"
+      "checked_on": "2026-11-21",
+      "geo": {
+        "lat": 52.5582039,
+        "lon": 5.9165869,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Plantage 3, 8261BV Kampen"
+      }
     },
     {
       "id": "het-wijnhuis-zwolle",
@@ -43555,7 +44191,13 @@
       "website_checked_on": "2026-11-21",
       "website_provenance": "Eigen website gecontroleerd op 2026-11-21.",
       "original_status": "Exploitantenwebsite; niet live gegarandeerd.",
-      "checked_on": "2026-11-21"
+      "checked_on": "2026-11-21",
+      "geo": {
+        "lat": 52.5112913,
+        "lon": 6.0919214,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Kerkplein 9, 8011PK Zwolle"
+      }
     },
     {
       "id": "woodies-zwolle-zwolle",
@@ -43599,7 +44241,13 @@
       "website_checked_on": "2026-11-21",
       "website_provenance": "Eigen website gecontroleerd op 2026-11-21.",
       "original_status": "Exploitantenwebsite; niet live gegarandeerd.",
-      "checked_on": "2026-11-21"
+      "checked_on": "2026-11-21",
+      "geo": {
+        "lat": 52.5131862,
+        "lon": 6.0910683,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Melkmarkt 34, 8011MD Zwolle"
+      }
     },
     {
       "id": "ensemble-gastro-bar-zwolle",
@@ -43643,7 +44291,13 @@
       "website_checked_on": "2026-11-21",
       "website_provenance": "Eigen website gecontroleerd op 2026-11-21.",
       "original_status": "Exploitantenwebsite; niet live gegarandeerd.",
-      "checked_on": "2026-11-21"
+      "checked_on": "2026-11-21",
+      "geo": {
+        "lat": 52.5105493,
+        "lon": 6.0916425,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Blijmarkt 23, 8011ND Zwolle"
+      }
     },
     {
       "id": "wijn-boer-zwolle",
@@ -43687,7 +44341,13 @@
       "website_checked_on": "2026-11-21",
       "website_provenance": "Eigen website gecontroleerd op 2026-11-21.",
       "original_status": "Exploitantenwebsite; niet live gegarandeerd.",
-      "checked_on": "2026-11-21"
+      "checked_on": "2026-11-21",
+      "geo": {
+        "lat": 52.511254,
+        "lon": 6.0957389,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Samuel Hirschstraat 1, 8011PT Zwolle"
+      }
     },
     {
       "id": "belgisch-cafe-de-pintelier-groningen",
@@ -43728,7 +44388,13 @@
       ],
       "checked_on": "2026-11-22",
       "closing_notes": "Externe gidsen eensluidend over sluituren. Beginuren uit eigen site: ma–do/zo 16:00, vr–za 15:00; gidsen noemen dagelijks 15:00. Eigen site leidend.",
-      "closing_checked_on": "2026-11-22"
+      "closing_checked_on": "2026-11-22",
+      "geo": {
+        "lat": 53.21856,
+        "lon": 6.5617327,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kleine Kromme Elleboog 9, 9712BS Groningen"
+      }
     },
     {
       "id": "cafe-de-pimpelaar-enschede-20261121",
@@ -43771,7 +44437,13 @@
       "other_sources": [
         "https://www.cafedepimpelaar.nl/"
       ],
-      "original_status": "Website gecontroleerd 2026-11-21; geen live garantie."
+      "original_status": "Website gecontroleerd 2026-11-21; geen live garantie.",
+      "geo": {
+        "lat": 52.2209067,
+        "lon": 6.8966884,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oude Markt 22, 7511GB Enschede"
+      }
     },
     {
       "id": "de-hip-deventer-20261121",
@@ -43814,7 +44486,13 @@
       "other_sources": [
         "https://www.dehip.nl/"
       ],
-      "original_status": "Website gecontroleerd 2026-11-21; geen live garantie."
+      "original_status": "Website gecontroleerd 2026-11-21; geen live garantie.",
+      "geo": {
+        "lat": 52.2525282,
+        "lon": 6.1611801,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brink 21, 7411BS Deventer"
+      }
     },
     {
       "id": "brink-assen-bar-restaurant",
@@ -43858,7 +44536,13 @@
       ],
       "website_checked_on": "2026-11-21",
       "checked_on": "2026-11-21",
-      "original_status": "Webbronnen gecontroleerd 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Webbronnen gecontroleerd 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.9940034,
+        "lon": 6.5625664,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brink 15, 9401HT Assen"
+      }
     },
     {
       "id": "nielz-cafe-restaurant-almelo",
@@ -43902,7 +44586,13 @@
       ],
       "website_checked_on": "2026-11-21",
       "checked_on": "2026-11-21",
-      "original_status": "Webbronnen gecontroleerd 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Webbronnen gecontroleerd 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.356661,
+        "lon": 6.6634194,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Marktplein 31, 7607HM Almelo"
+      }
     },
     {
       "id": "grand-cafe-neuf-raalte-20261121",
@@ -43943,7 +44633,13 @@
         "https://grandcafeneuf.nl/contact/"
       ],
       "checked_on": "2026-11-21",
-      "original_status": "Webbron gecontroleerd 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Webbron gecontroleerd 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.3854512,
+        "lon": 6.2750623,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grotestraat 2, 8102CE Raalte"
+      }
     },
     {
       "id": "bar-robuuzt-raalte-20261121",
@@ -43984,7 +44680,13 @@
         "https://bar-robuuzt.nl/"
       ],
       "checked_on": "2026-11-21",
-      "original_status": "Webbron gecontroleerd 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Webbron gecontroleerd 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.3855827,
+        "lon": 6.2755056,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Markt 18, 8102CR Raalte"
+      }
     },
     {
       "id": "lemonade-raalte-raalte-20261121",
@@ -44025,7 +44727,13 @@
         "https://lemonade-raalte.nl/contact/"
       ],
       "checked_on": "2026-11-21",
-      "original_status": "Webbron gecontroleerd 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Webbron gecontroleerd 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.3875901,
+        "lon": 6.2762951,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Stationsstraat 41, 8102EB Raalte"
+      }
     },
     {
       "id": "thijs-en-co-emmen-20261121",
@@ -44109,7 +44817,13 @@
       },
       "opening_source": "https://www.deminnaar.nl/",
       "opening_checked_on": "2026-11-21",
-      "website_checked_on": "2026-11-21"
+      "website_checked_on": "2026-11-21",
+      "geo": {
+        "lat": 53.2228318,
+        "lon": 6.5594045,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kleine Rozenstraat 64, 9712TN Groningen"
+      }
     },
     {
       "id": "grand-cafe-goud-assen-20261121",
@@ -44232,7 +44946,13 @@
         "https://www.cafedesleutel.nl/en/"
       ],
       "checked_on": "2026-11-22",
-      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 53.2190175,
+        "lon": 6.5577785,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Noorderhaven 72, 9712VM Groningen"
+      }
     },
     {
       "id": "cafe-brasserie-de-kater-enschede-20261121",
@@ -44273,7 +44993,13 @@
         "https://www.dekater.com/"
       ],
       "checked_on": "2026-11-21",
-      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.2206682,
+        "lon": 6.8948135,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oude Markt 5, 7511GA Enschede"
+      }
     },
     {
       "id": "de-beiaard-enschede-20261121",
@@ -44314,7 +45040,13 @@
         "https://www.uitinenschede.nl/locaties/de-beiaard"
       ],
       "checked_on": "2026-11-21",
-      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.2205242,
+        "lon": 6.8967044,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oude Markt 24, 7511GB Enschede"
+      }
     },
     {
       "id": "fredgie-s-craftbeer-plantbased-20261121",
@@ -44355,7 +45087,13 @@
         "https://www.drenthe.nl/locaties/4075945505/fredgies"
       ],
       "checked_on": "2026-11-21",
-      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.845612,
+        "lon": 6.3400082,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Dieversluis 2d, 7991RM Dwingeloo"
+      }
     },
     {
       "id": "het-wapen-van-schotland-20261121",
@@ -44396,7 +45134,13 @@
         "https://www.drenthe.nl/locaties/2755092919/het-wapen-van-schotland"
       ],
       "checked_on": "2026-11-21",
-      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.9194107,
+        "lon": 6.5422815,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 1, 9414AA Hooghalen"
+      }
     },
     {
       "id": "cafe-happinezz-borger-20261121",
@@ -44438,7 +45182,13 @@
         "https://www.cafehappinezz.nl/nl/uitgaan"
       ],
       "checked_on": "2026-11-21",
-      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.9257126,
+        "lon": 6.7896389,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kruisstraat 4, 9531JE Borger"
+      }
     },
     {
       "id": "nikkis-dalfsen-20261121",
@@ -44480,7 +45230,13 @@
         "https://www.nikkisdalfsen.nl/arrangementen/"
       ],
       "checked_on": "2026-11-21",
-      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Broncontrole 21-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.5051409,
+        "lon": 6.2611945,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kerkplein 23, 7721AD Dalfsen"
+      }
     },
     {
       "id": "proeflokaal-mout-groningen-20261122",
@@ -44519,7 +45275,13 @@
         "https://www.proeflokaalmout.nl/en/contact/",
         "https://www.proeflokaalmout.nl/about/"
       ],
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "geo": {
+        "lat": 53.2150088,
+        "lon": 6.5675428,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Gedempte Zuiderdiep 43, 9711HB Groningen"
+      }
     },
     {
       "id": "kroeg-van-klaas-groningen-20261122",
@@ -44558,7 +45320,13 @@
         "https://menunu.nl/groningen/kroeg-van-klaas",
         "https://www.visitgroningen.nl/nl/blogs/terrassen-uit-de-buurt"
       ],
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "geo": {
+        "lat": 53.2121551,
+        "lon": 6.5751014,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oosterweg 26, 9724CJ Groningen"
+      }
     },
     {
       "city": "Groningen",
@@ -44601,7 +45369,13 @@
       "closing_source": "https://www.dedriegezusters.nl/nl/bij-de-drie-gezusters/cafe-hoppe",
       "other_sources": [
         "https://www.dedriegezusters.nl/nl/over-ons/de-stiefzusjes"
-      ]
+      ],
+      "geo": {
+        "lat": 53.2182526,
+        "lon": 6.5681979,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Markt 37, 9711LV Groningen"
+      }
     },
     {
       "city": "Groningen",
@@ -44644,7 +45418,13 @@
       "closing_source": "https://www.dedriegezusters.nl/nl/bij-de-drie-gezusters/sports-bar-de-groote-griet",
       "other_sources": [
         "https://www.dedriegezusters.nl/nl/over-ons/de-stiefzusjes"
-      ]
+      ],
+      "geo": {
+        "lat": 53.2182526,
+        "lon": 6.5681979,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Markt 37, 9711LV Groningen"
+      }
     },
     {
       "city": "Groningen",
@@ -44687,7 +45467,13 @@
       "website": "https://www.dedriegezusters.nl/nl/over-ons",
       "other_sources": [
         "https://www.dedriegezusters.nl/nl/over-ons/de-stiefzusjes"
-      ]
+      ],
+      "geo": {
+        "lat": 53.2182445,
+        "lon": 6.5679862,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Markt 39, 9711LV Groningen"
+      }
     },
     {
       "city": "Emmen",
@@ -44730,7 +45516,13 @@
       "closing_source": "",
       "other_sources": [
         "https://stadscafededriepaardjes.com/over-ons/"
-      ]
+      ],
+      "geo": {
+        "lat": 52.7862962,
+        "lon": 6.8940957,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 55A, 7811ED Emmen"
+      }
     },
     {
       "id": "cafe-de-karre-tuk-20261122",
@@ -44768,7 +45560,13 @@
       "closing_notes": "Eigen site noemt café dagelijks 10:30–00:00; evenementavonden kunnen afwijken. Cafetaria en terras hebben afzonderlijke uren.",
       "website": "https://dekarre.nl/",
       "other_sources": [],
-      "original_status": "Café en bieraanbod op eigen site bevestigd; standaarduren expliciet gepubliceerd."
+      "original_status": "Café en bieraanbod op eigen site bevestigd; standaarduren expliciet gepubliceerd.",
+      "geo": {
+        "lat": 52.7969484,
+        "lon": 6.0952277,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Tukseweg 186, 8334RX Tuk"
+      }
     },
     {
       "id": "huis-de-beurs-groningen-20261122",
@@ -44889,7 +45687,13 @@
       "other_sources": [],
       "checked_on": "2026-11-22",
       "opening_checked_on": "2026-11-22",
-      "closing_notes": "Reguliere weekuren volgens eigen website; evenementafwijkingen mogelijk."
+      "closing_notes": "Reguliere weekuren volgens eigen website; evenementafwijkingen mogelijk.",
+      "geo": {
+        "lat": 52.7822687,
+        "lon": 6.8954654,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Matissepassage 16, 7811DT Emmen"
+      }
     },
     {
       "id": "grand-cafe-lubeck-zwolle",
@@ -44922,7 +45726,12 @@
         "https://www.lubeck.nl/reserveren/"
       ],
       "original_status": "Actuele website gecontroleerd; geen live beschikbaarheid",
-      "geo": null,
+      "geo": {
+        "lat": 52.5035352,
+        "lon": 6.0905542,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Lübeckplein 14, 8017JZ Zwolle"
+      },
       "opening": {
         "ma": "10:00",
         "di": "10:00",
@@ -45009,7 +45818,12 @@
         "https://oblomov-by-jk.nl/"
       ],
       "original_status": "Actuele website gecontroleerd; geen live beschikbaarheid",
-      "geo": null
+      "geo": {
+        "lat": 53.2182552,
+        "lon": 6.5697505,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Poelestraat 11, 9711PG Groningen"
+      }
     },
     {
       "id": "chaplins-pub-groningen",
@@ -45041,7 +45855,12 @@
         "https://www.chaplinspub.nl/"
       ],
       "original_status": "Actuele website gecontroleerd; geen live beschikbaarheid",
-      "geo": null
+      "geo": {
+        "lat": 53.2146301,
+        "lon": 6.5659599,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Gedempte Zuiderdiep 73, 9711HC Groningen"
+      }
     },
     {
       "id": "cafe-t-beugeltje-zwolle-20261122",
@@ -45083,7 +45902,12 @@
         "https://www.visitzwolle.com/wat-te-doen/uitgaan/28239-cafe-t-beugeltje/"
       ],
       "checked_on": "2026-11-22",
-      "geo": null
+      "geo": {
+        "lat": 52.5142469,
+        "lon": 6.0945337,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Krabbestraat 63, 8011TX Zwolle"
+      }
     },
     {
       "id": "cafe-der-witz-groningen",
@@ -45125,7 +45949,13 @@
         "https://discovergroningen.com/locatie/cafe-der-witz/",
         "https://horecagroningen.nl/gelegenheid/cafe-der-witz/"
       ],
-      "original_status": "Broncontrole 22-11-2026; geen live-garantie."
+      "original_status": "Broncontrole 22-11-2026; geen live-garantie.",
+      "geo": {
+        "lat": 53.2179855,
+        "lon": 6.5671418,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Markt 47, 9711LX Groningen"
+      }
     },
     {
       "id": "cafe-de-singelier-groningen",
@@ -45167,7 +45997,13 @@
         "https://discovergroningen.com/en/location/cafe-de-singelier/",
         "https://www.cylex.nl/bedrijf/caf%C3%A9-singelier-10733842.html"
       ],
-      "original_status": "Broncontrole 22-11-2026; geen live-garantie."
+      "original_status": "Broncontrole 22-11-2026; geen live-garantie.",
+      "geo": {
+        "lat": 53.1995559,
+        "lon": 6.5829854,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Coendersweg 44, 9722GH Groningen"
+      }
     },
     {
       "id": "cafe-de-kale-jonker-groningen",
@@ -45210,7 +46046,13 @@
         "https://menunu.nl/groningen/de-kale-jonker",
         "https://www.cylex.nl/bedrijf/caf%C3%A9-de-kale-jonker-12152935.html"
       ],
-      "original_status": "Broncontrole 22-11-2026; geen live-garantie."
+      "original_status": "Broncontrole 22-11-2026; geen live-garantie.",
+      "geo": {
+        "lat": 53.214634,
+        "lon": 6.5621331,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Gedempte Zuiderdiep 148, 9711HN Groningen"
+      }
     },
     {
       "id": "stadscafe-bij-zon-assen",
@@ -45251,7 +46093,13 @@
       "other_sources": [
         "https://stadscafebijzon.nl/reserveren/"
       ],
-      "original_status": "Broncontrole 22-11-2026; geen live-garantie."
+      "original_status": "Broncontrole 22-11-2026; geen live-garantie.",
+      "geo": {
+        "lat": 52.9936078,
+        "lon": 6.5607534,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Markt 18, 9401GT Assen"
+      }
     },
     {
       "id": "restaurant-de-westerburcht-westerbork-20261122",
@@ -45293,7 +46141,13 @@
         "https://www.drenthe.nl/locaties/3089220406/restaurant-abdij-de-westerburcht"
       ],
       "checked_on": "2026-11-22",
-      "original_status": "Broncontrole 22-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Broncontrole 22-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.8498546,
+        "lon": 6.6084952,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 7, 9431AB Westerbork"
+      }
     },
     {
       "id": "cafe-de-bres-groningen-20261122",
@@ -45333,7 +46187,13 @@
         "https://www.allebiz.nl/de-bres_3o-050-280-7102"
       ],
       "checked_on": "2026-11-22",
-      "original_status": "Publieke horeca bevestigd door lokale locatiegids; actuele live-openstatus niet afzonderlijk vastgesteld."
+      "original_status": "Publieke horeca bevestigd door lokale locatiegids; actuele live-openstatus niet afzonderlijk vastgesteld.",
+      "geo": {
+        "lat": 53.2237266,
+        "lon": 6.5536078,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grachtstraat 71, 9717HL Groningen"
+      }
     },
     {
       "id": "new-cafe-image-assen-20261122",
@@ -45376,7 +46236,12 @@
         "https://fr.restaurantguru.com/New-Cafe-Image-Assen"
       ],
       "original_status": "Eigen website actief en beschrijft lopende evenementen; actuele exploitatie bevestigd",
-      "geo": null
+      "geo": {
+        "lat": 52.9959623,
+        "lon": 6.5644216,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Rolderstraat 8A, 9401AS Assen"
+      }
     },
     {
       "id": "cafe-vrienden-van-vroeger-deventer-20261122",
@@ -45416,7 +46281,13 @@
       "opening_checked_on": "2026-11-22",
       "closing_checked_on": "2026-11-22",
       "closing_notes": "Winter november–maart: woensdag gesloten, ma–vr vanaf 11:00; bron geeft voor andere dagen reguliere uren. Laatste toegang onbekend.",
-      "other_sources": []
+      "other_sources": [],
+      "geo": {
+        "lat": 52.2512775,
+        "lon": 6.1544457,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Kerkhof 23, 7411KV Deventer"
+      }
     },
     {
       "id": "zus-bar-kitchen-deventer-20261122",
@@ -45457,7 +46328,13 @@
       "other_sources": [
         "https://zusbarkitchen.nl/menukaart/"
       ],
-      "original_status": "Eigen website met actuele openingstijden, wijnkaart en publiek toegankelijk borrelconcept."
+      "original_status": "Eigen website met actuele openingstijden, wijnkaart en publiek toegankelijk borrelconcept.",
+      "geo": {
+        "lat": 52.2513209,
+        "lon": 6.1603836,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brink 37, 7411BT Deventer"
+      }
     },
     {
       "id": "cafe-de-beestenmarkt-deventer-20261122",
@@ -45499,7 +46376,13 @@
         "https://cafedebeestenmarkt.nl/zaalverhuur/",
         "https://zoek.officielebekendmakingen.nl/gmb-2025-533703.html"
       ],
-      "original_status": "Actieve eigen site; gemeentelijke Alcoholwet-aanvraag 2025 is slechts aanvraag, geen verleende vergunning."
+      "original_status": "Actieve eigen site; gemeentelijke Alcoholwet-aanvraag 2025 is slechts aanvraag, geen verleende vergunning.",
+      "geo": {
+        "lat": 52.2569681,
+        "lon": 6.1659771,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Rozengaarderweg 2A, 7416BN Deventer"
+      }
     },
     {
       "id": "cafe-de-bisschop-deventer-20261122",
@@ -45539,7 +46422,13 @@
       "opening_checked_on": "2026-11-22",
       "closing_checked_on": "2026-11-22",
       "closing_notes": "Gepubliceerde weekuren; laatste toegang onbekend. Afwijkingen bij evenementen/feestdagen mogelijk.",
-      "other_sources": []
+      "other_sources": [],
+      "geo": {
+        "lat": 52.2527833,
+        "lon": 6.1611705,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brink 17, 7411BR Deventer"
+      }
     },
     {
       "id": "bar-bistro-de-rode-kater-deventer-20261122",
@@ -45659,7 +46548,13 @@
       "opening_checked_on": "2026-11-22",
       "closing_checked_on": "2026-11-22",
       "closing_notes": "Gepubliceerde weekuren; laatste toegang onbekend. Afwijkingen bij evenementen/feestdagen mogelijk.",
-      "other_sources": []
+      "other_sources": [],
+      "geo": {
+        "lat": 52.2519298,
+        "lon": 6.1591242,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kleine Overstraat 85, 7411JK Deventer"
+      }
     },
     {
       "id": "lekker-zwols-zwolle-20261123",
@@ -45701,7 +46596,13 @@
       ],
       "checked_on": "2026-11-23",
       "closing_notes": "Dinsdag op eigen homepage geopend maar op eigen reserveringspagina gesloten: beide tijden onbekend gehouden. Keukentijden niet als caféuren gebruikt.",
-      "original_status": "Eigen website actueel bereikbaar; niet live gegarandeerd."
+      "original_status": "Eigen website actueel bereikbaar; niet live gegarandeerd.",
+      "geo": {
+        "lat": 52.5119718,
+        "lon": 6.0951383,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oude Vismarkt 31, 8011TA Zwolle"
+      }
     },
     {
       "id": "hessels-cafe-zwolle-20261123",
@@ -45741,7 +46642,13 @@
         "https://gastvrijzwolle.nl/deelnemers/hessels-cafe"
       ],
       "checked_on": "2026-11-23",
-      "original_status": "Eigen website actueel bereikbaar; niet live gegarandeerd."
+      "original_status": "Eigen website actueel bereikbaar; niet live gegarandeerd.",
+      "geo": {
+        "lat": 52.5122967,
+        "lon": 6.0889852,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Korte Kamperstraat 26, 8011MP Zwolle"
+      }
     },
     {
       "id": "t-schippershuus-hoogeveen-20261123",
@@ -45782,7 +46689,13 @@
       ],
       "checked_on": "2026-11-23",
       "closing_notes": "Laatste toegang onbekend. Vrijdag koopavond kan volgens bron tot 21:00 duren; geen gegarandeerd vast sluituur voor die uitzondering.",
-      "original_status": "Drenthe.nl noemt actuele exploitatie; niet live gegarandeerd."
+      "original_status": "Drenthe.nl noemt actuele exploitatie; niet live gegarandeerd.",
+      "geo": {
+        "lat": 52.7206792,
+        "lon": 6.4776763,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 254, 7901JZ Hoogeveen"
+      }
     },
     {
       "id": "brasserie-dunnik-zwolle-20261123",
@@ -45866,7 +46779,13 @@
       "checked_on": "2026-11-23",
       "closing_notes": "Begintijden eigen website leidend; sluituren afkomstig van Visit Groningen, eigen site vermeldt geen sluituren. Laatste toegang onbekend.",
       "original_status": "Toeristische bron geraadpleegd; actuele opening niet live gegarandeerd.",
-      "alcohol_source": "https://buckshotcafe.nl/"
+      "alcohol_source": "https://buckshotcafe.nl/",
+      "geo": {
+        "lat": 53.2145116,
+        "lon": 6.5670408,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Gedempte Zuiderdiep 58, 9711HK Groningen"
+      }
     },
     {
       "id": "rabenhaupt-groningen-20261123",
@@ -45907,7 +46826,13 @@
       ],
       "checked_on": "2026-11-23",
       "closing_notes": "Laatste toegang onbekend.",
-      "original_status": "Toeristische bron geraadpleegd; actuele opening niet live gegarandeerd."
+      "original_status": "Toeristische bron geraadpleegd; actuele opening niet live gegarandeerd.",
+      "geo": {
+        "lat": 53.2158404,
+        "lon": 6.5702985,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Gedempte Zuiderdiep 7, 9711HA Groningen"
+      }
     },
     {
       "id": "t-swolsch-cafe-zwolle-20261123",
@@ -45948,7 +46873,13 @@
       ],
       "checked_on": "2026-11-23",
       "closing_notes": "Laatste toegang onbekend.",
-      "original_status": "Toeristische bron geraadpleegd; actuele opening niet live gegarandeerd."
+      "original_status": "Toeristische bron geraadpleegd; actuele opening niet live gegarandeerd.",
+      "geo": {
+        "lat": 52.5129217,
+        "lon": 6.0910038,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Melkmarkt 37, 8011MB Zwolle"
+      }
     },
     {
       "id": "de-zwetser-emmen-20261123",
@@ -45990,7 +46921,13 @@
         "https://dezwetser.nl/contact/"
       ],
       "checked_on": "2026-11-23",
-      "closing_notes": "Contactpagina publiceert sluituren maar andere pagina's geven afwijkende begintijden en alleen 'vanaf'; daarom sluituren voorlopig onbekend. Ma, di en vr beginnen tegenstrijdig op eigen pagina's."
+      "closing_notes": "Contactpagina publiceert sluituren maar andere pagina's geven afwijkende begintijden en alleen 'vanaf'; daarom sluituren voorlopig onbekend. Ma, di en vr beginnen tegenstrijdig op eigen pagina's.",
+      "geo": {
+        "lat": 52.7860563,
+        "lon": 6.8938307,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Marktplein 1, 7811AM Emmen"
+      }
     },
     {
       "id": "cafe-the-corner-kampen-20261123",
@@ -46102,7 +47039,13 @@
       "checked_on": "2026-11-23",
       "opening_checked_on": "2026-11-23",
       "closing_checked_on": "2026-11-23",
-      "original_status": "Actuele vermelding met adres, publiek café, bier en weekuren in stadsgids; live exploitatie niet onafhankelijk gecontroleerd."
+      "original_status": "Actuele vermelding met adres, publiek café, bier en weekuren in stadsgids; live exploitatie niet onafhankelijk gecontroleerd.",
+      "geo": {
+        "lat": 52.2520468,
+        "lon": 6.1536383,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Nieuwe Markt 4, 7411PA Deventer"
+      }
     },
     {
       "id": "eetcafe-lambik-groningen-20261123",
@@ -46145,7 +47088,13 @@
       ],
       "checked_on": "2026-11-23",
       "opening_checked_on": "2026-11-23",
-      "original_status": "Officiële website actief en lokale horeca-/toeristische gidsen vermelden exploitatie; niet fysiek gecontroleerd."
+      "original_status": "Officiële website actief en lokale horeca-/toeristische gidsen vermelden exploitatie; niet fysiek gecontroleerd.",
+      "geo": {
+        "lat": 53.2227294,
+        "lon": 6.5558715,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Grote Kruisstraat 73, 9712TR Groningen"
+      }
     },
     {
       "id": "mimik-eten-en-drinken-deventer-20261123",
@@ -46226,7 +47175,13 @@
       "closing_quality": "Officiële DAVO website; laatste toegang onbekend",
       "checked_on": "2026-11-23",
       "opening_checked_on": "2026-11-23",
-      "original_status": "Actuele exploitatie volgens officiële proeflokaalpagina; niet fysiek gecontroleerd."
+      "original_status": "Actuele exploitatie volgens officiële proeflokaalpagina; niet fysiek gecontroleerd.",
+      "geo": {
+        "lat": 52.2498464,
+        "lon": 6.1614975,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Sluisstraat 6, 7411EG Deventer"
+      }
     },
     {
       "id": "cafe-koos-zwolle-20261123",
@@ -46265,7 +47220,13 @@
         "https://www.visitzwolle.com/nachtleven/locaties/46102-cafe-koos/"
       ],
       "original_status": "VisitZwolle actuele locatievermelding gecontroleerd 2026-11-23; live exploitatie niet afzonderlijk bevestigd.",
-      "checked_on": "2026-11-23"
+      "checked_on": "2026-11-23",
+      "geo": {
+        "lat": 52.5109849,
+        "lon": 6.0954017,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Nieuwe Markt 11, 8011PE Zwolle"
+      }
     },
     {
       "id": "cafe-lou-deventer-20261123",
@@ -46304,7 +47265,13 @@
       "other_sources": [
         "https://www.deventer.info/horeca/lunchen/38437-cafe-lou/"
       ],
-      "original_status": "Actueel vermeld in toeristische stadsgids."
+      "original_status": "Actueel vermeld in toeristische stadsgids.",
+      "geo": {
+        "lat": 52.2526846,
+        "lon": 6.1571516,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kleine Overstraat 9, 7411JH Deventer"
+      }
     },
     {
       "id": "smaaq-groningen-20261123",
@@ -46343,7 +47310,13 @@
       "original_status": "Als nieuw concept op bestaande locatie vermeld door Discover Groningen; geen aparte exploitatieverificatie.",
       "other_sources": [
         "https://discovergroningen.com/locatie/smaaq/"
-      ]
+      ],
+      "geo": {
+        "lat": 53.2166302,
+        "lon": 6.5580816,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Astraat 13, 9718CP Groningen"
+      }
     },
     {
       "id": "de-heren-van-de-rechter-steenwijk-20261123",
@@ -46383,7 +47356,13 @@
         "https://www.deherenvanderechter.nl/portfolio_category/drink-cocktail/",
         "https://www.visitweerribbenwieden.com/wat-te-doen/uit-eten/restaurants/36847-de-heren-van-de-rechter/"
       ],
-      "original_status": "Actuele exploitatie ondersteund door officiële website."
+      "original_status": "Actuele exploitatie ondersteund door officiële website.",
+      "geo": {
+        "lat": 52.7867604,
+        "lon": 6.1170311,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Markt 72, 8331HK Steenwijk"
+      }
     },
     {
       "id": "restaurant-wielens-noord-sleen-20261123",
@@ -46424,7 +47403,13 @@
         "https://zalencentrumwielens.nl/direct-reserveren/",
         "https://zalencentrumwielens.nl/contact/"
       ],
-      "original_status": "Actuele eigen website publiceert reserveringen en openingstijden."
+      "original_status": "Actuele eigen website publiceert reserveringen en openingstijden.",
+      "geo": {
+        "lat": 52.793187,
+        "lon": 6.8004185,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Dorpsstraat 19, 7846AS Noord-Sleen"
+      }
     },
     {
       "id": "cafe-ossenvoort-enschede-20261123",
@@ -46463,7 +47448,13 @@
       "other_sources": [],
       "checked_on": "2026-11-23",
       "opening_checked_on": "2026-11-23",
-      "closing_notes": "Zaterdag na 20:00 uitsluitend besloten feesten; geen publieke toegang dan."
+      "closing_notes": "Zaterdag na 20:00 uitsluitend besloten feesten; geen publieke toegang dan.",
+      "geo": {
+        "lat": 52.2169471,
+        "lon": 6.8678093,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Poolmansweg 71, 7545LM Enschede"
+      }
     },
     {
       "id": "speciaalbiercafe-de-vluchte-enschede-20261123",
@@ -46502,7 +47493,13 @@
       "other_sources": [],
       "checked_on": "2026-11-23",
       "opening_checked_on": "2026-11-23",
-      "closing_notes": "Maandag en donderdag uitsluitend op aanvraag, dus geen vaste publieke opening; laatste vrijdag van de maand vanaf 16:00."
+      "closing_notes": "Maandag en donderdag uitsluitend op aanvraag, dus geen vaste publieke opening; laatste vrijdag van de maand vanaf 16:00.",
+      "geo": {
+        "lat": 52.2280838,
+        "lon": 6.89982,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oldenzaalsestraat 153A, 7523AA Enschede"
+      }
     },
     {
       "id": "stadscafe-blauw-enschede-20261123",
@@ -46543,7 +47540,13 @@
       ],
       "checked_on": "2026-11-23",
       "opening_checked_on": "2026-11-23",
-      "closing_notes": "Reguliere openingstijden volgens eigen contactpagina; laatste toegang onbekend."
+      "closing_notes": "Reguliere openingstijden volgens eigen contactpagina; laatste toegang onbekend.",
+      "geo": {
+        "lat": 52.2212028,
+        "lon": 6.8955408,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oude Markt 12, 7511GA Enschede"
+      }
     },
     {
       "id": "cafe-het-bolwerk-enschede-20261123",
@@ -46582,7 +47585,13 @@
       "other_sources": [],
       "checked_on": "2026-11-23",
       "opening_checked_on": "2026-11-23",
-      "closing_notes": "Weekuren volgens toeristische stadsgids; officiële website niet als actuele urenbron geverifieerd."
+      "closing_notes": "Weekuren volgens toeristische stadsgids; officiële website niet als actuele urenbron geverifieerd.",
+      "geo": {
+        "lat": 52.2214339,
+        "lon": 6.895058,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Stadsgravenstraat 21, 7511EP Enschede"
+      }
     },
     {
       "id": "stanislaus-brewskovitch-brewpub-enschede-20261123",
@@ -46624,7 +47633,13 @@
         "https://www.stanislausbrewskovitch.nl/reservation/"
       ],
       "checked_on": "2026-11-23",
-      "original_status": "Actuele eigen brewpubpagina en vacaturepagina geraadpleegd 23-11-2026; geen live-openstatus bevestigd."
+      "original_status": "Actuele eigen brewpubpagina en vacaturepagina geraadpleegd 23-11-2026; geen live-openstatus bevestigd.",
+      "geo": {
+        "lat": 52.2212872,
+        "lon": 6.8967214,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Stadsgravenstraat 59, 7511ER Enschede"
+      }
     },
     {
       "id": "arnhem-cafe-eijck-20261123",
@@ -46663,7 +47678,13 @@
       "website": "https://www.cafeeijckarnhem.nl/",
       "other_sources": [],
       "original_status": "Eigen actuele website toont exploitatie en reguliere weekuren.",
-      "checked_on": "2026-11-23"
+      "checked_on": "2026-11-23",
+      "geo": {
+        "lat": 51.9828998,
+        "lon": 5.9091773,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Bovenbeekstraat 28, 6811CV Arnhem"
+      }
     },
     {
       "id": "arnhem-cafe-t-moortgat-20261123",
@@ -46702,7 +47723,13 @@
       "website": "https://www.moortgat.nl/",
       "other_sources": [],
       "original_status": "Eigen actuele website toont exploitatie en reguliere weekuren.",
-      "checked_on": "2026-11-23"
+      "checked_on": "2026-11-23",
+      "geo": {
+        "lat": 51.9825906,
+        "lon": 5.9086107,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Ruiterstraat 35, 6811CP Arnhem"
+      }
     },
     {
       "id": "arnhem-cafe-vrijdag-20261123",
@@ -46741,7 +47768,13 @@
       "website": "https://cafevrijdag.nl/",
       "other_sources": [],
       "original_status": "Eigen actuele website toont exploitatie en reguliere weekuren.",
-      "checked_on": "2026-11-23"
+      "checked_on": "2026-11-23",
+      "geo": {
+        "lat": 51.9820677,
+        "lon": 5.9151956,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Velperbuitensingel 21A, 6828CV Arnhem"
+      }
     },
     {
       "id": "cafe-de-schoof-arnhem",
@@ -46783,7 +47816,13 @@
         "zo": "16:00"
       },
       "opening_source": "https://intoarnhem.nl/locatie/cafe-de-schoof/",
-      "opening_checked_on": "2026-11-23"
+      "opening_checked_on": "2026-11-23",
+      "geo": {
+        "lat": 51.9823083,
+        "lon": 5.904126,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Korenmarkt 37, 6811GW Arnhem"
+      }
     },
     {
       "id": "cafe-arnhem-arnhem",
@@ -46825,7 +47864,13 @@
         "zo": "10:00"
       },
       "opening_source": "https://intoarnhem.nl/locatie/cafe-arnhem/",
-      "opening_checked_on": "2026-11-23"
+      "opening_checked_on": "2026-11-23",
+      "geo": {
+        "lat": 51.9827254,
+        "lon": 5.9047517,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Korenmarkt 18, 6811GV Arnhem"
+      }
     },
     {
       "id": "cafe-stout-arnhem",
@@ -46867,7 +47912,13 @@
         "zo": "15:00"
       },
       "opening_source": "https://intoarnhem.nl/locatie/cafe-stout/",
-      "opening_checked_on": "2026-11-23"
+      "opening_checked_on": "2026-11-23",
+      "geo": {
+        "lat": 51.9826959,
+        "lon": 5.9040884,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Korenmarkt 10, 6811GV Arnhem"
+      }
     },
     {
       "id": "davo-proeflokaal-arnhem-arnhem",
@@ -46909,7 +47960,13 @@
         "zo": "15:00"
       },
       "opening_source": "https://intoarnhem.nl/locatie/davo-proeflokaal/",
-      "opening_checked_on": "2026-11-23"
+      "opening_checked_on": "2026-11-23",
+      "geo": {
+        "lat": 51.9782246,
+        "lon": 5.9047346,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Rijnkade 41, 6811HA Arnhem"
+      }
     },
     {
       "id": "shooters-arnhem-arnhem",
@@ -46951,7 +48008,13 @@
         "zo": "?"
       },
       "opening_source": "https://intoarnhem.nl/locatie/shooters/",
-      "opening_checked_on": "2026-11-23"
+      "opening_checked_on": "2026-11-23",
+      "geo": {
+        "lat": 51.982287,
+        "lon": 5.9040246,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Korenmarkt 39, 6811GW Arnhem"
+      }
     },
     {
       "id": "bar-favourite-arnhem",
@@ -46993,7 +48056,13 @@
         "zo": "18:00"
       },
       "opening_source": "https://intoarnhem.nl/locatie/favourite/",
-      "opening_checked_on": "2026-11-23"
+      "opening_checked_on": "2026-11-23",
+      "geo": {
+        "lat": 51.982701,
+        "lon": 5.9044387,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Korenmarkt 14, 6811GV Arnhem"
+      }
     },
     {
       "id": "cafe-piet-huisman-nijmegen",
@@ -47077,7 +48146,13 @@
         "zo": "11:00"
       },
       "opening_source": "https://www.cafededeut.nl/",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 51.8453132,
+        "lon": 5.8643282,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Koningstraat 36, 6511LB Nijmegen"
+      }
     },
     {
       "id": "cafe-samson-nijmegen",
@@ -47119,7 +48194,13 @@
         "zo": "12:00"
       },
       "opening_source": "https://www.intonijmegen.com/locaties/2776692657/cafe-samson",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 51.8466446,
+        "lon": 5.8620904,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Houtstraat 4, 6511JN Nijmegen"
+      }
     },
     {
       "id": "cafe-van-ouds-nijmegen",
@@ -47161,7 +48242,13 @@
         "zo": "?"
       },
       "opening_source": "https://cafevanoudsnijmegen.nl/",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 51.846904,
+        "lon": 5.862703,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Augustijnenstraat 33, 6511KD Nijmegen"
+      }
     },
     {
       "id": "cafe-van-rijn-nijmegen",
@@ -47203,7 +48290,13 @@
         "zo": "—"
       },
       "opening_source": "https://cafe-vanrijn.nl/",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 51.8433203,
+        "lon": 5.8612453,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Molenstraat 103A, 6511HD Nijmegen"
+      }
     },
     {
       "id": "cafe-atlanta-arnhem",
@@ -47245,7 +48338,13 @@
         "zo": "16:00"
       },
       "opening_source": "https://www.cafe-atlanta.nl/",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 51.9893676,
+        "lon": 5.9156167,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Staringplein 40, 6821DT Arnhem"
+      }
     },
     {
       "id": "cafe-classen-arnhem",
@@ -47287,7 +48386,13 @@
         "zo": "14:00"
       },
       "opening_source": "https://www.cafeclassen.nl/",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 51.9812972,
+        "lon": 5.9112857,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Beekstraat 25, 6811DV Arnhem"
+      }
     },
     {
       "id": "cafe-de-plak-nijmegen",
@@ -47329,7 +48434,13 @@
         "zo": "12:00"
       },
       "opening_source": "https://www.cafedeplak.nl/contact",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 51.8454912,
+        "lon": 5.8613483,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Bloemerstraat 90, 6511EM Nijmegen"
+      }
     },
     {
       "id": "de-hemel-nijmegen",
@@ -47371,7 +48482,13 @@
         "zo": "12:00"
       },
       "opening_source": "https://restaurantdehemel.nl/en/opening-hours/",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 51.8487948,
+        "lon": 5.8642632,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Franseplaats 1, 6511VS Nijmegen"
+      }
     },
     {
       "id": "cafe-de-herberg-ommen",
@@ -47413,7 +48530,13 @@
         "zo": "13:00"
       },
       "opening_source": "https://deherbergommen.nl/",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 52.5187519,
+        "lon": 6.4229484,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brugstraat 27, 7731CV Ommen"
+      }
     },
     {
       "id": "cafe-de-blonde-pater-nijmegen",
@@ -47455,7 +48578,13 @@
         "zo": "09:30"
       },
       "opening_source": "https://blondepater.nl/",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 51.8473773,
+        "lon": 5.8616429,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Houtstraat 62, 6511JP Nijmegen"
+      }
     },
     {
       "id": "cafe-de-opera-nijmegen",
@@ -47497,7 +48626,13 @@
         "zo": "11:00"
       },
       "opening_source": "https://cafedeopera.nl/contact/",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 51.8453568,
+        "lon": 5.8643669,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Koningstraat 34, 6511LB Nijmegen"
+      }
     },
     {
       "id": "cafe-jos-nijmegen",
@@ -47537,7 +48672,13 @@
         "zo": "14:00"
       },
       "opening_source": "https://www.cafejos.nl/contact",
-      "opening_checked_on": "2026-11-24"
+      "opening_checked_on": "2026-11-24",
+      "geo": {
+        "lat": 51.8361658,
+        "lon": 5.8782249,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Daalseweg 309, 6523CA Nijmegen"
+      }
     },
     {
       "id": "cafe-faber-nijmegen",
@@ -47664,7 +48805,13 @@
       "opening_source": "https://www.intonijmegen.com/locaties/1375128479/cafe-de-mug",
       "opening_checked_on": "2026-11-24",
       "original_status": "Actuele online bron; niet ter plaatse gecontroleerd.",
-      "features": "Centrum"
+      "features": "Centrum",
+      "geo": {
+        "lat": 51.8455433,
+        "lon": 5.8641771,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Pauwelstraat 9, 6511KW Nijmegen"
+      }
     },
     {
       "id": "cafe-de-fuik-nijmegen",
@@ -47707,7 +48854,13 @@
       "opening_source": "https://www.cafedefuik.nl/contact/",
       "opening_checked_on": "2026-11-24",
       "original_status": "Actuele online bron; niet ter plaatse gecontroleerd.",
-      "features": "Centrum"
+      "features": "Centrum",
+      "geo": {
+        "lat": 51.8437538,
+        "lon": 5.8608595,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Eerste Walstraat 6, 6511GG Nijmegen"
+      }
     },
     {
       "id": "cafe-de-bank-veendam",
@@ -47749,7 +48902,13 @@
       "closing_quality": "Eigen website",
       "checked_on": "2026-11-24",
       "opening_checked_on": "2026-11-24",
-      "original_status": "Actuele eigen website met regulier weekrooster; niet ter plaatse gecontroleerd."
+      "original_status": "Actuele eigen website met regulier weekrooster; niet ter plaatse gecontroleerd.",
+      "geo": {
+        "lat": 53.1050407,
+        "lon": 6.8804579,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Beneden Oosterdiep 25, 9641JA Veendam"
+      }
     },
     {
       "id": "grand-cafe-java-veendam",
@@ -47791,7 +48950,13 @@
       "closing_quality": "Eigen website",
       "checked_on": "2026-11-24",
       "opening_checked_on": "2026-11-24",
-      "original_status": "Actuele eigen website met regulier weekrooster; niet ter plaatse gecontroleerd."
+      "original_status": "Actuele eigen website met regulier weekrooster; niet ter plaatse gecontroleerd.",
+      "geo": {
+        "lat": 53.1060971,
+        "lon": 6.8729869,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Prins Hendrikplein 7, 9641GJ Veendam"
+      }
     },
     {
       "id": "grand-cafe-t-raadhuys-stadskanaal",
@@ -47834,7 +48999,13 @@
         "https://grandcaferaadhuys.com/drankenkaart/",
         "https://grandcaferaadhuys.com/raadhuys/",
         "https://www.diner-cadeau.nl/dinerbon-restaurants/grand-cafe-t-raadhuys/"
-      ]
+      ],
+      "geo": {
+        "lat": 52.98931,
+        "lon": 6.9532326,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Raadhuisplein 30, 9501SZ Stadskanaal"
+      }
     },
     {
       "id": "de-rustende-jager-oldeholtpade",
@@ -47873,7 +49044,13 @@
       "checked_on": "2026-11-25",
       "opening_checked_on": "2026-11-25",
       "original_status": "Actuele eigen website met regulier weekrooster; niet ter plaatse gecontroleerd.",
-      "other_sources": []
+      "other_sources": [],
+      "geo": {
+        "lat": 52.8949569,
+        "lon": 6.0511666,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdweg 162, 8474CL Oldeholtpade"
+      }
     },
     {
       "id": "grand-cafe-carambole-winschoten",
@@ -47914,7 +49091,13 @@
       "other_sources": [
         "https://www.carambole-winschoten.nl/meer-dan-honderd-soorten-speciale-bieren/"
       ],
-      "original_status": "Eigen website publiceert regulier weekrooster en evenementen; niet ter plaatse gecontroleerd."
+      "original_status": "Eigen website publiceert regulier weekrooster en evenementen; niet ter plaatse gecontroleerd.",
+      "geo": {
+        "lat": 53.1418782,
+        "lon": 7.039788,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Blijhamsterstraat 2, 9671AV Winschoten"
+      }
     },
     {
       "id": "cafe-rickys-uithuizen",
@@ -47955,7 +49138,13 @@
       "other_sources": [
         "https://www.hfsfreelancers.nl/locaties/uithuizen/bars/cafe-rickys",
         "https://nl.restaurantguru.com/Cafe-Rickys-Uithuizen"
-      ]
+      ],
+      "geo": {
+        "lat": 53.4072215,
+        "lon": 6.6754308,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat-Oost 27, 9981AG Uithuizen"
+      }
     },
     {
       "id": "grand-cafe-jipp-ommen",
@@ -47987,7 +49176,12 @@
         "https://grandcafejipp.nl/contact/"
       ],
       "original_status": "Actuele eigen website met kerstaanbod en vacature.",
-      "geo": null,
+      "geo": {
+        "lat": 52.5188347,
+        "lon": 6.4235122,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kerkplein 3, 7731CS Ommen"
+      },
       "opening": {
         "ma": "—",
         "di": "10:00",
@@ -48039,7 +49233,12 @@
         "https://www.pompstee.nl/cafe-restaurant/"
       ],
       "original_status": "Eigen website met regulier weekrooster en café-aanbod.",
-      "geo": null,
+      "geo": {
+        "lat": 53.1355398,
+        "lon": 6.432288,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brink 25, 9301JK Roden"
+      },
       "opening_source": "https://www.pompstee.nl/contact/",
       "opening_checked_on": "2026-11-27"
     },
@@ -48081,7 +49280,12 @@
         "https://roden.nl/foodcafe-burgers-en-zo/"
       ],
       "original_status": "Actuele vermelding op lokale bezoekerssite.",
-      "geo": null,
+      "geo": {
+        "lat": 53.1360725,
+        "lon": 6.432002,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Heerestraat 8, 9301AG Roden"
+      },
       "opening_source": "https://roden.nl/foodcafe-burgers-en-zo/",
       "opening_checked_on": "2026-11-27"
     },
@@ -48124,7 +49328,12 @@
         "https://www.tripadvisor.nl/Restaurant_Review-g3981760-d15510286-Reviews-De_Opstal-Zuidhorn.html"
       ],
       "original_status": "Actieve eigen website met menu en weekrooster.",
-      "geo": null,
+      "geo": {
+        "lat": 53.2429608,
+        "lon": 6.4084011,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Kerkstraat 4, 9801CN Zuidhorn"
+      },
       "opening_source": "https://www.eetcafedeopstal.nl/",
       "opening_checked_on": "2026-11-27"
     },
@@ -48165,7 +49374,13 @@
       "other_sources": [
         "https://www.zuidwestdrenthe.nl/nl/locaties/720929482/t-keernpunt"
       ],
-      "original_status": "Actieve eigen restaurantwebsite met reserveringsmogelijkheid"
+      "original_status": "Actieve eigen restaurantwebsite met reserveringsmogelijkheid",
+      "geo": {
+        "lat": 52.8552447,
+        "lon": 6.3171185,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 48, 7981AB Diever"
+      }
     },
     {
       "id": "charlies-pub-ommen",
@@ -48203,7 +49418,12 @@
       "website": "https://charliespub.nl/",
       "other_sources": [],
       "original_status": "Actieve eigen website.",
-      "geo": null,
+      "geo": {
+        "lat": 52.5187976,
+        "lon": 6.4221519,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Bermerstraat 13, 7731CZ Ommen"
+      },
       "opening_source": "https://charliespub.nl/",
       "opening_checked_on": "2026-11-27"
     },
@@ -48243,7 +49463,12 @@
       "website": "https://restaurantpuik.nl/",
       "other_sources": [],
       "original_status": "Actieve eigen website.",
-      "geo": null,
+      "geo": {
+        "lat": 52.5185336,
+        "lon": 6.4208842,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Markt 48, 7731DB Ommen"
+      },
       "opening_source": "https://restaurantpuik.nl/",
       "opening_checked_on": "2026-11-27"
     },
@@ -48285,7 +49510,12 @@
         "https://www.mingelmous.cafe/cocktails-by-isaak"
       ],
       "original_status": "Actieve eigen website met actueel aanbod in 2026.",
-      "geo": null,
+      "geo": {
+        "lat": 52.9896018,
+        "lon": 6.9515557,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Menistenplein 10, 9501XN Stadskanaal"
+      },
       "opening_source": "https://www.mingelmous.cafe/contact",
       "opening_checked_on": "2026-11-28"
     },
@@ -48327,7 +49557,12 @@
         "https://www.ponkje.nl/wp-content/uploads/2026/04/Ponkje-Lunch-310326.pdf"
       ],
       "original_status": "Actieve eigen website met actueel aanbod in 2026.",
-      "geo": null,
+      "geo": {
+        "lat": 52.9441185,
+        "lon": 5.62914,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Fermaningsteech 1, 8551SP Woudsend"
+      },
       "opening_source": "https://www.ponkje.nl/",
       "opening_checked_on": "2026-11-28"
     },
@@ -48369,7 +49604,12 @@
         "https://wokkywokky.nl/reserveren/"
       ],
       "original_status": "Actieve eigen website met reserveringsformulier en aanbod 2026.",
-      "geo": null,
+      "geo": {
+        "lat": 52.9268234,
+        "lon": 7.017938,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Marktstraat 102, 9581AE Musselkanaal"
+      },
       "opening_source": "https://wokkywokky.nl/contact/",
       "opening_checked_on": "2026-11-28"
     },
@@ -48411,7 +49651,12 @@
         "https://www.zuidwestdrenthe.nl/en/locations/1972517440/restaurant-under-the-oaks"
       ],
       "original_status": "Actieve eigen website met publiek aanbod.",
-      "geo": null,
+      "geo": {
+        "lat": 52.8313477,
+        "lon": 6.3672576,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Drift 20a, 7991AB Dwingeloo"
+      },
       "opening_source": "https://onderdeeiken.nl/",
       "opening_checked_on": "2026-11-29"
     },
@@ -48453,7 +49698,12 @@
         "https://hancate20.nl/dranken/"
       ],
       "original_status": "Actieve eigen website met publiek aanbod.",
-      "geo": null,
+      "geo": {
+        "lat": 52.4341228,
+        "lon": 6.4384974,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Ommerweg 153, 7447RD Hellendoorn"
+      },
       "opening_source": "https://hancate20.nl/",
       "opening_checked_on": "2026-11-29"
     },
@@ -48495,7 +49745,12 @@
         "https://www.paviljoenflonk.nl/contact/"
       ],
       "original_status": "Actieve eigen website met publiek aanbod.",
-      "geo": null,
+      "geo": {
+        "lat": 53.1816024,
+        "lon": 7.0767946,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Funenbrug 1, 9684AV Finsterwolde"
+      },
       "opening_source": "https://www.paviljoenflonk.nl/contact/",
       "opening_checked_on": "2026-11-29"
     },
@@ -48537,7 +49792,12 @@
         "https://www.kopjegenieten.nl/"
       ],
       "original_status": "Actieve eigen website met publiek aanbod.",
-      "geo": null,
+      "geo": {
+        "lat": 52.9479488,
+        "lon": 7.1363534,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Dennenweg 1a, 9551VJ Sellingen"
+      },
       "opening_source": "https://www.kopjegenieten.nl/contact/",
       "opening_checked_on": "2026-11-29"
     },
@@ -48580,7 +49840,12 @@
         "https://www.pekelahof.nl/de-feestzaal/"
       ],
       "original_status": "Actieve eigen website met publiek aanbod.",
-      "geo": null,
+      "geo": {
+        "lat": 53.1070461,
+        "lon": 7.0018397,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Raadhuislaan 109, 9665JC Oude Pekela"
+      },
       "opening_source": "https://www.pekelahof.nl/openingstijden/",
       "opening_checked_on": "2026-11-29"
     },
@@ -48623,7 +49888,12 @@
         "https://www.visitgroningen.nl/nl/locaties/636230051/eetcafe-t-oal-kroegie"
       ],
       "original_status": "Eigen website en regionale toeristische gids bevestigen publiek aanbod; dagstatus niet live gecontroleerd.",
-      "geo": null,
+      "geo": {
+        "lat": 53.0064146,
+        "lon": 7.1920934,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Marktplein 8, 9545PH Bourtange"
+      },
       "opening_source": "https://oalkroegie.nl/",
       "opening_checked_on": "2026-11-29"
     },
@@ -48666,7 +49936,13 @@
       "website": "https://cafedekleineburgemeester.nl/",
       "other_sources": [],
       "original_status": "Actieve exploitatie volgens eigen website",
-      "features": "Borrel"
+      "features": "Borrel",
+      "geo": {
+        "lat": 52.2654394,
+        "lon": 6.7979006,
+        "method": "PDOK BAG-adres",
+        "matched_address": "de Wetstraat 57, 7551GB Hengelo"
+      }
     },
     {
       "id": "de-twee-wezen-hengelo",
@@ -48750,7 +50026,13 @@
         "https://untappd.com/v/bier-en-eetcafe-t-pleintje/162974"
       ],
       "original_status": "Actieve exploitatie volgens eigen website",
-      "features": "Borrel"
+      "features": "Borrel",
+      "geo": {
+        "lat": 52.2654077,
+        "lon": 6.7923411,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Burgemeester Jansenplein 25, 7551ED Hengelo"
+      }
     },
     {
       "id": "proeflokaal-belgie-almelo",
@@ -48791,7 +50073,13 @@
       "website": "https://proeflokaalbelgie.nl/",
       "other_sources": [],
       "original_status": "Actieve exploitatie volgens eigen website",
-      "features": "Borrel"
+      "features": "Borrel",
+      "geo": {
+        "lat": 52.3546314,
+        "lon": 6.6649171,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Schuttenstraat 2, 7607JA Almelo"
+      }
     },
     {
       "id": "grandcafe-koning-bedum",
@@ -48831,7 +50119,13 @@
       "website": "https://www.grandcafekoning.nl/",
       "other_sources": [],
       "original_status": "Actieve exploitatie volgens eigen website",
-      "features": "Borrel"
+      "features": "Borrel",
+      "geo": {
+        "lat": 53.3002154,
+        "lon": 6.5969098,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Boterdiep Zz 38, 9781GP Bedum"
+      }
     },
     {
       "id": "cafe-zwaneveld-norg",
@@ -48873,7 +50167,13 @@
         "https://cafezwaneveld.nl/menu/"
       ],
       "original_status": "Actieve exploitatie volgens eigen website",
-      "features": "Borrel"
+      "features": "Borrel",
+      "geo": {
+        "lat": 53.0673648,
+        "lon": 6.4650515,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Oosteind 33, 9331AG Norg"
+      }
     },
     {
       "id": "ponybar-gieten",
@@ -48916,7 +50216,13 @@
         "https://www.uitagenda.nl/locaties/ponybar-gieten"
       ],
       "original_status": "Actieve exploitatie volgens eigen website",
-      "features": "Borrel"
+      "features": "Borrel",
+      "geo": {
+        "lat": 53.0071529,
+        "lon": 6.764482,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Brink 22, 9461AT Gieten"
+      }
     },
     {
       "id": "grandcafe-hofsteenge-rolde",
@@ -48959,7 +50265,13 @@
         "https://horecahofsteenge.nl/cafe-restaurant-hofsteenge-rolde/"
       ],
       "original_status": "Actieve exploitatie volgens eigen website",
-      "features": "Borrel"
+      "features": "Borrel",
+      "geo": {
+        "lat": 52.9871125,
+        "lon": 6.6479078,
+        "method": "PDOK BAG-adres",
+        "matched_address": "Hoofdstraat 23, 9451BA Rolde"
+      }
     }
   ],
   "admission_policies": [
