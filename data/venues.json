@@ -15403,8 +15403,8 @@
       "alcohol": "Eigen site noemt speciaalbieren, wijnen en borrelplanken.",
       "selection": "Voorlopig",
       "closing": {
-        "ma": "?",
-        "di": "?",
+        "ma": "—",
+        "di": "—",
         "wo": "?",
         "do": "?",
         "vr": "?",
@@ -37767,7 +37767,7 @@
         "zo": "17:15"
       },
       "closing": {
-        "ma": "?",
+        "ma": "—",
         "di": "?",
         "wo": "?",
         "do": "?",
@@ -42621,7 +42621,7 @@
       "alcohol": "Drenthe.nl noemt expliciet wijn bij informeel dineren.",
       "selection": "Voorlopig",
       "closing": {
-        "ma": "?",
+        "ma": "—",
         "di": "?",
         "wo": "?",
         "do": "?",
@@ -46335,15 +46335,6 @@
         "za": "18:00",
         "zo": "17:30"
       },
-      "last_entry": {
-        "ma": "?",
-        "di": "?",
-        "wo": "?",
-        "do": "?",
-        "vr": "?",
-        "za": "?",
-        "zo": "?"
-      },
       "website": "",
       "opening_source": "https://discovergroningen.com/locatie/smaaq/",
       "closing_source": "https://discovergroningen.com/locatie/smaaq/",
@@ -46382,15 +46373,6 @@
         "vr": "01:00",
         "za": "01:00",
         "zo": "23:00"
-      },
-      "last_entry": {
-        "ma": "?",
-        "di": "?",
-        "wo": "?",
-        "do": "?",
-        "vr": "?",
-        "za": "?",
-        "zo": "?"
       },
       "website": "https://www.deherenvanderechter.nl/",
       "opening_source": "https://www.deherenvanderechter.nl/contact/",
@@ -46431,15 +46413,6 @@
         "vr": "22:00",
         "za": "22:00",
         "zo": "22:00"
-      },
-      "last_entry": {
-        "ma": "?",
-        "di": "?",
-        "wo": "?",
-        "do": "?",
-        "vr": "?",
-        "za": "?",
-        "zo": "?"
       },
       "website": "https://zalencentrumwielens.nl/",
       "opening_source": "https://zalencentrumwielens.nl/restaurant/openingstijden/",
