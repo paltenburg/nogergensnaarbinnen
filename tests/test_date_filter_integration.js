@@ -105,8 +105,11 @@ for (const id of [...new Set(datedCases.map(row => row[0]))]) {
 }
 assert.equal(NGNBDateClosures.field(byId('la-boya-west-terschelling-20261101'),
   'closing', 'vr', '2026-11-13'), '?', 'VVV end time is not an official closing time');
-assert.equal(NGNBDateClosures.field(byId('beachclub-noderstraun-schiermonnikoog-20261030'),
-  'closing', 'vr', '2026-11-06'), '?', 'kitchen closing is not bar closing');
+const noderstraun = byId('beachclub-noderstraun-schiermonnikoog-20261030');
+assert.equal(NGNBDateClosures.field(noderstraun, 'closing', 'vr', '2026-11-06'),
+  '20:00', 'verified winter venue closes at 20:00, not the kitchen cutoff of 19:00');
+assert.equal(NGNBDateClosures.field(noderstraun, 'closing', 'vr', '2027-01-08'),
+  '?', 'winter closing time does not carry over beyond the verified schedule');
 
 // Exercise the actual timed eligibility branch with helpers extracted from the
 // same inline frontend. This checks nightlife-day rollover at midnight.
@@ -147,6 +150,10 @@ assert.equal(timedEligible(byId('brasserie-brandaris-west-terschelling-20261101'
 state.after = '22:00';
 assert.equal(timedEligible(byId('brasserie-brandaris-west-terschelling-20261101')), false,
   '22:00 is not a valid arrival at a 22:00 closing');
+state.after = '19:30';
+assert.equal(timedEligible(noderstraun), true, '19:30 is after the kitchen cutoff but before venue closing');
+state.after = '20:00';
+assert.equal(timedEligible(noderstraun), false, '20:00 is venue closing, not an arrival time');
 state.after = '20:30';
 assert.equal(timedEligible(byId('la-boya-west-terschelling-20261101')), false,
   'unknown bar closing must not be advertised as time-verified');
