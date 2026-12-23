@@ -1,6 +1,6 @@
 # Bronnenregister nogergensnaarbinnen
 
-Gegenereerd op 2026-12-22 uit de locatiedatabase en onderzoeksverslagen.
+Gegenereerd op 2026-12-23 uit de locatiedatabase en onderzoeksverslagen.
 
 **3024 geregistreerde bron-URL's**, 1105 domeinen; gekoppeld aan **1016 locaties**.
 
